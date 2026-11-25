@@ -404,8 +404,8 @@ leave it for the next round.
 
 - [ ] **Dea → Siribu**, about 2.8 km — you are at stop 2 and stop 12  `F22`
 - [ ] **Dareki → Kawowoki**, about 4.3 km — you are at stop 14 and stop 29  `F06`
-- [ ] **Awaru → Dareki**, about 5.1 km — you are at stop 13 and stop 29  `F07`
-- [ ] **Awaru → Sigara**, about 5.8 km — you are at stop 13 and stop 30  `F03`
+- [ ] **Awaru → Dareki**, about 5.2 km — you are at stop 13 and stop 29  `F07`
+- [ ] **Awaru → Sigara**, about 6.0 km — you are at stop 13 and stop 30  `F03`
 - [ ] **Toma → Itokama**, about 14.8 km — you are at stop 19 and stop 21  `F13`
 
 ---
@@ -416,7 +416,6 @@ No position for this at all. If anyone knows where it is, a village name and a r
 
 - [ ] **Aputuara** — on the track list in F04
 - [ ] **Umasi** — on the track list in F17
-- [ ] **Turatana** — on the track list in F33
 - [ ] **Vovosik** — on the track list in F44
 
 ---

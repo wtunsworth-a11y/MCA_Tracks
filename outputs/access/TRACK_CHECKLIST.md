@@ -16,10 +16,10 @@ recordings in hand carry no route name at all.
 | `[ ]` | not recorded | walk it |
 | `[?]` | place not located | tell us roughly where it is, then walk it |
 
-- [x] **66** of 110 legs recorded
+- [x] **67** of 110 legs recorded
 - [~] **32** of 110 legs partial
 - [ ] **4** of 110 legs missing
-- [?] **8** of 110 legs unlocated
+- [?] **7** of 110 legs unlocated
 
 ## Foot tracks
 
@@ -37,7 +37,7 @@ recordings in hand carry no route name at all.
   - [~] Singata → Gorobuna: Singata end is on the network, Gorobuna is 7.0 km off it
   - [ ] Gorobuna → Asafa: neither end on the network (7.0 km and 15.2 km off)
 
-### Cannot be checked until the place is located (5)
+### Cannot be checked until the place is located (4)
 
 - [?] **Numba-Aputuara - Banderi**  `F04`
   - [?] Numba → Aputuara: no position for Aputuara
@@ -49,8 +49,6 @@ recordings in hand carry no route name at all.
 - [?] **Kuai-Tedebedi-Emoriva**  `F29`
   - [~] Kuai → Tedebedi: Kwae end is on the network, Tedebedi is 15.6 km off it
   - [?] Tedebedi → Emoriva: no position for Emoriva
-- [?] **Turatana-Bioi**  `F33`
-  - [?] Turatana → Bioi: no position for Turatana — a recording is named for it: *Turatana to Bioi to Dareki*
 - [?] **Jaura-Vovosik-Kwikila**  `F44` — **80 km end to end: a multi-day walk**
   - [?] Jaura → Vovosik: no position for Vovosik
   - [?] Vovosik → Kwikila: no position for Vovosik
@@ -60,7 +58,7 @@ recordings in hand carry no route name at all.
 - [~] **Tahama-Toma**  `F02`
   - [~] Tahama → Toma: both ends on the network but only linked the long way round (27.3 km for 12.7 km straight) - the direct track is not recorded
 - [~] **Avaru-Sigara-Emo**  `F03`
-  - [~] Avaru → Sigara: both ends on the network but only linked the long way round (14.3 km for 5.8 km straight) - the direct track is not recorded
+  - [~] Avaru → Sigara: both ends on the network but only linked the long way round (13.6 km for 6.0 km straight) - the direct track is not recorded
   - [~] Sigara → Emo: Sigara end is on the network, Emo is 0.9 km off it
 - [~] **Bioi-Dareki-Sigara**  `F05`
   - [~] Bioi → Dareki: both ends on the network but only linked the long way round (7.6 km for 1.5 km straight) - the direct track is not recorded — a recording is named for it: *Dareki - Bioi - Kuhienei Track (seg 9)*
@@ -68,7 +66,7 @@ recordings in hand carry no route name at all.
 - [~] **Dareki-Kawowoki**  `F06`
   - [~] Dareki → Kawowoki: both ends on the network but only linked the long way round (17.5 km for 4.4 km straight) - the direct track is not recorded
 - [~] **Avaru-Dareki**  `F07`
-  - [~] Avaru → Dareki: both ends on the network but only linked the long way round (27.1 km for 5.1 km straight) - the direct track is not recorded
+  - [~] Avaru → Dareki: both ends on the network but only linked the long way round (26.4 km for 5.2 km straight) - the direct track is not recorded
 - [~] **Marasi-Biriri**  `F08`
   - [~] Marasi → Biriri: both ends on the network but only linked the long way round (21.3 km for 9.1 km straight) - the direct track is not recorded
 - [~] **Gora-Popondetta**  `F09` — **26 km end to end: a multi-day walk**
@@ -97,7 +95,7 @@ recordings in hand carry no route name at all.
   - [x] Aiari → Suari: routes in 5.9 km vs 5.2 km straight
   - [x] Suari → Jaure: routes in 13.5 km vs 10.4 km straight — a recording is named for it: *Jaure to Suari Track Record*
 - [~] **Kawowoki – avaru**  `F41`
-  - [~] Kawowoki → Avaru: both ends on the network but only linked the long way round (26.1 km for 3.1 km straight) - the direct track is not recorded
+  - [~] Kawowoki → Avaru: both ends on the network but only linked the long way round (25.4 km for 3.1 km straight) - the direct track is not recorded
 - [~] **Gora-Gorobuna**  `F43`
   - [~] Gora → Gorobuna: Gora end is on the network, Gorobuna is 7.0 km off it
 - [~] **Highway-Bioi**  `F53`
@@ -107,7 +105,7 @@ recordings in hand carry no route name at all.
 - [~] **Singata-Gora**  `F62`
   - [~] Singata → Gora: both ends on the network but only linked the long way round (26.0 km for 14.0 km straight) - the direct track is not recorded
 
-### Recorded (33)
+### Recorded (34)
 
 - [x] **Koruwo-Umbuara-Anatua1-Anatua2**  `F01`
   - [x] Koruwo → Umbuara: routes in 6.6 km vs 4.5 km straight
@@ -134,6 +132,7 @@ recordings in hand carry no route name at all.
 - [x] **Jorura-Natanga-Gora**  `F28`
   - [x] Jorura → Natanga: routes in 3.0 km vs 2.4 km straight
   - [x] Natanga → Gora: routes in 11.9 km vs 9.2 km straight
+- [x] **Turatana-Bioi**  `F33`
 - [x] **Haraja-Natganga**  `F35`
 - [x] **Umuate-jaura**  `F38`
 - [x] **Korowo-At Junction Basabe-Semahara**  `F39`
@@ -182,7 +181,7 @@ recordings in hand carry no route name at all.
   - [x] Sila → Sakarina: Sila and Sakarina are the same point in our data (0 m apart), so there is no leg here - that place is recorded — a recording is named for it: *Sakarina Church ground to Afore High School to Sila village to Sila Junction Track Record*
   - [x] Sakarina → Numba: routes in 2.2 km vs 1.7 km straight — a recording is named for it: *Numba Elementary School to Sakarina Mission Station*
   - [x] Numba → Kaura: routes in 2.1 km vs 1.9 km straight — a recording is named for it: *Cropping Calendar Survey Track to Kuhara*
-  - [x] Kaura → Avaru: routes in 5.3 km vs 2.2 km straight
+  - [x] Kaura → Avaru: routes in 4.6 km vs 2.0 km straight
 - [x] **Ugunomo-Siribu**  `R07`
 - [x] **Jorura-Natanga**  `R08`
 - [x] **Umbuara-Anatua**  `R09`
@@ -206,7 +205,7 @@ recordings in hand carry no route name at all.
 
 ## Places we hold no position for
 
-These 5 names appear in the list and in nothing we hold - not the
+These 4 names appear in the list and in nothing we hold - not the
 village gazetteer, not the GPS recordings. A rough latitude/longitude, or
 even "two hours' walk east of X", is enough to put each route on the map
 and say whether it still needs walking.
@@ -215,7 +214,6 @@ and say whether it still needs walking.
 |---|---|---|
 | Aputuara | F04 |  |
 | Emoriva | F29 | 'This looks like a contraction of Emo River. Not here and not inside MCA.' Consistent with Tedebedi, placed 2 km from the Emo River airstrip at 148.04 - F29 runs off the plateau to the west. Needs a position if the route is wanted |
-| Turatana | F33 | spelling |
 | Umasi | F17 |  |
 | Vovosik | F44 |  |
 

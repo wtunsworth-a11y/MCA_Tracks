@@ -53,23 +53,85 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from place_kinds import STOPWORDS, is_settlement  # noqa: E402
 
 
+def known_places():
+    """Place names an authoritative source already holds, lowercased.
+
+    Used only to recognise a candidate that is two real villages welded
+    together - see place_tokens. Missing sources are not fatal: the rule then
+    simply catches less.
+    """
+    global _KNOWN
+    if _KNOWN is not None:
+        return _KNOWN
+    names = set()
+    sources = [
+        (ROOT / "data" / "reference" / "village_footprints.geojson", "village"),
+        (ROOT / "data" / "MCA_Village_Locations.csv", None),
+        (ROOT / "data" / "reference" / "place_aliases.csv", None),
+    ]
+    for path, col in sources:
+        if not path.exists():
+            continue
+        try:
+            if path.suffix == ".geojson":
+                frame = gpd.read_file(path)
+            else:
+                frame = pd.read_csv(path, comment="#")
+        except Exception:
+            continue
+        cols = [col] if col and col in frame.columns else [
+            c for c in frame.columns
+            if c != "geometry" and frame[c].dtype == object
+        ]
+        for c in cols:
+            names |= {str(x).strip().lower() for x in frame[c].dropna()}
+    _KNOWN = {n for n in names if n and " " not in n}
+    return _KNOWN
+
+
+_KNOWN = None
+
+
 def place_tokens(name):
     """Ordered place-name candidates pulled out of a track name."""
     # Drop possessives and punctuation that is not a separator.
     text = re.sub(r"'s\b", "", name)
     text = re.sub(r"[^\w\s\-–,]", " ", text)
     # Treat separators as boundaries between places.
-    parts = re.split(r"\s+to\s+|\s+then\s+|\s*[,–]\s*|\s+and\s+|\s*-\s*", text, flags=re.I)
+    # "connect(s)" is a separator, not filler: "Vereyame connects Yoivi" names
+    # two villages. Treated as a stopword instead, the two welded into the
+    # single phantom village "Vereyame Yoivi".
+    parts = re.split(
+        r"\s+to\s+|\s+then\s+|\s*[,–]\s*|\s+and\s+|\s+connects?\s+|\s*-\s*",
+        text, flags=re.I,
+    )
 
     places = []
     for part in parts:
         words = [w for w in re.findall(r"[A-Za-z]+\d*", part) if w.lower() not in STOPWORDS]
         # Keep capitalised words: place names are capitalised in these files.
         words = [w for w in words if w[:1].isupper()]
-        if words:
-            candidate = " ".join(words)
-            if candidate not in places:
-                places.append(candidate)
+        if not words:
+            continue
+        candidate = " ".join(words)
+
+        # This module imported is_settlement and never called it, so a name the
+        # shared classifier rejects still became a village: "Ugunomo Main
+        # Highway" arrived as the village "Ugunomo Highway". Will, 12 Nov 2026:
+        # "Dont assume every place (like a junction) is a village."
+        if not is_settlement(candidate):
+            continue
+
+        # Two real villages welded into one name is not a third village. The
+        # junction in "Kororoko Village to Semahara & Tahama Village Junction"
+        # is neither Semahara nor Tahama, and it became the village "Semahara
+        # Tahama" - against Will's 15 Nov 2026 ruling that Tahama is NOT
+        # Semahara. An endpoint like this gets no name rather than a wrong one.
+        if len(words) > 1 and all(w.lower() in known_places() for w in words):
+            continue
+
+        if candidate not in places:
+            places.append(candidate)
     return places
 
 

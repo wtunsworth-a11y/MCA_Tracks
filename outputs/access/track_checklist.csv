@@ -2,14 +2,14 @@ route_id,leg,category,as_written,from_place,to_place,from_resolved,to_resolved,s
 F01,F01.1,foot,Koruwo-Umbuara-Anatua1-Anatua2,Koruwo,Umbuara,Koruwo,Umbuara,recorded,routes in 6.6 km vs 4.5 km straight,4.48,6.63,1.48,53.0,1.0,,,
 F01,F01.2,foot,Koruwo-Umbuara-Anatua1-Anatua2,Umbuara,Anatua,Umbuara,Anatua,recorded,routes in 3.4 km vs 3.1 km straight,3.06,3.39,1.11,1.0,55.0,,,Anatua 2 to Umbuara Primary School
 F02,F02.1,foot,Tahama-Toma,Tahama,Toma,Tahama,Toma,partial,both ends on the network but only linked the long way round (27.3 km for 12.7 km straight) - the direct track is not recorded,12.73,27.29,2.14,12.0,69.0,,,
-F03,F03.1,foot,Avaru-Sigara-Emo,Avaru,Sigara,Awaru,Sigara,partial,both ends on the network but only linked the long way round (14.3 km for 5.8 km straight) - the direct track is not recorded,5.85,14.3,2.45,413.0,1.0,,,
+F03,F03.1,foot,Avaru-Sigara-Emo,Avaru,Sigara,Awaru,Sigara,partial,both ends on the network but only linked the long way round (13.6 km for 6.0 km straight) - the direct track is not recorded,6.03,13.6,2.26,271.0,1.0,,,
 F03,F03.2,foot,Avaru-Sigara-Emo,Sigara,Emo,Sigara,Emo,partial,"Sigara end is on the network, Emo is 0.9 km off it",10.63,54.74,5.15,1.0,896.0,,,
 F04,F04.1,foot,Numba-Aputuara - Banderi,Numba,Aputuara,Numba,,unlocated,no position for Aputuara,,,,,,,,
 F04,F04.2,foot,Numba-Aputuara - Banderi,Aputuara,Banderi,,Banderi,unlocated,no position for Aputuara,,,,,,,,
 F05,F05.1,foot,Bioi-Dareki-Sigara,Bioi,Dareki,Bioi,Dareki,partial,both ends on the network but only linked the long way round (7.6 km for 1.5 km straight) - the direct track is not recorded,1.52,7.58,4.99,3.0,0.0,,,Dareki - Bioi - Kuhienei Track (seg 9)
 F05,F05.2,foot,Bioi-Dareki-Sigara,Dareki,Sigara,Dareki,Sigara,partial,both ends on the network but only linked the long way round (33.6 km for 6.6 km straight) - the direct track is not recorded,6.56,33.64,5.13,0.0,1.0,,,
 F06,F06.1,foot,Dareki-Kawowoki,Dareki,Kawowoki,Dareki,Kawowoki,partial,both ends on the network but only linked the long way round (17.5 km for 4.4 km straight) - the direct track is not recorded,4.35,17.47,4.01,0.0,3.0,,,
-F07,F07.1,foot,Avaru-Dareki,Avaru,Dareki,Awaru,Dareki,partial,both ends on the network but only linked the long way round (27.1 km for 5.1 km straight) - the direct track is not recorded,5.06,27.06,5.34,413.0,0.0,,,
+F07,F07.1,foot,Avaru-Dareki,Avaru,Dareki,Awaru,Dareki,partial,both ends on the network but only linked the long way round (26.4 km for 5.2 km straight) - the direct track is not recorded,5.23,26.36,5.04,271.0,0.0,,,
 F08,F08.1,foot,Marasi-Biriri,Marasi,Biriri,Marasi,Biriri,partial,both ends on the network but only linked the long way round (21.3 km for 9.1 km straight) - the direct track is not recorded,9.07,21.26,2.34,2.0,10.0,,,
 F09,F09.1,foot,Gora-Popondetta,Gora,Popondetta,Gora,Popondetta,partial,both ends on the network but only linked the long way round (128.5 km for 25.9 km straight) - the direct track is not recorded,25.88,128.49,4.96,0.0,1.0,,yes,
 F10,F10.1,foot,Kaura-Sigara,Kaura,Sigara,Kaura,Sigara,recorded,routes in 9.1 km vs 7.0 km straight,7.03,9.14,1.3,18.0,1.0,,,Track from Kaura to Sigara Village
@@ -46,7 +46,7 @@ F29,F29.2,foot,Kuai-Tedebedi-Emoriva,Tedebedi,Emoriva,Tedebedi,,unlocated,no pos
 F30,F30.1,foot,Aiari-Safia,Aiari,Safia,Aiari,Safia,partial,"Aiari end is on the network, Safia is 42.4 km off it",53.67,135.32,2.52,31.0,42417.0,,yes,
 F31,F31.1,foot,Wayei-Umbara,Wayei,Umbara,Wayei,Ombara,partial,both ends on the network but only linked the long way round (22.3 km for 10.3 km straight) - the direct track is not recorded,10.25,22.31,2.18,3.0,2.0,,,
 F32,F32.1,foot,Niniri-Kawowoki,Niniri,Kawowoki,Niniuri,Kawowoki,partial,both ends on the network but only linked the long way round (8.6 km for 3.9 km straight) - the direct track is not recorded,3.86,8.59,2.22,145.0,3.0,,,
-F33,F33.1,foot,Turatana-Bioi,Turatana,Bioi,,Bioi,unlocated,no position for Turatana,,,,,,,,Turatana to Bioi to Dareki
+F33,F33.1,foot,Turatana-Bioi,Turatana,Bioi,Turatan,Bioi,recorded,routes in 3.8 km vs 1.9 km straight,1.87,3.83,2.05,0.0,3.0,,,Turatana to Bioi to Dareki
 F34,F34.1,foot,Umbuara-Kiara-Natanga,Umbuara,Kiara,Umbuara,Kiara,partial,both ends on the network but only linked the long way round (9.7 km for 3.3 km straight) - the direct track is not recorded,3.28,9.71,2.96,1.0,6.0,,,
 F34,F34.2,foot,Umbuara-Kiara-Natanga,Kiara,Natanga,Kiara,Natanga,recorded,routes in 3.9 km vs 2.9 km straight,2.86,3.86,1.35,6.0,3.0,,,
 F35,F35.1,foot,Haraja-Natganga,Haraja,Natganga,Haraja,Natanga,recorded,routes in 2.5 km vs 1.7 km straight,1.72,2.52,1.47,56.0,3.0,,,
@@ -59,7 +59,7 @@ F38,F38.1,foot,Umuate-jaura,Umuate,Jaura,Umuate,Jaure,recorded,routes in 12.5 km
 F39,F39.1,foot,Korowo-At Junction Basabe-Semahara,Korowo,Basabe junction,Koruwo,Basabe,recorded,routes in 12.7 km vs 8.6 km straight,8.65,12.7,1.47,53.0,11.0,,,
 F39,F39.2,foot,Korowo-At Junction Basabe-Semahara,Basabe junction,Semahara,Basabe,Semahara,recorded,routes in 1.9 km vs 1.6 km straight,1.56,1.92,1.23,11.0,6.0,,,
 F40,F40.1,foot,Simion's place- Niniri Village (Main),Simion's place,Niniri,Simion's place,Niniuri,recorded,routes in 0.6 km vs 0.3 km straight,0.29,0.6,2.1,96.0,145.0,,,
-F41,F41.1,foot,Kawowoki – avaru,Kawowoki,Avaru,Kawowoki,Awaru,partial,both ends on the network but only linked the long way round (26.1 km for 3.1 km straight) - the direct track is not recorded,3.08,26.14,8.48,3.0,413.0,,,
+F41,F41.1,foot,Kawowoki – avaru,Kawowoki,Avaru,Kawowoki,Awaru,partial,both ends on the network but only linked the long way round (25.4 km for 3.1 km straight) - the direct track is not recorded,3.06,25.43,8.3,3.0,271.0,,,
 F42,F42.1,foot,Gora-Asafa-Sairope,Gora,Asafa,Gora,Asafa,partial,"Gora end is on the network, Asafa is 15.2 km off it",15.18,15.18,1.0,0.0,15179.0,,,
 F42,F42.2,foot,Gora-Asafa-Sairope,Asafa,Sairope,Asafa,Sairope,missing,neither end on the network (15.2 km and 22.6 km off),9.25,169.95,18.37,15179.0,22578.0,,,
 F43,F43.1,foot,Gora-Gorobuna,Gora,Gorobuna,Gora,Gorobuna,partial,"Gora end is on the network, Gorobuna is 7.0 km off it",9.18,28.16,3.07,0.0,6998.0,,,
@@ -71,7 +71,7 @@ F47,F47.1,foot,Damara-Bua,Damara,Bua,Damara,Bua,recorded,routes in 1.5 km vs 1.0
 F48,F48.1,foot,Semahara-Kueno,Semahara,Kueno,Semahara,Koeno,recorded,routes in 13.9 km vs 9.1 km straight,9.12,13.88,1.52,6.0,51.0,,,
 F49,F49.1,foot,Aiari-Water Crossing,Aiari,Water Crossing,Aiari,Aiari,recorded,"Aiari and Aiari are the same point in our data (0 m apart), so there is no leg here - that place is recorded",0.0,0.06,62.76,31.0,31.0,,,
 F50,F50.1,foot,Bareji-Toma,Bareji,Toma,Bareji,Toma,recorded,routes in 5.5 km vs 3.9 km straight,3.92,5.45,1.39,219.0,69.0,17.7 km apart,,Bareji River to Toma village 2026 – 09 – 02
-F51,F51.1,foot,Sila-Avararu,Sila,Avararu,Sila,Awaru,recorded,routes in 4.6 km vs 2.9 km straight,2.89,4.57,1.58,19.0,413.0,,,
+F51,F51.1,foot,Sila-Avararu,Sila,Avararu,Sila,Awaru,recorded,routes in 3.9 km vs 2.7 km straight,2.69,3.86,1.43,19.0,271.0,,,
 F52,F52.1,foot,Afore-Tahama,Afore,Tahama,Afore,Tahama,recorded,routes in 17.3 km vs 10.7 km straight,10.66,17.33,1.63,26.0,12.0,,,
 F53,F53.1,foot,Highway-Bioi,Highway,Bioi,nearest recorded road,Bioi,partial,both ends on the network but only linked the long way round (10.2 km for 1.5 km straight) - the direct track is not recorded,1.47,10.18,6.93,0.0,3.0,,,
 F54,F54.1,foot,Kuhene-Highway,Kuhene,Highway,Kuheani,nearest recorded road,recorded,routes in 2.1 km vs 1.3 km straight,1.33,2.06,1.55,5.0,0.0,,,
@@ -95,7 +95,7 @@ R05,R05.1,feeder road,Road 1- Organ Village,Ogan,(the road itself),Ogan,,recorde
 R06,R06.1,feeder road,Sila-Sakarina-Numba-Kaura-Avaru,Sila,Sakarina,Sila,Sakarina,recorded,"Sila and Sakarina are the same point in our data (0 m apart), so there is no leg here - that place is recorded",0.0,0.04,39.42,19.0,19.0,,,Sakarina Church ground to Afore High School to Sila village to Sila Junction Track Record
 R06,R06.2,feeder road,Sila-Sakarina-Numba-Kaura-Avaru,Sakarina,Numba,Sakarina,Numba,recorded,routes in 2.2 km vs 1.7 km straight,1.7,2.2,1.29,19.0,3.0,,,Numba Elementary School to Sakarina Mission Station
 R06,R06.3,feeder road,Sila-Sakarina-Numba-Kaura-Avaru,Numba,Kaura,Numba,Kaura,recorded,routes in 2.1 km vs 1.9 km straight,1.9,2.1,1.11,3.0,18.0,,,Cropping Calendar Survey Track to Kuhara
-R06,R06.4,feeder road,Sila-Sakarina-Numba-Kaura-Avaru,Kaura,Avaru,Kaura,Awaru,recorded,routes in 5.3 km vs 2.2 km straight,2.22,5.34,2.4,18.0,413.0,,,
+R06,R06.4,feeder road,Sila-Sakarina-Numba-Kaura-Avaru,Kaura,Avaru,Kaura,Awaru,recorded,routes in 4.6 km vs 2.0 km straight,2.04,4.63,2.27,18.0,271.0,,,
 R07,R07.1,feeder road,Ugunomo-Siribu,Ugunomo,Siribu,Ugunomu,Siribu,recorded,routes in 3.5 km vs 3.1 km straight,3.11,3.48,1.12,49.0,13.0,,,Siribu Feeder Road to Ugunomo to Dea Primary School
 R08,R08.1,feeder road,Jorura-Natanga,Jorura,Natanga,Jorura,Natanga,recorded,routes in 3.0 km vs 2.4 km straight,2.37,2.99,1.26,27.0,3.0,,,
 R09,R09.1,feeder road,Umbuara-Anatua,Umbuara,Anatua,Umbuara,Anatua,recorded,routes in 3.4 km vs 3.1 km straight,3.06,3.39,1.11,1.0,55.0,,,Anatua 2 to Umbuara Primary School

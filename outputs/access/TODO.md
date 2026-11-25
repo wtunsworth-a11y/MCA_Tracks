@@ -5,11 +5,11 @@ and `data/reference/facilities.csv`. `TRACK_CHECKLIST.md` lists the walking
 route by route; this lists everything job by job, because one missing
 coordinate blocks a whole route and one short link closes several.
 
-**Two things outstanding.** The walking: of 110 legs on the team's list, **66 recorded**, **32 partly**, **4 not walked**, **8 cannot be checked** until a place is located. The points: **63 facility positions** still to collect, none of which has a coordinate yet.
+**Two things outstanding.** The walking: of 110 legs on the team's list, **67 recorded**, **32 partly**, **4 not walked**, **7 cannot be checked** until a place is located. The points: **63 facility positions** still to collect, none of which has a coordinate yet.
 
 ## 1. Places on the track list that need a coordinate
 
-**5 places.** Nothing else on this list is
+**4 places.** Nothing else on this list is
 cheaper to fix. Until each one has a position we cannot say whether its
 route has been walked or not - it is not missing, it is unknown.
 
@@ -24,8 +24,6 @@ or just say which known place it is near and how far.
 - [ ] **Emoriva** — blocks `F29` (Kuai-Tedebedi-Emoriva)
   - on the list between: Tedebedi
   - already said: 'This looks like a contraction of Emo River. Not here and not inside MCA.' Consistent with Tedebedi, placed 2 km from the Emo River airstrip at 148.04 - F29 runs off the plateau to the west. Needs a position if the route is wanted
-- [ ] **Turatana** — blocks `F33` (Turatana-Bioi)
-  - on the list between: Bioi
 - [ ] **Vovosik** — blocks `F44` (Jaura-Vovosik-Kwikila)
   - on the list between: Jaura, Kwikila
 
@@ -101,12 +99,12 @@ which closes a hole in the network.
 
 **16 legs.** Both ends recorded, the direct track not.
 
-- [ ] **Kawowoki → Avaru** — 3.1 km direct, against 26.1 km the long way round  `F41`
+- [ ] **Kawowoki → Avaru** — 3.1 km direct, against 25.4 km the long way round  `F41`
 - [ ] **Umbuara → Kiara** — 3.3 km direct, against 9.7 km the long way round  `F34`
 - [ ] **Niniri → Kawowoki** — 3.9 km direct, against 8.6 km the long way round  `F32`
 - [ ] **Dareki → Kawowoki** — 4.3 km direct, against 17.5 km the long way round  `F06`
-- [ ] **Avaru → Dareki** — 5.1 km direct, against 27.1 km the long way round  `F07`
-- [ ] **Avaru → Sigara** — 5.8 km direct, against 14.3 km the long way round  `F03`
+- [ ] **Avaru → Dareki** — 5.2 km direct, against 26.4 km the long way round  `F07`
+- [ ] **Avaru → Sigara** — 6.0 km direct, against 13.6 km the long way round  `F03`
 - [ ] **Dareki → Sigara** — 6.6 km direct, against 33.6 km the long way round  `F05`
 - [ ] **Sigara → Banderi** — 8.8 km direct, against 63.1 km the long way round  `F36`
 - [ ] **Marasi → Biriri** — 9.1 km direct, against 21.3 km the long way round  `F08`

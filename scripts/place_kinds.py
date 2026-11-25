@@ -66,6 +66,13 @@ STOPWORDS = {
     "teacher", "teachers", "classroom", "dormitory", "site", "old", "former",
     "abandoned", "mount", "ridge", "range", "hill", "aid", "post", "church",
     "airstrip", "clinic", "office", "elementary", "secondary",
+    # 25 Nov 2026: "road" was here and "highway" was not, so "Ugunomo Main
+    # Highway" and "Kokoro Elementary School Main Highway" became the villages
+    # "Ugunomo Highway" and "Kokoro Highway". Church-name words did the same:
+    # "Awaru Revival Centre of PNG Church" became "Awaru Revival Centre PNG"
+    # and "Siribu Elementary School & Renewal Church" became "Siribu Renewal".
+    "highway", "highways", "revival", "renewal", "centre", "center",
+    "png",
 }
 
 
