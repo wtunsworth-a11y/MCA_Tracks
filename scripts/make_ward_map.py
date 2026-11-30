@@ -45,9 +45,9 @@ from make_population_kml import indicative    # noqa: E402
 from make_villages_kml import collect         # noqa: E402
 from reconcile_facilities import kinds_of     # noqa: E402
 from ward_profile import load_profile, variants  # noqa: E402
+from waypoint_drops import load_waypoints      # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-WP = ROOT / "data" / "reference" / "waypoints_facilities.csv"
 RIVERS = ROOT / "data" / "reference" / "rivers.geojson"
 OUT_DIR = ROOT / "outputs" / "access"
 
@@ -165,10 +165,21 @@ def main(ward):
             if v and v.lower() in mapped:
                 vill_ward.setdefault(v.lower(), r["ward"].strip())
 
-    with WP.open() as fh:
-        pts = [p for p in csv.DictReader(l for l in fh if not l.startswith("#"))]
+    # EVERY drop, discovered - not waypoints_facilities.csv alone. This script
+    # read that one file, so the Gora and Gorobuna maps came out with their
+    # villages and ZERO facility points: Russell's zone 10 survey lives in
+    # waypoints_zone10.csv. It is the same fault CLAUDE.md records for zone 4,
+    # which was reported as entirely uncollected because the drops were listed
+    # in three scripts and only two were updated. Discover them.
+    pts = [dict(p) for p in load_waypoints()]
+    good = []
     for p in pts:
-        p["lon"], p["lat"] = float(p["lon"]), float(p["lat"])
+        try:
+            p["lon"], p["lat"] = float(p["lon"]), float(p["lat"])
+        except (TypeError, ValueError, KeyError):
+            continue
+        good.append(p)
+    pts = good
 
     def owner(p):
         """Which ward a recorded point belongs to.
@@ -184,24 +195,46 @@ def main(ward):
         here = (p["lon"], p["lat"])
         named = [(len(v), v, w) for v, w in vill_ward.items()
                  if len(v) >= 4 and v in flat]
+        far_named = None
         if named:
             _n, v, w = max(named)
             if km(here, (mapped[v]["lon"], mapped[v]["lat"])) <= 3.0:
-                return w
+                return w, None
+            # Named for a village of ward w but standing over 3 km from where
+            # that village is recorded. Do NOT return here: the ground still
+            # gets its say, and usually settles it. Afore High School is named
+            # for the LLG and really does stand at Sakarina, so the fallback
+            # below correctly files its twenty points under Koeno. Returning
+            # early instead took that whole secondary school off the Koeno map
+            # - 59 points down to 39 - which is the bug this comment exists to
+            # stop being reintroduced.
+            far_named = w
         best = None
         for v, w in vill_ward.items():
             d = km(here, (mapped[v]["lon"], mapped[v]["lat"]))
             if best is None or d < best[0]:
                 best = (d, w)
-        return best[1] if best and best[0] <= 5.0 else None
+        if best and best[0] <= 5.0:
+            return best[1], None
+        # The ground could not place it either. Only now is it disputed: it
+        # names a ward's village, nothing else is near, and one of the name or
+        # the stored position must be wrong. Gorobuna is the live case - its
+        # school sits 5.6 km from the recorded village, so before this the
+        # ward came out with no school at all rather than with a question.
+        return None, far_named
 
-    here = [p for p in pts if owner(p) == ward]
-    print(f"{ward}: {len(vills)} villages placed, {len(here)} facility points")
+    owned = [(p, *owner(p)) for p in pts]
+    here = [p for p, w, _d in owned if w == ward]
+    disputed = [p for p, _w, d in owned if d == ward]
+    print(f"{ward}: {len(vills)} villages placed, {len(here)} facility points"
+          + (f", {len(disputed)} DISPUTED" if disputed else ""))
+    for p in disputed:
+        print(f"    disputed: {p['name']}")
 
-    draw(ward, vills, here)
+    draw(ward, vills, here, disputed)
 
 
-def draw(ward, vills, pts):
+def draw(ward, vills, pts, disputed=()):
     roads, foot, boundary, _vg, _sa = load()
     from pyproj import Transformer
     import geopandas as gpd
@@ -213,6 +246,13 @@ def draw(ward, vills, pts):
         x, y = to_utm.transform(p["lon"], p["lat"])
         xs.append(x); ys.append(y)
     for p in pts:
+        x, y = to_utm.transform(p["lon"], p["lat"])
+        xs.append(x); ys.append(y)
+    # Disputed points stretch the frame too. They are the reason the frame
+    # sometimes has to be wide: on ward 18 they sit 5.5 km from the village,
+    # and leaving them out drew a legend entry for marks that were off the
+    # edge of the paper - a map promising something it does not show.
+    for p in disputed:
         x, y = to_utm.transform(p["lon"], p["lat"])
         xs.append(x); ys.append(y)
     cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
@@ -252,6 +292,22 @@ def draw(ward, vills, pts):
         used[lab] = (m, c, ms)
         ax.plot(x, y, marker=m, ms=ms, mfc=c, mec="#FFFFFF", mew=0.8,
                 ls="none", zorder=8)
+
+    # Points named for one of this ward's villages but standing more than
+    # 3 km from where that village is recorded. Drawn hollow and in red,
+    # because the map must not claim them for the ward and must not pretend
+    # they are not there. Ward 18 Gorobuna is the live case.
+    for p in disputed:
+        x, y = to_utm.transform(p["lon"], p["lat"])
+        ax.plot(x, y, marker="o", ms=9.5, mfc="none", mec="#C0392B", mew=2.0,
+                ls="none", zorder=11)
+        ax.annotate(p["name"], (x, y), xytext=(0, 12),
+                    textcoords="offset points", ha="center", fontsize=6.6,
+                    color="#C0392B", fontweight="bold", zorder=12,
+                    path_effects=[pe.withStroke(linewidth=2.4,
+                                                foreground="#FFFFFF")])
+    if disputed:
+        used["Named for this ward, position disputed"] = ("o", "#C0392B", 8.0)
 
     inst_marks = []
     for key, group in insts.items():
@@ -359,7 +415,9 @@ def draw(ward, vills, pts):
 
     people = sum(v[4] for v in vills)
     ax.set_title(f"Ward {ward} — {len(vills)} villages, {people:,} people, "
-                 f"{len(insts)} facilities from {len(pts)} recorded points",
+                 f"{len(insts)} facilities from {len(pts)} recorded points"
+                 + (f"  ·  {len(disputed)} more named for this ward but "
+                    f"recorded far from it" if disputed else ""),
                  fontsize=13, color=INK, pad=12, loc="left")
     shared = [g for g in groups if len(g["names"]) > 1]
     if shared:
