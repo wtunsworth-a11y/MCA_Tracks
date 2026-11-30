@@ -126,6 +126,57 @@ I broke it in the one place where it was most alarming to be wrong.
   files Will said must be rebuilt on every drop. The 15 Nov rebuild would have
   taken them. Commit the deliverables.
 
+## The Drive connector has a 10 MB ceiling. Below it, no token is needed.
+
+Measured 30 Nov 2026, not guessed, after three sessions of asking Will to paste
+a `ya29.` token.
+
+`mcp__Google_Drive__download_file_content` **saves to a file on disk** and does
+NOT pour base64 into the context window. That was the thing I had wrong: for
+anything under the limit there is no reason to ask for a token at all, and no
+context cost either. A 9.9 MB zip came down intact, byte-identical to the same
+file fetched with a token.
+
+The limit is a hard 10 MB and the error says so plainly: the 288 MB Zone 10
+KMZ is refused with "over Google's 10 MB limit for downloads through this
+connector... Trying again won't help." So:
+
+| What | Route |
+| --- | --- |
+| under 10 MB | the connector, no token, lands on disk |
+| over 10 MB | a `ya29.` token and `scripts/fetch_kmz_member.py` |
+
+`read_file_content` is NOT the fallback for these. It returns an EMPTY string
+for a KML uploaded as `text/xml`, as `text/plain`, and as
+`application/vnd.google-earth.kml+xml`. Its own supported-types list excludes
+KMZ. Do not reach for it on geodata; use `download_file_content`.
+
+### So the giant archives are now split, once
+
+`KML extracted - no photos`, folder `1WK-hfl7dR4-D3flx3sKo5XVv3b2-lTjr`, inside
+the MCA_Tracks folder. It holds the doc.kml lifted out of each of the ten
+archives too big for the connector - 4.4 GB of archive, 1.2 MB of placemarks -
+as `application/vnd.google-earth.kml+xml`, which round-trips losslessly and
+opens in Google Earth. Every one is far under 10 MB, so they are reachable
+from any future session with no token and no ranged trick.
+
+A token is now needed ONLY at the moment a NEW archive over 10 MB lands. Split
+it into that folder the same day and it never needs one again.
+
+The two uploads that are zips of archives were left whole on purpose: the
+9.9 MB one is under the ceiling, and scattering its 28 tracks as 28 more files
+would clutter Russell's folder for nothing.
+
+### Two traps found the hard way
+
+A sanitiser that truncates a filename can eat its extension. Mine cut names to
+90 characters before testing for `.kmz`, so five members of a zip were skipped
+in silence. Truncate the STEM and keep the extension, and test the extension
+on the ORIGINAL name.
+
+A file reference `sha256:<hex>:<path>` fails if a directory in the path ends in
+a dot. Copy to a clean path rather than fighting it.
+
 ## Working rules he has set
 
 - Cross check names AND positions before announcing anything. A facility named
