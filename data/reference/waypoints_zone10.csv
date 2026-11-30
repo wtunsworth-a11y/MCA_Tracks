@@ -1,0 +1,86 @@
+# Zone 10: Gora and Gorobuna, recorded 25-28 November 2026.
+#
+# Extracted from 'Zone_10_Track_Records__Coordinates_of_Government__Church
+# _Facilities.kmz', uploaded by russellmuraba71@gmail.com on 29 Nov 2026.
+# 288,592,751 bytes, 109 members, 108 of them photographs. Only doc.kml was
+# fetched by ranged request - about 38 KB moved instead of 288 MB, so 99.99%
+# of the archive, the photographs included, stays in Google Drive where it
+# belongs: over GitHub's blob limit many times and showing identifiable people
+# and precise settlement locations.
+#
+# This drop holds TRACKS AND WAYPOINTS TOGETHER, as the Marase drop did. The
+# five LineStrings go to merge_tracks.py from data/raw; only the 38 Point
+# placemarks are here.
+#
+# IT CLOSES THE LAST TWO EMPTY WARDS. Gora and Gorobuna were the only wards of
+# the eighteen with no facility collected at all, and the zone model has had
+# zone 10 at 398.7 km2 and 1,291 people with 96% of its area resting on a
+# guess - the worst-covered zone in the MCA.
+#
+# Read the note column before treating anything here as a service in use:
+#
+#   Gorobuna Elementary School is CLOSED, since 2023, and its teacher's house
+#   is vacant.
+#
+#   Gora has NO WORKING HEALTH FACILITY. The old aid post site is "just
+#   overgrown grasses... No building seen here", and the CHW house was built
+#   for a health worker who never came, because the aid post was never
+#   re-established.
+#
+#   One of the four Gora Primary School buildings is incomplete and not in
+#   use. The rest, and both teacher houses, are in use.
+#
+# Four hamlets of Gora are named here - Anahabe, Borohojo, Kero and Kinado -
+# and Rojebe is named as a hamlet of Gorobuna. Kinado also stands in the ward
+# profile and the footprints as a place in its own right; Russell calls it
+# "the hamlet of Gora". That needs Will, not a script: a hamlet inside a
+# village polygon is exactly the case he set out, where one village has area
+# and contains several named points.
+#
+# Gora Old Airstrip is history rather than infrastructure: cleared 1961, first
+# landing 1963 by Mission Aviation Fellowship. Not a working airstrip.
+#
+# Names are exactly as recorded in the field, with the capture timestamp split
+# out of the name into its own column. Nothing has been renamed or reconciled
+# against our own places here; that happens downstream where it can be
+# reviewed.
+#
+name,recorded,lon,lat,ele_m,accuracy_m,note,photos,photo_files
+Atog creek,2026-11-27T10:34:07,148.1658570,-9.0348645,544.0,3.6,,2,files/1000065169.jpg files/1000065170.jpg
+Budo creek,2026-11-26T17:58:08,148.1505480,-9.0345108,533.0,2.0,,1,files/1000065099.jpg
+Gora Baptist Church,2026-11-28T13:45:01,148.2895549,-9.0654247,892.0,6,Building in use,3,files/1000065361.jpg files/1000065359.jpg files/1000065362.jpg
+Gora Christian Outreach Center (COC) Church Building,2026-11-26T06:53:57,148.2384781,-9.0009218,635.0,5,Building in use,2,files/1000065036.jpg files/1000065037.jpg
+Gora CHW house,2026-11-26T07:03:22,148.2384264,-9.0014023,677.0,3.2,"The building was built for a CHW to occupy & serve the surrounding communities. Since the aid post was not re-established, no CHW came. The building is currently being used temporarily by a Primary School Teacher, as his house is yet to be constructed.",1,files/1000065043.jpg
+Gora Elementary School Assistant Teacher's house,2026-11-26T06:59:37,148.2382456,-9.0011135,660.0,4.1,Building in use,1,files/1000065041.jpg
+Gora Elementary School Buildings,2026-11-26T06:51:06,148.2381144,-9.0002898,634.0,4.1,Building in use,2,files/1000065034.jpg files/1000065035.jpg
+Gora Elementary School Teacher in Charge house,2026-11-26T06:57:40,148.2381479,-9.0008463,639.0,2.7,Building in use,1,files/1000065039.jpg
+Gora Old Aidpost Site,2026-11-26T07:01:18,148.2382883,-9.0016277,671.0,4.2,Seen here today is just overgrown grasses that once stood the Aidpost. No building seen here.,1,files/1000065042.jpg
+Gora Old Airstrip,2026-11-26T06:25:31,148.2361104,-9.0023175,604.0,3.5,"The airstrip was first cleared in 1961. The first flight landed in 1963, an aircraft owned by Mission Aviation Fellowship (MAF) It was a one engine aircraft. Christian missionaries were flown into Gora to carry out evangelism ministries in the Omie area. The last flight out from Gora airstrip was in April 2005 by MAF Twin Otter aircraft. A mother in labor & a patient from Kinado hamlet were picked up by the aircraft & flown into Popondetta to seek medical attention at Popondetta General Hospital.",2,files/1000065013.jpg files/1000065020.jpg
+Gora Primary School Building,2026-11-26T06:40:10,148.2377973,-9.0016009,613.0,6,Building in use,2,files/1000065024.jpg files/1000065025.jpg
+Gora Primary School Building,2026-11-26T06:42:17,148.2372322,-9.0015360,616.0,3.4,Building in use,1,files/1000065026.jpg
+Gora Primary School Building,2026-11-26T06:43:38,148.2374203,-9.0016918,622.0,4.1,Building in use,1,files/1000065027.jpg
+Gora Primary School Building,2026-11-26T07:26:34,148.2366191,-9.0012861,745.0,4.5,Building incomplete. Not in use.,1,files/1000065048.jpg
+Gora Primary School Teacher's house,2026-11-26T06:46:12,148.2366983,-9.0004274,623.0,4.2,Building in use,1,files/1000065028.jpg
+Gora Primary School Teacher's house,2026-11-26T06:47:22,148.2371733,-9.0003428,631.0,3.7,Building in use,1,files/1000065029.jpg
+Gora Renewal Church,2026-11-28T08:59:59,148.2409407,-9.0022444,735.0,8,Building in use,2,files/1000065217.jpg files/1000065218.jpg
+Gora village - Anahabe Hamlet,2026-11-26T13:05:45,148.2332500,-9.0031650,738.0,1.7,Anahabe is also another hamlet of Gora village.,3,files/1000065059.jpg files/1000065057.jpg files/1000065060.jpg
+Gora Village - Borohojo Hamlet,2026-11-28T09:06:08,148.2428403,-9.0022797,738.0,3.7,Borohojo is a hamlet of Gora.,2,files/1000065215.jpg files/1000065221.jpg
+Gora Village - Kero Hamlet,2026-11-27T13:59:37,148.2319450,-9.0018867,744.0,1.9,"Kero is a hamlet of Gora village named after a mountain called ""Kero."" The first hamlet was situated at the top of the mountain ""Kero."" It was later relocated to the foot of the mountain. The hamlet consists of family members who moved from Anahabe to settled at the foot of the mountain ""Kero.""",3,files/1000065187.jpg files/1000065199.jpg files/1000065200.jpg
+Gorobuna Elementary School,2026-11-26T17:43:12,148.1495348,-9.0346843,542.0,2.2,Closed since 2023,2,files/1000065102.jpg files/1000065104.jpg
+Gorobuna Elementary School Teacher's house,2026-11-26T17:44:43,148.1496277,-9.0344616,539.0,2.7,Vacant building,1,files/1000065103.jpg
+Gorobuna village,2026-11-26T17:31:12,148.1517637,-9.0331191,541.0,1.7,,3,files/1000065096.jpg files/1000065107.jpg files/1000065098.jpg
+Hiro creek,2026-11-26T14:29:06,148.1978253,-9.0208557,617.0,2.4,,2,files/1000065074.jpg files/1000065075.jpg
+Kinado village,2026-11-26T07:33:24,148.2352922,-9.0006053,743.0,2.4,"The villagers settled three times in Kinado, the hamlet of Gora. The first set up was along the side of the airstrip. After several deaths were spreading across the community believed to be from sorcery, the people in fear of death relocated to Kavoz, a site further down from Kero hamlet across the Kumusi river. A few years went by & the people returned to set up homes once again at Kinado. They lived here for a few years but then there was a land dispute that rose among them that drove the community to set up homes in Bawabehi, another site past Kero hamlet also across the Kumusi river. Part of the community moved to Godibehi to settled there. When the land dispute was resolved, the ward councilor for ward 10 in 1993 brought back the community here for the third time to re-settled them till they remained up to this day.",3,files/1000065050.jpg files/1000065051.jpg files/1000065052.jpg
+Kumusi river,2026-11-26T15:09:52,148.1845584,-9.0189716,564.0,1.9,"The tribe of Omie call the Kumusi river in their language as ""Vavomo.""",2,files/1000065083.jpg files/1000065082.jpg
+Kumusi river,2026-11-27T13:12:59,148.2141590,-9.0138274,653.0,3.6,,2,files/1000065180.jpg files/1000065182.jpg
+Kumusi river,2026-11-27T14:27:56,148.2329750,-9.0021817,735.0,1.9,,2,files/1000065202.jpg files/1000065201.jpg
+Maja river,2026-11-26T13:48:55,148.2136911,-9.0141879,656.0,2.9,,2,files/1000065073.jpg files/1000065072.jpg
+Moro creek,2026-11-26T14:49:42,148.1885356,-9.0212027,556.0,81,,2,files/1000065080.jpg files/1000065081.jpg
+Naino creek,2026-11-26T17:12:21,148.1535243,-9.0317104,517.0,2.6,,1,files/1000065095.jpg
+Rojebe hamlet,,148.1766532,-9.0432058,,,"Rojebe is a hamlet of Gorobuna village located on the mountains between a track that leads from Gorobuna to Singata. The two sub-clans of Sawot, Sopu & Evuraji clans resides here.",3,files/1000065147.jpg files/1000065124.jpg files/1000065144.jpg
+Saint Laurence Gora Anglican Church,2026-11-26T07:22:39,148.2364842,-9.0009975,735.0,2.4,Building in use,2,files/1000065044.jpg files/1000065045.jpg
+Saint Peter's Gorobuna Anglican Church,2026-11-26T17:46:38,148.1498302,-9.0349883,541.0,3.5,Building in use,2,files/1000065105.jpg files/1000065106.jpg
+Singata Renewal Church,,148.2581675,-9.1260824,811.0,,Renewal Church,1,files/p_2026-11-25_06-_20261125_060517.jpg
+Tagun creek,2026-11-28T08:56:46,148.2399254,-9.0027677,734.0,5,,2,files/1000065212.jpg files/1000065213.jpg
+Ve creek,2026-11-26T14:39:51,148.1937232,-9.0220064,614.0,8,,2,files/1000065077.jpg files/1000065078.jpg
+Warange Resting Point,2026-11-25T16:01:19,148.2833469,-9.0246536,1169.0,2.1,"The name ""Warange"" called by locals was the name of a warrior from the Aimapa clan of Gora village. During the cannibalism era, the warrior fought fearlessly against enemy warriors to gain possession of the land. He also had a sister named ""Ebaka."" She was smart and fought against the enemies too. At one point in time, an enemy pursued her to capture her at the top of the mountain now called ""Warenge"" but Warenge the warrior was too smart to react and quickly saved his sister from the enemy. Warenge speared the enemy at the top of the mountain and he died there. Then he beat his chest as a sign of victory over his enemy and called the top of the mountain after his name ""Warange.""",2,files/1000064989.jpg files/1000064993.jpg

@@ -112,9 +112,9 @@ which closes a hole in the network.
 - [ ] **Umuate → Aiari** — 9.8 km direct, against 30.4 km the long way round  `F37`
 - [ ] **Wayei → Umbara** — 10.2 km direct, against 22.3 km the long way round  `F31`
 - [ ] **Tahama → Toma** — 12.7 km direct, against 27.3 km the long way round  `F02`
-- [ ] **Singata → Gora** — 14.0 km direct, against 26.1 km the long way round  `F62`
+- [ ] **Singata → Gora** — 14.1 km direct, against 26.6 km the long way round  `F62`
 - [ ] **Toma → Itokama** — 14.8 km direct, against 35.9 km the long way round  `F13`
-- [ ] **Gora → Popondetta** — 25.9 km direct, against 128.5 km the long way round  `F09`
+- [ ] **Gora → Popondetta** — 25.8 km direct, against 129.0 km the long way round  `F09`
 
 ## 5. Places no recording has ever reached
 
@@ -125,12 +125,12 @@ tie it in, not the length of any particular track.
 | place | km off the network | routes | note |
 |---|---:|---|---|
 | Safia | 42.4 | F25, F30 | CONFIRMED by Will, 4 Oct 2026: there is only one Safia, so this is it - the airstrip at 9d35.70'S 148d38.34'E (Pacific Wrecks). Aiari-Safia is therefore genuinely a 54 km route |
-| Sairope | 22.6 | F42 | OSM village; GeoNames has New Sairope 2 km away. Gora > Asafa > Sairope is then a consistent westward chain, which is the corroboration |
+| Sairope | 17.1 | F42 | OSM village; GeoNames has New Sairope 2 km away. Gora > Asafa > Sairope is then a consistent westward chain, which is the corroboration |
 | Tedebedi | 15.6 | F29, F60 | also written Tetebedi; confirmed by Will, 3 Oct 2026: Tetebedi/Tedebedi is OUTSIDE the conservation area, so Anatua-Tetebedi and Kuai-Tedebedi-Emoriva run beyond the boundary |
-| Asafa | 15.2 | F42, F59 | OSM village 15 km WNW of Gora. (An Asafa 406 km away in Eastern Highlands was rejected) |
 | Babarobo | 14.0 | F25 | OSM village, and it sits almost exactly on the Biriri-Safia line, which is the leg the list puts it in |
-| Gorobuna | 7.0 | F43, F59 |  |
+| Asafa | 7.9 | F42, F59 | OSM village 15 km WNW of Gora. (An Asafa 406 km away in Eastern Highlands was rejected) |
 | Peroroda | 6.1 | H02 | OSM village. 20 km from where the route implied, but that anchor is the weak Bareji cluster, so the distance proves little either way - worth a check |
+| Gorobuna | 2.9 | F43, F59 |  |
 | Warisota | 1.6 | F17 | OSM village beside Embi. AMBIGUOUS: GeoNames has another Warisota 13 km north and OSM a New Warisota 45 km west - this is the one the route fits |
 | Old Cardamom factory | 1.0 | R04 |  |
 | Emo | 0.9 | F03 | OSM village east of Sigara; GeoNames agrees within 1 km. NOT the Emo River / Emo Station near Kokoda, 45 km west - the name is used twice in Oro |

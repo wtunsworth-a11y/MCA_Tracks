@@ -120,12 +120,12 @@ The whole round is about **247 km** of travel measured in straight lines between
 - Nothing to collect here - this stop is on the way, or is one end
   of a walk that needs recording.
 
-**WALK TO GORA AND RECORD IT.** About 14.0 km.
+**WALK TO GORA AND RECORD IT.** About 14.1 km.
 
 
 ## 7. Gora
 
-`-9.0022, 148.2426`  (GPS-inferred)
+`-9.0015, 148.2389`  (GPS-inferred)
 
 > **Gora is one village with three hamlets, sometimes called villages, all close together - write down which hamlet each one is in.**
 
@@ -138,7 +138,7 @@ The whole round is about **247 km** of travel measured in straight lines between
 - **COLLECT** Airstrip
   - ward 10 Gora, reported *Closed 1988, to re-open*
 
-**WALK TO SAIROPE AND RECORD IT.** About 23.6 km.
+**WALK TO SAIROPE AND RECORD IT.** About 23.2 km.
 
 
 ## 8. Sairope

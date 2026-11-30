@@ -11,6 +11,7 @@ name,type,village,ward,km_to_village,latitude,longitude
 Aiyari old aidpost,aid post,Aiari,Aiari,0.0,-9.3514312,148.2198087
 Dea Aid Post,aid post,Dea,Dea,0.63,-9.0587651,148.3272539
 Ese Bible Institute (EBI) Aid Post,aid post,Numba/Siurana,Siurani,0.03,-9.0505517,148.3657317
+Gora Old Aidpost,aid post,Kinado,Gora,0.03,-9.0016277,148.2382883
 Jaure Old Aidpost,aid post,Jaure,Jaure,0.7,-9.27886,148.1536433
 Kokoro Aid Post,aid post,Kokoro,Kokoro,0.06,-9.1682427,148.270917
 Old Site of Dareki Aidpost,aid post,Dareki,Kawowoki,0.0,-9.1005383,148.4310883
@@ -21,6 +22,7 @@ Yoivi Community Aid Post,aid post,Yoivi,Yoivi,0.0,-9.1404583,148.4502217
 Afore Airstrip,airstrip,Afore Govt Station,Niniuri,0.0,-9.1396567,148.39
 Aiyari old airstrip,airstrip,Aiari,Aiari,1.07,-9.3393317,148.2184633
 Awaru Old Airstrip,airstrip,Awaru,Kaura,0.0,-9.0730017,148.38864
+Gora Old Airstrip,airstrip,Kero,Gora,0.05,-9.0023175,148.2361104
 Itokama Airstrip,airstrip,Itokama / Itokama station,Ufia,0.0,-9.1996602,148.2649699
 Jaure old airstrip,airstrip,Jaure,Jaure,0.13,-9.2767486,148.1487549
 Old Dea Airstrip,airstrip,Dea,Dea,0.7,-9.0581295,148.3268829
@@ -34,6 +36,8 @@ Dareki Elementary School,elementary school,Dareki,Kawowoki,0.02,-9.0991224,148.4
 Dea & Ugunomo 2 in 1 Elementary building,elementary school,Ugunomu,Dea,0.66,-9.0579463,148.3265061
 Dea & Ugunomo Elementary classroom,elementary school,Ugunomu,Dea,0.69,-9.0575549,148.3266471
 Dea Elementary School,elementary school,Dea,Dea,0.77,-9.0577222,148.3262936
+Gora Elementary School,elementary school,Kinado,Gora,0.0,-9.0007499,148.2381693
+Gorobuna Elementary School,elementary school,Gorobuna,Gorobuna,5.46,-9.034573,148.1495812
 Itokama Elementary School,elementary school,Itokama / Itokama station,Ufia,0.04,-9.1999222,148.2636776
 Jorura Elementary School,elementary school,Jorura,Natanga,0.0,-9.0879883,148.3057567
 Kaura Elementary School,elementary school,Kaura,Kaura,0.04,-9.064015,148.3818167
@@ -59,6 +63,7 @@ Afore DDA Office,office,Afore Govt Station,Niniuri,0.0,-9.1408467,148.38757
 Afore Primary School,primary school,Afore Govt Station,Niniuri,0.01,-9.1376777,148.3879812
 Aguido Primary School,primary school,Yoivi,Yoivi,0.0,-9.1409328,148.4491864
 Dea Primary School,primary school,Dea,Dea,0.77,-9.057436,148.3272931
+Gora Primary School,primary school,Kinado,Gora,0.0,-9.0011475,148.2371567
 Itokama Primary School,primary school,Itokama / Itokama station,Ufia,0.04,-9.1983688,148.2640341
 Koruwo Primary School,primary school,Koruwo,Tahama,0.04,-9.116437,148.3085292
 Sakarina Primary School,primary school,Sila 2 / Sakarina / Sila 1,Koeno,0.06,-9.0653675,148.3688629

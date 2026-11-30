@@ -1,0 +1,3958 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Zone_10_Track_Records__Coordinates_of_Government__Church_Facilities</name>
+	<atom:author><atom:name>Locus (Android)</atom:name></atom:author>
+	<Style id="-24171507">
+		<IconStyle>
+			<Icon><href>files/-24171507.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1024019550">
+		<IconStyle>
+			<Icon><href>files/1024019550.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1948003784">
+		<IconStyle>
+			<Icon><href>files/1948003784.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1811829168">
+		<IconStyle>
+			<Icon><href>files/1811829168.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-318802342">
+		<IconStyle>
+			<Icon><href>files/-318802342.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-457884476">
+		<IconStyle>
+			<Icon><href>files/-457884476.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-42209386">
+		<IconStyle>
+			<Icon><href>files/-42209386.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1294914076">
+		<IconStyle>
+			<Icon><href>files/1294914076.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1637366023">
+		<IconStyle>
+			<Icon><href>files/1637366023.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-1571134455">
+		<IconStyle>
+			<Icon><href>files/-1571134455.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="870646961">
+		<IconStyle>
+			<Icon><href>files/870646961.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1391321092">
+		<IconStyle>
+			<Icon><href>files/1391321092.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-685039642">
+		<IconStyle>
+			<Icon><href>files/-685039642.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="59882579">
+		<IconStyle>
+			<Icon><href>files/59882579.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-2145232875">
+		<IconStyle>
+			<Icon><href>files/-2145232875.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-847385752">
+		<IconStyle>
+			<Icon><href>files/-847385752.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1501768738">
+		<IconStyle>
+			<Icon><href>files/1501768738.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="file:///storage/emulated/0/Android/data/menion.android.locus/files/Locus/data/import/Singata_Renewal_Church_001/files/-143982244.png">
+		<IconStyle>
+			<Icon><href>files/file-storageemulated0Androiddatamenion.android.locusfilesLocusdataimportSingata_Renewal_Church_001files-143982244.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-1721276402">
+		<IconStyle>
+			<Icon><href>files/-1721276402.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="617759638">
+		<IconStyle>
+			<Icon><href>files/617759638.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="695259862">
+		<IconStyle>
+			<Icon><href>files/695259862.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-1171636890">
+		<IconStyle>
+			<Icon><href>files/-1171636890.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="153612799">
+		<IconStyle>
+			<Icon><href>files/153612799.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1380552300">
+		<IconStyle>
+			<Icon><href>files/1380552300.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-718955998">
+		<IconStyle>
+			<Icon><href>files/-718955998.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-1190212669">
+		<IconStyle>
+			<Icon><href>files/-1190212669.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1582911291">
+		<IconStyle>
+			<Icon><href>files/1582911291.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-1741753864">
+		<IconStyle>
+			<Icon><href>files/-1741753864.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-1956281125">
+		<IconStyle>
+			<Icon><href>files/-1956281125.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1399691452">
+		<IconStyle>
+			<Icon><href>files/1399691452.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-373488101">
+		<IconStyle>
+			<Icon><href>files/-373488101.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1256913830">
+		<IconStyle>
+			<Icon><href>files/1256913830.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-299404211">
+		<IconStyle>
+			<Icon><href>files/-299404211.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-1593604526">
+		<IconStyle>
+			<Icon><href>files/-1593604526.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1856029573">
+		<IconStyle>
+			<Icon><href>files/1856029573.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-1643170168">
+		<IconStyle>
+			<Icon><href>files/-1643170168.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="-1846902989">
+		<IconStyle>
+			<Icon><href>files/-1846902989.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="1680237510">
+		<IconStyle>
+			<Icon><href>files/1680237510.png</href></Icon>
+			<hotSpot x="0.5" y="0.0" xunits="fraction" yunits="fraction" />
+		</IconStyle>
+	</Style>
+	<Style id="track004">
+		<LineStyle>
+			<color>b3ff0000</color>
+			<width>6.0</width>
+		</LineStyle>
+	</Style>
+	<Style id="track003">
+		<LineStyle>
+			<color>b3ff0000</color>
+			<width>6.0</width>
+		</LineStyle>
+	</Style>
+	<Style id="track005">
+		<LineStyle>
+			<color>b3ff0000</color>
+			<width>6.0</width>
+		</LineStyle>
+	</Style>
+	<Style id="track002">
+		<LineStyle>
+			<color>b3ff0000</color>
+			<width>6.0</width>
+		</LineStyle>
+	</Style>
+	<Style id="track001">
+		<LineStyle>
+			<color>b3ff0000</color>
+			<width>6.0</width>
+		</LineStyle>
+	</Style>
+<Placemark>
+	<name>Gora CHW house 2026-11-26 07:03:22</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065043.jpg" target="_blank"><img src="files/1000065043.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+The building was built for a CHW to occupy & serve the surrounding communities. Since the aid post was not re-established, no CHW came. <br />The building is currently being used temporarily by a Primary School Teacher, as his house is yet to be constructed.
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">677 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">6.7 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">27 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">3.2 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-28 05:40:53</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1680237510</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065043.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2384264,-9.0014023,677.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T07:06:28Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Christian Outreach Center (COC) Church Building 2026-11-26 06:53:57</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065036.jpg" target="_blank"><img src="files/1000065036.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065037.jpg" target="_blank"><img src="files/1000065037.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">635 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">10.0 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">118 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">5 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 11:52:33</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-1956281125</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065036.jpg</lc:attachment>
+		<lc:attachment>files/1000065037.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2384781,-9.0009218,635.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T06:54:21Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Elementary School Assistant Teacher&apos;s house 2026-11-26 06:59:37</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065041.jpg" target="_blank"><img src="files/1000065041.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">660 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">1.6 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">7 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">4.1 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 20:20:52</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-1571134455</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065041.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2382456,-9.0011135,660.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T07:00:08Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Elementary School Buildings 2026-11-26 06:51:06</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065034.jpg" target="_blank"><img src="files/1000065034.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065035.jpg" target="_blank"><img src="files/1000065035.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">634 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">14.1 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">82 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">4.1 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 20:20:09</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#153612799</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065034.jpg</lc:attachment>
+		<lc:attachment>files/1000065035.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2381144,-9.0002898,634.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T06:51:28Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Elementary School Teacher in Charge house 2026-11-26 06:57:40</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065039.jpg" target="_blank"><img src="files/1000065039.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">639 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">11.3 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">248 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">2.7 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 11:52:33</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-1643170168</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065039.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2381479,-9.0008463,639.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T06:58:09Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Old Aidpost Site 2026-11-26 07:01:18</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065042.jpg" target="_blank"><img src="files/1000065042.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Seen here today is just overgrown grasses that once stood the Aidpost. No building seen here.
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">671 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">16.4 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">179 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">4.2 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-28 06:59:02</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-847385752</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065042.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2382883,-9.0016277,671.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T07:01:50Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Old Airstrip 2026-11-26 06:25:31</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065013.jpg" target="_blank"><img src="files/1000065013.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065020.jpg" target="_blank"><img src="files/1000065020.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+The airstrip was first cleared in 1961.<br />The first flight landed in 1963, an aircraft owned by Mission Aviation Fellowship (MAF) It was a one engine aircraft. Christian missionaries were flown into Gora to carry out evangelism ministries in the Omie area.<br />The last flight out from Gora airstrip was in April 2005 by MAF Twin Otter aircraft. A mother in labor & a patient from Kinado hamlet were picked up by the aircraft & flown into Popondetta to seek medical attention at Popondetta General Hospital.
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">604 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">2.2 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">242 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">3.5 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 11:52:33</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-1190212669</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065013.jpg</lc:attachment>
+		<lc:attachment>files/1000065020.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2361104,-9.0023175,604.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T06:25:57Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Primary School Building 2026-11-26 06:40:10</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065024.jpg" target="_blank"><img src="files/1000065024.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065025.jpg" target="_blank"><img src="files/1000065025.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">613 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">16.3 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">184 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">6 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 11:52:33</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#695259862</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065024.jpg</lc:attachment>
+		<lc:attachment>files/1000065025.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2377973,-9.0016009,613.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T06:40:31Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Primary School Building 2026-11-26 06:42:17</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065026.jpg" target="_blank"><img src="files/1000065026.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">616 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">16.3 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">131 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">3.4 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 20:18:39</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-457884476</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065026.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2372322,-9.0015360,616.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T06:42:33Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Primary School Building 2026-11-26 06:43:38</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065027.jpg" target="_blank"><img src="files/1000065027.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">622 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">5.7 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">5 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">4.1 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 20:18:24</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-373488101</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065027.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2374203,-9.0016918,622.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T06:43:51Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Primary School Building 2026-11-26 07:26:34</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065048.jpg" target="_blank"><img src="files/1000065048.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building incomplete. Not in use.
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">745 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">8.9 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">176 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">4.5 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 20:19:16</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-24171507</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065048.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2366191,-9.0012861,745.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T07:27:06Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Primary School Teacher&apos;s house 2026-11-26 06:46:12</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065028.jpg" target="_blank"><img src="files/1000065028.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">623 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">34.7 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">235 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">4.2 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 11:52:33</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#870646961</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065028.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2366983,-9.0004274,623.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T06:46:31Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Primary School Teacher&apos;s house 2026-11-26 06:47:22</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065029.jpg" target="_blank"><img src="files/1000065029.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">631 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">7.6 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">329 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">3.7 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 11:52:33</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1501768738</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065029.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2371733,-9.0003428,631.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T06:47:46Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Kinado village 2026-11-26 07:33:24</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065050.jpg" target="_blank"><img src="files/1000065050.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065051.jpg" target="_blank"><img src="files/1000065051.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065052.jpg" target="_blank"><img src="files/1000065052.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+The villagers settled three times in Kinado, the hamlet of Gora. The first set up was along the side of the airstrip. After several deaths were spreading across the community believed to be from sorcery, the people in fear of death relocated to Kavoz, a site further down from Kero hamlet across the Kumusi river. A few years went by & the people returned to set up homes once again at Kinado. They lived here for a few years but then there was a land dispute that rose among them that drove the community to set up homes in Bawabehi, another site past Kero hamlet also across the Kumusi river.  Part of the community moved to Godibehi to settled there. When the land dispute was resolved, the ward councilor for ward 10 in 1993 brought back the community here for the third time to re-settled them till they remained up to this day.
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">743 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">7.7 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">66 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">2.4 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-28 23:10:57</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1294914076</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065050.jpg</lc:attachment>
+		<lc:attachment>files/1000065051.jpg</lc:attachment>
+		<lc:attachment>files/1000065052.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2352922,-9.0006053,743.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T07:33:51Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Saint Laurence Gora Anglican Church 2026-11-26 07:22:39</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065044.jpg" target="_blank"><img src="files/1000065044.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065045.jpg" target="_blank"><img src="files/1000065045.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">735 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">2.3 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">248 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">2.4 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 11:52:33</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-42209386</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065044.jpg</lc:attachment>
+		<lc:attachment>files/1000065045.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2364842,-9.0009975,735.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T07:23:15Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Warange Resting Point 2026-11-25 16:01:19</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000064989.jpg" target="_blank"><img src="files/1000064989.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000064993.jpg" target="_blank"><img src="files/1000064993.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+The name "Warange" called by locals was the name of a warrior from the Aimapa clan of Gora village. During the cannibalism era, the warrior fought fearlessly against enemy warriors to gain possession of the land. He also had a sister named "Ebaka." She was smart and fought against the enemies too. At one point in time, an enemy pursued her to capture her at the top of the mountain now called "Warenge" but Warenge the warrior was too smart to react and quickly saved his sister from the enemy. Warenge speared the enemy at the top of the mountain and he died there. Then he beat his chest as a sign of victory over his enemy and called the top of the mountain after his name "Warange."
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">1169 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">1.0 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">311 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">2.1 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-28 07:23:31</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#59882579</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000064989.jpg</lc:attachment>
+		<lc:attachment>files/1000064993.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2833469,-9.0246536,1169.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-25T16:01:39Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora village - Anahabe Hamlet 2026-11-26 13:05:45</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065059.jpg" target="_blank"><img src="files/1000065059.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065057.jpg" target="_blank"><img src="files/1000065057.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065060.jpg" target="_blank"><img src="files/1000065060.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Anahabe is also another hamlet of Gora village.
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">738 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">0.0 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">115 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">1.7 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-28 23:17:56</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1380552300</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065059.jpg</lc:attachment>
+		<lc:attachment>files/1000065057.jpg</lc:attachment>
+		<lc:attachment>files/1000065060.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2332500,-9.0031650,738.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T13:06:10Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Maja river 2026-11-26 13:48:55</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065073.jpg" target="_blank"><img src="files/1000065073.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065072.jpg" target="_blank"><img src="files/1000065072.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">656 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">1.2 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">109 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">2.9 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 13:49:46</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-718955998</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065073.jpg</lc:attachment>
+		<lc:attachment>files/1000065072.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2136911,-9.0141879,656.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T13:49:06Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Hiro creek 2026-11-26 14:29:06</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065074.jpg" target="_blank"><img src="files/1000065074.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065075.jpg" target="_blank"><img src="files/1000065075.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">617 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">1.2 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">252 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">2.4 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 14:32:28</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1948003784</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065074.jpg</lc:attachment>
+		<lc:attachment>files/1000065075.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1978253,-9.0208557,617.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T14:29:22Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Ve creek 2026-11-26 14:39:51</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065077.jpg" target="_blank"><img src="files/1000065077.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065078.jpg" target="_blank"><img src="files/1000065078.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">614 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">17.2 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">214 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">8 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 14:40:49</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1856029573</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065077.jpg</lc:attachment>
+		<lc:attachment>files/1000065078.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1937232,-9.0220064,614.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T14:40:07Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Moro creek 2026-11-26 14:49:42</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065080.jpg" target="_blank"><img src="files/1000065080.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065081.jpg" target="_blank"><img src="files/1000065081.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">556 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">3.3 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">229 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">81 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 14:50:29</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-1721276402</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065080.jpg</lc:attachment>
+		<lc:attachment>files/1000065081.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1885356,-9.0212027,556.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T14:49:57Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Kumusi river 2026-11-26 15:09:52</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065083.jpg" target="_blank"><img src="files/1000065083.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065082.jpg" target="_blank"><img src="files/1000065082.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+The tribe of Omie call the Kumusi river in their language as "Vavomo."
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">564 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">0.0 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">270 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">1.9 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 21:24:15</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-2145232875</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065083.jpg</lc:attachment>
+		<lc:attachment>files/1000065082.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1845584,-9.0189716,564.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T15:10:27Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Naino creek 2026-11-26 17:12:21</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065095.jpg" target="_blank"><img src="files/1000065095.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">517 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">3.6 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">136 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">2.6 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 17:12:39</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-318802342</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065095.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1535243,-9.0317104,517.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T17:12:39Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gorobuna village 2026-11-26 17:31:12</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065096.jpg" target="_blank"><img src="files/1000065096.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065107.jpg" target="_blank"><img src="files/1000065107.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065098.jpg" target="_blank"><img src="files/1000065098.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">541 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">0.8 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">267 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">1.7 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 20:43:30</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-1741753864</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065096.jpg</lc:attachment>
+		<lc:attachment>files/1000065107.jpg</lc:attachment>
+		<lc:attachment>files/1000065098.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1517637,-9.0331191,541.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T17:31:26Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gorobuna Elementary School 2026-11-26 17:43:12</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065102.jpg" target="_blank"><img src="files/1000065102.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065104.jpg" target="_blank"><img src="files/1000065104.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Closed since 2023
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">542 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">1.8 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">131 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">2.2 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 17:49:44</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1256913830</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065102.jpg</lc:attachment>
+		<lc:attachment>files/1000065104.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1495348,-9.0346843,542.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T17:43:27Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gorobuna Elementary School Teacher&apos;s house 2026-11-26 17:44:43</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065103.jpg" target="_blank"><img src="files/1000065103.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Vacant building
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">539 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">14.2 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">349 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">2.7 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 21:21:35</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-1846902989</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065103.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1496277,-9.0344616,539.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T17:44:51Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Saint Peter&apos;s Gorobuna Anglican Church 2026-11-26 17:46:38</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065105.jpg" target="_blank"><img src="files/1000065105.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065106.jpg" target="_blank"><img src="files/1000065106.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">541 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">26.1 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">142 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">3.5 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 20:42:37</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1024019550</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065105.jpg</lc:attachment>
+		<lc:attachment>files/1000065106.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1498302,-9.0349883,541.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T17:47:04Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Budo creek 2026-11-26 17:58:08</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065099.jpg" target="_blank"><img src="files/1000065099.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">533 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">2.0 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">83 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">2.0 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 17:58:26</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-299404211</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065099.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1505480,-9.0345108,533.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-26T17:58:26Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Rojebe hamlet</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065147.jpg" target="_blank"><img src="files/1000065147.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065124.jpg" target="_blank"><img src="files/1000065124.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065144.jpg" target="_blank"><img src="files/1000065144.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Rojebe is a hamlet of Gorobuna village located on the mountains between a track that leads from Gorobuna to Singata. The two sub-clans of Sawot, Sopu & Evuraji clans resides here.
+<!-- desc_user:end -->
+</td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1399691452</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065147.jpg</lc:attachment>
+		<lc:attachment>files/1000065124.jpg</lc:attachment>
+		<lc:attachment>files/1000065144.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1766532,-9.0432058</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-27T08:23:42Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Atog creek 2026-11-27 10:34:07</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065169.jpg" target="_blank"><img src="files/1000065169.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065170.jpg" target="_blank"><img src="files/1000065170.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">544 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">0.9 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">33 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">3.6 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 10:34:27</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1582911291</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065169.jpg</lc:attachment>
+		<lc:attachment>files/1000065170.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.1658570,-9.0348645,544.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-27T10:34:27Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Kumusi river 2026-11-27 13:12:59</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065180.jpg" target="_blank"><img src="files/1000065180.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065182.jpg" target="_blank"><img src="files/1000065182.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">653 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">1.2 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">58 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">3.6 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 15:33:58</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1637366023</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065180.jpg</lc:attachment>
+		<lc:attachment>files/1000065182.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2141590,-9.0138274,653.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-27T13:13:24Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Village - Kero Hamlet 2026-11-27 13:59:37</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065187.jpg" target="_blank"><img src="files/1000065187.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065199.jpg" target="_blank"><img src="files/1000065199.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065200.jpg" target="_blank"><img src="files/1000065200.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Kero is a hamlet of Gora village named after a mountain called "Kero." The first hamlet was situated at the top of the mountain "Kero."  It was later relocated to the foot of the mountain. The hamlet consists of family members who moved from Anahabe to settled at the foot of the mountain "Kero."
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">744 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">0.0 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">306 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">1.9 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-29 10:00:12</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-1171636890</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065187.jpg</lc:attachment>
+		<lc:attachment>files/1000065199.jpg</lc:attachment>
+		<lc:attachment>files/1000065200.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2319450,-9.0018867,744.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-27T14:01:48Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Kumusi river 2026-11-27 14:27:56</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065202.jpg" target="_blank"><img src="files/1000065202.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065201.jpg" target="_blank"><img src="files/1000065201.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">735 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">0.0 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">179 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">1.9 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 18:03:44</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1391321092</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065202.jpg</lc:attachment>
+		<lc:attachment>files/1000065201.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2329750,-9.0021817,735.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-27T14:28:10Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Tagun creek 2026-11-28 08:56:46</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065212.jpg" target="_blank"><img src="files/1000065212.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065213.jpg" target="_blank"><img src="files/1000065213.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">734 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">6.4 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">69 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">5 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-28 08:57:04</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-685039642</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065212.jpg</lc:attachment>
+		<lc:attachment>files/1000065213.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2399254,-9.0027677,734.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-28T08:57:04Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Renewal Church 2026-11-28 08:59:59</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065217.jpg" target="_blank"><img src="files/1000065217.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065218.jpg" target="_blank"><img src="files/1000065218.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">735 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">1.6 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">333 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">8 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-28 23:05:05</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#1811829168</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065217.jpg</lc:attachment>
+		<lc:attachment>files/1000065218.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2409407,-9.0022444,735.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-28T09:00:19Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Village - Borohojo Hamlet 2026-11-28 09:06:08</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065215.jpg" target="_blank"><img src="files/1000065215.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065221.jpg" target="_blank"><img src="files/1000065221.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Borohojo is a hamlet of Gora.
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">738 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">17.1 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">282 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">3.7 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-28 23:25:34</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#-1593604526</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065215.jpg</lc:attachment>
+		<lc:attachment>files/1000065221.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2428403,-9.0022797,738.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-28T09:06:37Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Gora Baptist Church 2026-11-28 13:45:01</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/1000065361.jpg" target="_blank"><img src="files/1000065361.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065359.jpg" target="_blank"><img src="files/1000065359.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br /><a href="files/1000065362.jpg" target="_blank"><img src="files/1000065362.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Building in use
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">892 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Speed</b></small></td><td align="center" valign="center">22.7 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Azimuth</b></small></td><td align="center" valign="center">331 °</td></tr>
+<tr><td align="left" valign="center"><small><b>Accuracy</b></small></td><td align="center" valign="center">6 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-29 10:08:17</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#617759638</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/1000065361.jpg</lc:attachment>
+		<lc:attachment>files/1000065359.jpg</lc:attachment>
+		<lc:attachment>files/1000065362.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2895549,-9.0654247,892.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-28T13:45:10Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Singata Renewal Church</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td width="100%" align="center"><a href="files/p_2026-11-25_06-_20261125_060517.jpg" target="_blank"><img src="files/p_2026-11-25_06-_20261125_060517.jpg" width="60px" align="right" style="border: 3px white solid;"></a><br /><br />
+<!-- desc_user:start -->
+Renewal Church
+<!-- desc_user:end -->
+</td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Altitude</b></small></td><td align="center" valign="center">811 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-29 10:18:15</td></tr>
+</table></td></tr><tr><td><table width="100%"></table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#file:///storage/emulated/0/Android/data/menion.android.locus/files/Locus/data/import/Singata_Renewal_Church_001/files/-143982244.png</styleUrl>
+	<ExtendedData xmlns:lc="https://www.locusmap.app">
+		<lc:attachment>files/p_2026-11-25_06-_20261125_060517.jpg</lc:attachment>
+	</ExtendedData>
+>	<Point>
+		<coordinates>148.2581675,-9.1260824,811.00</coordinates>
+	</Point>
+	<gx:TimeStamp>
+		<when>2026-11-25T06:09:00Z</when>
+	</gx:TimeStamp>
+</Placemark>
+<Placemark>
+	<name>Natanga to Gora Track Record 2026-11-25 13:28</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Activity</b></small></td><td align="center" valign="center">Walking</td></tr>
+<tr><td align="left" valign="center"><small><b>Distance</b></small></td><td align="center" valign="center">12.5 km</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-25 13:28:11</td></tr>
+<tr><td align="left" valign="center"><small><b>Max. speed</b></small></td><td align="center" valign="center">15.2 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Pace</b></small></td><td align="center" valign="center">31:46 min/km</td></tr>
+<tr><td align="left" valign="center"><small><b>Energy</b></small></td><td align="center" valign="center">8561 KJ</td></tr>
+<tr><td align="left" valign="center"><small><b>Points</b></small></td><td align="center" valign="center">1004</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b></b></small></td><td align="center" valign="center">All</td><td align="center" valign="center">Speed > 0</td></tr>
+<tr><td align="left" valign="center"><small><b>Avg. speed</b></small></td><td align="center" valign="center">1.9 km/h</td><td align="center" valign="center">3.7 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Track time</b></small></td><td align="center" valign="center">6:36:33</td><td align="center" valign="center">3:14:23</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Min. altitude</b></small></td><td align="center" valign="center">745 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Max. altitude</b></small></td><td align="center" valign="center">1166 m</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b></b></small></td><td align="center" valign="center">Elevation</td><td align="center" valign="center">Distance</td></tr>
+<tr><td align="left" valign="center"><small><b>Uphill</b></small></td><td align="center" valign="center">698 m</td><td align="center" valign="center">5256 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Downhill</b></small></td><td align="center" valign="center">-837 m</td><td align="center" valign="center">5891 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Flat</b></small></td><td align="center" valign="center">0 m</td><td align="center" valign="center">1336 m</td></tr>
+</table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#track001</styleUrl>
+	<MultiGeometry>
+		<LineString>
+			<coordinates>
+				148.2894429,-9.0657044,891.50
+				148.2894315,-9.0656211,890.83
+				148.2894203,-9.0655097,892.59
+				148.2894362,-9.0653921,892.45
+				148.2894116,-9.0652592,893.33
+				148.2893869,-9.0651245,896.70
+				148.2893705,-9.0650241,899.54
+				148.2893203,-9.0649385,899.63
+				148.2892540,-9.0648708,901.37
+				148.2892195,-9.0647757,904.35
+				148.2891645,-9.0646782,906.86
+				148.2891254,-9.0645780,906.33
+				148.2890467,-9.0644921,902.58
+				148.2889704,-9.0643778,900.47
+				148.2889151,-9.0642630,899.05
+				148.2888971,-9.0641534,899.23
+				148.2888834,-9.0640016,898.58
+				148.2888426,-9.0639122,897.91
+				148.2888465,-9.0637688,893.86
+				148.2888206,-9.0636422,892.92
+				148.2887125,-9.0634981,895.45
+				148.2886915,-9.0633866,895.08
+				148.2886571,-9.0632843,895.97
+				148.2886298,-9.0631559,894.26
+				148.2885677,-9.0630747,888.64
+				148.2885047,-9.0629727,888.15
+				148.2884618,-9.0628702,887.26
+				148.2883841,-9.0627863,884.71
+				148.2882766,-9.0627034,884.09
+				148.2881890,-9.0626192,885.29
+				148.2881062,-9.0625405,887.03
+				148.2880261,-9.0624395,890.03
+				148.2879848,-9.0623458,891.89
+				148.2879007,-9.0622562,892.57
+				148.2878345,-9.0621922,892.64
+				148.2877678,-9.0621271,893.17
+				148.2877015,-9.0620648,894.21
+				148.2876190,-9.0620129,896.37
+				148.2875348,-9.0619679,899.83
+				148.2874507,-9.0619289,902.23
+				148.2873737,-9.0618801,905.41
+				148.2873017,-9.0618234,905.02
+				148.2872448,-9.0617471,911.21
+				148.2871779,-9.0616798,911.44
+				148.2870998,-9.0616145,912.53
+				148.2870235,-9.0615567,913.55
+				148.2869507,-9.0614970,912.21
+				148.2868689,-9.0614328,910.71
+				148.2868111,-9.0613561,912.15
+				148.2867786,-9.0612694,917.22
+				148.2866475,-9.0612361,914.19
+				148.2865990,-9.0611468,912.47
+				148.2865316,-9.0610551,913.27
+				148.2864649,-9.0609702,913.68
+				148.2864268,-9.0608447,917.66
+				148.2863958,-9.0607164,916.79
+				148.2863579,-9.0606134,916.09
+				148.2863163,-9.0605098,915.77
+				148.2862666,-9.0604023,916.49
+				148.2862302,-9.0602884,916.44
+				148.2862024,-9.0601632,915.47
+				148.2861874,-9.0600672,914.82
+				148.2861615,-9.0599251,913.43
+				148.2861660,-9.0598013,912.00
+				148.2861632,-9.0596907,911.00
+				148.2861059,-9.0595877,912.06
+				148.2860328,-9.0594875,912.50
+				148.2859772,-9.0593783,912.62
+				148.2859171,-9.0592914,915.94
+				148.2858427,-9.0591997,919.10
+				148.2857592,-9.0591596,920.60
+				148.2857003,-9.0590751,920.76
+				148.2857085,-9.0589788,923.40
+				148.2856614,-9.0588856,922.52
+				148.2856099,-9.0587932,926.07
+				148.2855416,-9.0587097,925.05
+				148.2854682,-9.0586146,925.93
+				148.2853605,-9.0585354,926.81
+				148.2852677,-9.0584421,930.31
+				148.2852118,-9.0583528,930.83
+				148.2851619,-9.0582556,931.65
+				148.2851607,-9.0581116,928.93
+				148.2851437,-9.0580144,924.26
+				148.2851132,-9.0579179,920.70
+				148.2850897,-9.0577745,922.33
+				148.2850823,-9.0576607,922.20
+				148.2850626,-9.0575653,923.43
+				148.2850550,-9.0574614,923.39
+				148.2850549,-9.0573465,923.17
+				148.2850747,-9.0572201,922.76
+				148.2851071,-9.0571227,923.49
+				148.2850879,-9.0570292,924.52
+				148.2850843,-9.0569311,927.63
+				148.2850927,-9.0568183,930.85
+				148.2850486,-9.0567362,932.71
+				148.2850622,-9.0566440,932.68
+				148.2850388,-9.0565268,936.14
+				148.2850001,-9.0563906,935.39
+				148.2849583,-9.0562687,935.32
+				148.2849361,-9.0561798,936.10
+				148.2849801,-9.0560927,932.90
+				148.2849987,-9.0559930,937.01
+				148.2850705,-9.0559014,942.21
+				148.2850801,-9.0558014,944.85
+				148.2851171,-9.0557170,947.77
+				148.2851118,-9.0556260,945.34
+				148.2851867,-9.0555712,943.84
+				148.2851954,-9.0554781,943.71
+				148.2852419,-9.0553927,944.02
+				148.2852888,-9.0553130,945.70
+				148.2853041,-9.0552205,943.78
+				148.2853648,-9.0551430,943.75
+				148.2854067,-9.0550555,942.86
+				148.2854100,-9.0549577,944.22
+				148.2854589,-9.0548579,947.96
+				148.2854920,-9.0547721,950.52
+				148.2855375,-9.0546895,949.99
+				148.2856256,-9.0546167,949.43
+				148.2856564,-9.0545252,951.50
+				148.2856962,-9.0544416,951.20
+				148.2857187,-9.0543532,948.24
+				148.2857562,-9.0542692,946.22
+				148.2857905,-9.0541771,943.97
+				148.2857924,-9.0540814,942.56
+				148.2857753,-9.0539883,944.51
+				148.2857929,-9.0538961,945.24
+				148.2858014,-9.0538022,947.24
+				148.2857996,-9.0537099,947.00
+				148.2858369,-9.0536121,947.43
+				148.2858655,-9.0535043,944.15
+				148.2859041,-9.0534155,943.25
+				148.2859465,-9.0532970,945.41
+				148.2859248,-9.0532090,946.87
+				148.2859589,-9.0531203,945.86
+				148.2860006,-9.0530379,948.00
+				148.2860783,-9.0529867,948.67
+				148.2861221,-9.0529013,951.43
+				148.2862357,-9.0528420,955.32
+				148.2862813,-9.0527481,956.10
+				148.2863416,-9.0526675,956.30
+				148.2864333,-9.0525275,959.50
+				148.2864251,-9.0524025,959.75
+				148.2865033,-9.0522975,961.24
+				148.2865683,-9.0522268,961.56
+				148.2866175,-9.0521446,964.36
+				148.2866375,-9.0520482,964.27
+				148.2867059,-9.0519690,964.87
+				148.2867720,-9.0518721,965.67
+				148.2868292,-9.0517632,966.98
+				148.2868137,-9.0516480,967.59
+				148.2868269,-9.0515464,970.39
+				148.2868597,-9.0513909,964.76
+				148.2868318,-9.0512576,965.94
+				148.2868067,-9.0511626,966.13
+				148.2867899,-9.0510425,965.86
+				148.2867836,-9.0509427,965.16
+				148.2868136,-9.0508513,970.05
+				148.2867987,-9.0507224,971.71
+				148.2867192,-9.0506623,970.81
+				148.2866661,-9.0505797,969.75
+				148.2865874,-9.0505148,966.41
+				148.2864622,-9.0504449,964.41
+				148.2864205,-9.0503417,959.63
+				148.2863816,-9.0502296,957.71
+				148.2863904,-9.0501272,959.29
+				148.2864053,-9.0500380,963.15
+				148.2863390,-9.0499339,971.77
+				148.2863536,-9.0498341,979.00
+				148.2863643,-9.0497366,977.88
+				148.2863821,-9.0496472,976.29
+				148.2864250,-9.0495391,977.41
+				148.2864642,-9.0494562,981.41
+				148.2864381,-9.0493672,985.62
+				148.2864298,-9.0492771,986.68
+				148.2864560,-9.0491646,985.79
+				148.2865080,-9.0490903,985.17
+				148.2865298,-9.0489737,984.01
+				148.2865330,-9.0488715,987.29
+				148.2865364,-9.0487807,986.21
+				148.2864733,-9.0487102,984.60
+				148.2864562,-9.0486209,985.14
+				148.2863823,-9.0485343,984.61
+				148.2863432,-9.0484357,986.29
+				148.2862936,-9.0483461,985.41
+				148.2863231,-9.0482562,985.82
+				148.2863456,-9.0481620,990.87
+				148.2863224,-9.0480666,994.40
+				148.2863654,-9.0479748,994.91
+				148.2863764,-9.0478845,998.98
+				148.2863767,-9.0477919,999.67
+				148.2863733,-9.0477002,995.30
+				148.2863859,-9.0475777,995.99
+				148.2864059,-9.0474627,997.83
+				148.2864334,-9.0473658,998.91
+				148.2864138,-9.0472770,1002.27
+				148.2863691,-9.0471979,1002.66
+				148.2863511,-9.0470494,1005.97
+				148.2863401,-9.0469370,1001.70
+				148.2863182,-9.0468455,999.41
+				148.2862933,-9.0467027,999.30
+				148.2862222,-9.0465562,999.62
+				148.2861723,-9.0464757,995.32
+				148.2861685,-9.0463605,1004.26
+				148.2861378,-9.0462730,1010.47
+				148.2861108,-9.0461810,1012.98
+				148.2860252,-9.0459452,1023.03
+				148.2859190,-9.0458853,1023.75
+				148.2859108,-9.0457897,1028.94
+				148.2858897,-9.0457003,1030.48
+				148.2858134,-9.0456384,1029.97
+				148.2858008,-9.0455409,1030.64
+				148.2858103,-9.0454484,1029.71
+				148.2858621,-9.0453498,1031.24
+				148.2858180,-9.0452669,1030.34
+				148.2857958,-9.0451513,1028.97
+				148.2858279,-9.0450610,1025.66
+				148.2858733,-9.0449496,1023.28
+				148.2858964,-9.0448548,1021.30
+				148.2859054,-9.0447597,1018.91
+				148.2859349,-9.0446704,1017.22
+				148.2859286,-9.0445213,1014.59
+				148.2859689,-9.0444080,1017.63
+				148.2859650,-9.0443134,1018.18
+				148.2859748,-9.0442167,1018.23
+				148.2859720,-9.0441215,1022.70
+				148.2859869,-9.0440285,1024.22
+				148.2859696,-9.0439110,1031.65
+				148.2860141,-9.0438246,1034.48
+				148.2859612,-9.0437440,1033.85
+				148.2858803,-9.0436997,1033.63
+				148.2858274,-9.0435939,1040.37
+				148.2857281,-9.0435032,1037.68
+				148.2856752,-9.0434074,1034.52
+				148.2856026,-9.0433071,1034.40
+				148.2855479,-9.0432200,1031.90
+				148.2854917,-9.0431126,1028.43
+				148.2854204,-9.0430495,1028.09
+				148.2853540,-9.0429810,1028.71
+				148.2854052,-9.0428440,1034.54
+				148.2853941,-9.0427503,1037.11
+				148.2853256,-9.0426854,1042.18
+				148.2852601,-9.0425968,1045.67
+				148.2852283,-9.0424748,1050.51
+				148.2851471,-9.0424144,1050.58
+				148.2851291,-9.0423160,1049.70
+				148.2849393,-9.0423147,1046.07
+				148.2848338,-9.0423414,1051.23
+				148.2847593,-9.0422833,1055.86
+				148.2845740,-9.0421083,1056.51
+				148.2845349,-9.0420047,1049.29
+				148.2844934,-9.0419120,1041.28
+				148.2843663,-9.0418508,1038.46
+				148.2843650,-9.0417403,1036.95
+				148.2844070,-9.0416580,1036.50
+				148.2844006,-9.0415655,1035.72
+				148.2843351,-9.0414885,1033.94
+				148.2843221,-9.0413480,1029.57
+				148.2843832,-9.0412800,1025.68
+				148.2844263,-9.0411932,1021.42
+				148.2844854,-9.0411206,1019.54
+				148.2844653,-9.0409817,1014.36
+				148.2844333,-9.0408938,1009.97
+				148.2844453,-9.0407632,1009.74
+				148.2844371,-9.0406673,1008.23
+				148.2844311,-9.0405342,1010.45
+				148.2843834,-9.0404291,1014.20
+				148.2843618,-9.0403363,1012.40
+				148.2843040,-9.0402630,1013.61
+				148.2842296,-9.0402030,1009.33
+				148.2842248,-9.0401070,1010.58
+				148.2841955,-9.0400123,1009.56
+				148.2841424,-9.0399345,1006.84
+				148.2840927,-9.0398570,1008.21
+				148.2840816,-9.0397587,1009.79
+				148.2840812,-9.0396646,1009.56
+				148.2840171,-9.0395957,1010.78
+				148.2839600,-9.0395216,1006.71
+				148.2837942,-9.0394972,1008.03
+				148.2837035,-9.0394644,1007.56
+				148.2836073,-9.0393488,1005.45
+				148.2835782,-9.0392603,1006.33
+				148.2835724,-9.0391642,1007.53
+				148.2835549,-9.0390745,1005.88
+				148.2837340,-9.0387173,1009.11
+				148.2836831,-9.0386381,1008.97
+				148.2837134,-9.0384754,996.38
+				148.2837433,-9.0383823,995.96
+				148.2837854,-9.0382661,1000.39
+				148.2837895,-9.0381598,1000.33
+				148.2837909,-9.0380402,997.73
+				148.2838127,-9.0379460,996.63
+				148.2838582,-9.0372563,992.06
+				148.2838389,-9.0371579,995.65
+				148.2838062,-9.0370632,999.81
+				148.2837706,-9.0369661,1002.90
+				148.2837184,-9.0368863,1003.30
+				148.2836166,-9.0361979,1015.46
+				148.2836251,-9.0360499,1011.20
+				148.2836723,-9.0359541,1011.84
+				148.2837604,-9.0358457,1013.22
+				148.2837672,-9.0357059,1014.34
+				148.2837519,-9.0356116,1012.46
+				148.2838357,-9.0355565,1011.28
+				148.2838297,-9.0354323,1011.64
+				148.2838195,-9.0353376,1012.41
+				148.2838526,-9.0352329,1013.47
+				148.2840487,-9.0345033,1003.92
+				148.2839829,-9.0344072,1004.82
+				148.2840483,-9.0343436,1011.44
+				148.2840344,-9.0342790,1016.18
+				148.2839602,-9.0342209,1018.22
+				148.2838913,-9.0341470,1020.10
+				148.2839306,-9.0339867,1025.97
+				148.2838954,-9.0338946,1031.21
+				148.2839269,-9.0337645,1035.29
+				148.2840769,-9.0336427,1038.49
+				148.2840871,-9.0335084,1037.98
+				148.2840937,-9.0334172,1033.39
+				148.2841850,-9.0333517,1030.89
+				148.2842711,-9.0333162,1031.13
+				148.2842572,-9.0332146,1035.20
+				148.2842243,-9.0330915,1037.81
+				148.2842256,-9.0329982,1036.40
+				148.2841458,-9.0329445,1037.86
+				148.2841033,-9.0328402,1044.09
+				148.2840522,-9.0327466,1046.08
+				148.2840571,-9.0326243,1045.43
+				148.2840547,-9.0325174,1044.43
+				148.2840554,-9.0324219,1051.28
+				148.2840425,-9.0323081,1055.89
+				148.2839995,-9.0322255,1058.82
+				148.2839056,-9.0322248,1062.40
+				148.2838231,-9.0321745,1064.96
+				148.2837669,-9.0321033,1064.94
+				148.2836884,-9.0321496,1065.31
+				148.2836121,-9.0320904,1061.99
+				148.2836115,-9.0319520,1058.86
+				148.2835547,-9.0318788,1043.19
+				148.2835386,-9.0317846,1048.76
+				148.2835788,-9.0316975,1054.15
+				148.2835590,-9.0316087,1078.81
+				148.2835843,-9.0315100,1081.44
+				148.2835551,-9.0314223,1072.91
+				148.2836451,-9.0313096,1071.40
+				148.2836626,-9.0312142,1073.71
+				148.2836915,-9.0311075,1083.79
+				148.2836981,-9.0310146,1088.91
+				148.2837151,-9.0308903,1088.09
+				148.2837015,-9.0307241,1085.98
+				148.2836684,-9.0306351,1083.96
+				148.2836703,-9.0305179,1083.54
+				148.2836493,-9.0304204,1082.99
+				148.2836182,-9.0303248,1083.74
+				148.2836968,-9.0302225,1082.21
+				148.2837487,-9.0301345,1081.59
+				148.2837358,-9.0300446,1081.26
+				148.2837146,-9.0299157,1083.56
+				148.2836846,-9.0298250,1084.40
+				148.2837223,-9.0297268,1084.32
+				148.2837579,-9.0296049,1089.63
+				148.2837694,-9.0295082,1094.42
+				148.2837618,-9.0294104,1097.40
+				148.2837866,-9.0293152,1099.43
+				148.2837915,-9.0292233,1099.93
+				148.2838157,-9.0291346,1097.47
+				148.2838042,-9.0290212,1097.70
+				148.2837774,-9.0289340,1098.27
+				148.2837619,-9.0288436,1097.65
+				148.2837807,-9.0287476,1095.78
+				148.2837933,-9.0286480,1096.25
+				148.2837966,-9.0285498,1094.25
+				148.2837801,-9.0284603,1093.34
+				148.2837351,-9.0283794,1098.01
+				148.2837985,-9.0283075,1098.28
+				148.2838552,-9.0282020,1098.18
+				148.2838061,-9.0281081,1096.65
+				148.2838244,-9.0280086,1100.68
+				148.2838955,-9.0279076,1115.42
+				148.2838975,-9.0278168,1121.84
+				148.2839184,-9.0276663,1125.92
+				148.2839647,-9.0275872,1129.04
+				148.2839618,-9.0274922,1128.93
+				148.2839908,-9.0274046,1126.88
+				148.2840291,-9.0272921,1127.13
+				148.2840876,-9.0271595,1126.52
+				148.2840284,-9.0270449,1125.50
+				148.2840730,-9.0269464,1130.27
+				148.2840128,-9.0268749,1129.09
+				148.2839746,-9.0267791,1131.27
+				148.2840025,-9.0266439,1127.72
+				148.2839956,-9.0265519,1127.77
+				148.2839986,-9.0264528,1126.19
+				148.2840111,-9.0263525,1124.89
+				148.2840249,-9.0262492,1129.16
+				148.2840072,-9.0261600,1131.23
+				148.2840026,-9.0260616,1132.94
+				148.2840724,-9.0259648,1132.70
+				148.2840639,-9.0258643,1129.61
+				148.2840859,-9.0257759,1128.47
+				148.2840621,-9.0256783,1132.73
+				148.2841067,-9.0255418,1141.26
+				148.2840370,-9.0254777,1145.87
+				148.2840269,-9.0253875,1150.48
+				148.2839358,-9.0253243,1150.89
+				148.2838124,-9.0253035,1151.47
+				148.2837365,-9.0252457,1146.23
+				148.2837726,-9.0251617,1149.04
+				148.2837207,-9.0250843,1152.62
+				148.2836507,-9.0250240,1149.34
+				148.2835736,-9.0249609,1147.70
+				148.2835116,-9.0248869,1147.15
+				148.2834202,-9.0248252,1148.05
+				148.2833262,-9.0246405,1164.36
+				148.2833151,-9.0245413,1164.36
+				148.2832663,-9.0244544,1164.95
+				148.2832426,-9.0243583,1166.16
+				148.2832077,-9.0242707,1161.88
+				148.2831340,-9.0242056,1158.07
+				148.2830340,-9.0241467,1152.10
+				148.2829778,-9.0240706,1145.65
+				148.2828700,-9.0240089,1140.35
+				148.2827488,-9.0239793,1107.00
+				148.2826618,-9.0238583,1109.84
+				148.2826148,-9.0237798,1116.20
+				148.2825334,-9.0237374,1116.98
+				148.2824518,-9.0236968,1110.03
+				148.2823536,-9.0236805,1104.91
+				148.2822645,-9.0236462,1100.91
+				148.2821556,-9.0236319,1098.81
+				148.2820376,-9.0235773,1096.78
+				148.2819005,-9.0235089,1093.92
+				148.2818016,-9.0234658,1091.05
+				148.2816933,-9.0233753,1093.02
+				148.2815869,-9.0233548,1092.59
+				148.2814614,-9.0233296,1092.75
+				148.2813648,-9.0232580,1096.53
+				148.2812618,-9.0231955,1100.28
+				148.2811997,-9.0230847,1102.06
+				148.2811413,-9.0230119,1101.10
+				148.2810988,-9.0229270,1099.10
+				148.2810376,-9.0228479,1097.83
+				148.2809768,-9.0227765,1094.95
+				148.2808872,-9.0226981,1093.27
+				148.2808249,-9.0226160,1094.42
+				148.2807402,-9.0225542,1094.63
+				148.2806580,-9.0225149,1096.26
+				148.2805809,-9.0224669,1098.39
+				148.2804657,-9.0224502,1099.03
+				148.2803686,-9.0224170,1100.98
+				148.2802675,-9.0224248,1100.36
+				148.2801695,-9.0224352,1101.04
+				148.2800761,-9.0224539,1101.20
+				148.2799797,-9.0224768,1100.72
+				148.2798771,-9.0224849,1098.89
+				148.2797830,-9.0224559,1095.41
+				148.2796886,-9.0224190,1094.55
+				148.2795598,-9.0223937,1094.34
+				148.2794608,-9.0223650,1093.58
+				148.2793437,-9.0223464,1094.05
+				148.2791810,-9.0222972,1095.95
+				148.2790710,-9.0222759,1098.18
+				148.2789692,-9.0222165,1098.07
+				148.2789099,-9.0221472,1091.51
+				148.2788531,-9.0220717,1088.57
+				148.2788683,-9.0219778,1089.27
+				148.2788128,-9.0219036,1090.13
+				148.2787816,-9.0217995,1092.08
+				148.2788333,-9.0217186,1089.31
+				148.2788130,-9.0215653,1084.82
+				148.2788185,-9.0214631,1077.56
+				148.2788178,-9.0213619,1076.97
+				148.2787582,-9.0212629,1077.52
+				148.2787423,-9.0211721,1071.98
+				148.2787530,-9.0210765,1066.88
+				148.2788080,-9.0209943,1064.46
+				148.2788661,-9.0208774,1060.04
+				148.2788909,-9.0207866,1057.43
+				148.2789048,-9.0206920,1058.11
+				148.2789327,-9.0205849,1059.56
+				148.2789442,-9.0204952,1059.63
+				148.2789089,-9.0204085,1060.54
+				148.2789675,-9.0202922,1058.35
+				148.2789609,-9.0201919,1056.74
+				148.2789545,-9.0200912,1055.96
+				148.2789761,-9.0199625,1056.51
+				148.2789537,-9.0198433,1059.54
+				148.2789600,-9.0197479,1060.91
+				148.2789203,-9.0196389,1060.89
+				148.2789206,-9.0195230,1063.78
+				148.2788335,-9.0194097,1063.67
+				148.2787619,-9.0193089,1063.49
+				148.2787145,-9.0192298,1062.93
+				148.2787272,-9.0191400,1060.17
+				148.2787081,-9.0190500,1056.67
+				148.2786269,-9.0189689,1053.60
+				148.2786309,-9.0188692,1050.07
+				148.2786217,-9.0187773,1047.89
+				148.2786011,-9.0186802,1042.19
+				148.2785617,-9.0185900,1038.69
+				148.2785154,-9.0185053,1035.30
+				148.2784797,-9.0184221,1029.87
+				148.2784265,-9.0183415,1028.04
+				148.2783464,-9.0182983,1027.87
+				148.2782969,-9.0182183,1025.79
+				148.2782634,-9.0181319,1020.42
+				148.2782461,-9.0180387,1010.75
+				148.2781936,-9.0179628,1008.62
+				148.2781501,-9.0178778,1004.20
+				148.2780908,-9.0178067,1000.96
+				148.2780106,-9.0177319,999.99
+				148.2779389,-9.0176741,999.76
+				148.2778835,-9.0176005,996.16
+				148.2777871,-9.0175626,992.19
+				148.2777354,-9.0174721,987.89
+				148.2776700,-9.0174060,984.20
+				148.2776033,-9.0173390,981.47
+				148.2775545,-9.0172599,982.72
+				148.2775031,-9.0171791,982.49
+				148.2774364,-9.0171149,981.44
+				148.2773749,-9.0170382,972.86
+				148.2772967,-9.0169829,971.42
+				148.2772242,-9.0169133,969.12
+				148.2771291,-9.0168960,967.13
+				148.2769797,-9.0168700,959.98
+				148.2768919,-9.0168400,960.65
+				148.2768113,-9.0167826,961.26
+				148.2767296,-9.0167060,961.01
+				148.2766578,-9.0166409,957.13
+				148.2766575,-9.0165425,952.95
+				148.2766264,-9.0164525,950.51
+				148.2766269,-9.0163552,942.12
+				148.2765742,-9.0162782,938.80
+				148.2765128,-9.0161967,936.19
+				148.2764906,-9.0161068,933.28
+				148.2764422,-9.0160237,931.15
+				148.2764105,-9.0159350,924.49
+				148.2763546,-9.0158556,924.38
+				148.2762938,-9.0157724,927.74
+				148.2762285,-9.0157044,926.47
+				148.2761570,-9.0156461,921.94
+				148.2760575,-9.0155885,920.90
+				148.2759753,-9.0155399,920.35
+				148.2758854,-9.0155077,916.97
+				148.2758221,-9.0154337,913.82
+				148.2757006,-9.0153750,914.84
+				148.2756091,-9.0153096,919.97
+				148.2755387,-9.0152482,921.92
+				148.2754522,-9.0152182,918.44
+				148.2753874,-9.0151511,918.23
+				148.2753004,-9.0151190,917.99
+				148.2752057,-9.0151434,915.13
+				148.2751491,-9.0150669,916.03
+				148.2750714,-9.0150158,912.25
+				148.2750430,-9.0149099,909.89
+				148.2750131,-9.0148044,909.60
+				148.2749580,-9.0147314,912.57
+				148.2748956,-9.0146263,920.38
+				148.2748330,-9.0145577,917.51
+				148.2747382,-9.0145550,916.31
+				148.2746478,-9.0145183,916.93
+				148.2745632,-9.0144714,916.99
+				148.2744458,-9.0144673,917.86
+				148.2743890,-9.0143948,916.75
+				148.2742957,-9.0143704,917.31
+				148.2742208,-9.0142794,916.24
+				148.2741430,-9.0142188,913.28
+				148.2740545,-9.0141711,912.24
+				148.2739946,-9.0140981,909.71
+				148.2739011,-9.0140619,906.63
+				148.2737634,-9.0140233,914.28
+				148.2737107,-9.0139361,918.45
+				148.2736093,-9.0139198,913.35
+				148.2734741,-9.0137690,910.48
+				148.2734330,-9.0136757,906.37
+				148.2733017,-9.0136439,904.60
+				148.2731644,-9.0136147,907.55
+				148.2730682,-9.0135611,909.10
+				148.2729801,-9.0135257,909.30
+				148.2729015,-9.0134340,909.87
+				148.2726774,-9.0134005,909.68
+				148.2725915,-9.0133503,904.90
+				148.2725390,-9.0132617,904.18
+				148.2724074,-9.0131896,903.11
+				148.2723268,-9.0131458,902.72
+				148.2721829,-9.0131145,897.75
+				148.2721404,-9.0129441,888.48
+				148.2720940,-9.0128615,888.75
+				148.2720305,-9.0127304,888.53
+				148.2720149,-9.0126396,896.69
+				148.2719523,-9.0125454,897.94
+				148.2719545,-9.0124502,898.65
+				148.2718986,-9.0123652,897.84
+				148.2717962,-9.0122203,879.42
+				148.2716708,-9.0121581,868.62
+				148.2715551,-9.0120283,866.42
+				148.2714972,-9.0118719,865.39
+				148.2713967,-9.0118401,870.35
+				148.2712445,-9.0117911,872.41
+				148.2711488,-9.0116950,871.02
+				148.2711275,-9.0116000,870.16
+				148.2710504,-9.0115304,875.42
+				148.2710229,-9.0114059,881.07
+				148.2710407,-9.0112891,878.25
+				148.2709701,-9.0112278,876.94
+				148.2710072,-9.0111377,868.60
+				148.2708821,-9.0110111,863.03
+				148.2708028,-9.0109150,854.07
+				148.2707195,-9.0108696,854.42
+				148.2706993,-9.0107181,855.33
+				148.2705516,-9.0106440,857.08
+				148.2704571,-9.0105781,864.44
+				148.2703898,-9.0105051,871.02
+				148.2703074,-9.0104218,874.03
+				148.2702959,-9.0103282,864.23
+				148.2702694,-9.0102401,864.48
+				148.2702443,-9.0101512,868.30
+				148.2700919,-9.0101080,872.74
+				148.2700223,-9.0100486,875.05
+				148.2699148,-9.0100322,875.28
+				148.2698444,-9.0099702,869.61
+				148.2697314,-9.0098505,876.76
+				148.2696857,-9.0097688,868.93
+				148.2695978,-9.0097316,860.82
+				148.2694831,-9.0096524,856.54
+				148.2694035,-9.0095874,852.86
+				148.2693460,-9.0095126,850.91
+				148.2692062,-9.0094732,851.21
+				148.2690929,-9.0094304,853.54
+				148.2689509,-9.0093588,849.63
+				148.2688769,-9.0092920,847.77
+				148.2688288,-9.0092046,848.16
+				148.2687617,-9.0091329,847.22
+				148.2686561,-9.0090688,844.46
+				148.2685814,-9.0090097,841.82
+				148.2684858,-9.0089668,840.27
+				148.2684046,-9.0089236,840.97
+				148.2683200,-9.0088803,837.30
+				148.2682610,-9.0087729,833.97
+				148.2682176,-9.0086455,836.51
+				148.2682239,-9.0085506,838.52
+				148.2681479,-9.0084998,839.41
+				148.2680635,-9.0084383,837.48
+				148.2679783,-9.0084006,832.19
+				148.2678502,-9.0083476,830.05
+				148.2677595,-9.0083138,829.83
+				148.2677306,-9.0082268,832.83
+				148.2676582,-9.0081558,831.83
+				148.2675276,-9.0080744,831.06
+				148.2673995,-9.0080614,827.41
+				148.2673694,-9.0079662,828.26
+				148.2673273,-9.0078433,829.43
+				148.2672723,-9.0077626,830.70
+				148.2672809,-9.0076586,829.91
+				148.2672329,-9.0075554,827.02
+				148.2673031,-9.0074961,826.15
+				148.2672376,-9.0074272,824.20
+				148.2671672,-9.0073339,824.90
+				148.2671326,-9.0072206,825.07
+				148.2670582,-9.0071644,826.23
+				148.2669903,-9.0071033,827.33
+				148.2667624,-9.0069718,841.30
+				148.2666750,-9.0068950,848.00
+				148.2666718,-9.0067950,846.05
+				148.2665956,-9.0067328,835.31
+				148.2664987,-9.0067385,830.49
+				148.2663945,-9.0067324,824.27
+				148.2662992,-9.0067255,820.07
+				148.2662069,-9.0067000,816.42
+				148.2661234,-9.0066442,815.81
+				148.2660406,-9.0065758,817.52
+				148.2659700,-9.0064881,821.38
+				148.2658915,-9.0064333,819.78
+				148.2658861,-9.0063254,820.25
+				148.2658456,-9.0062307,818.03
+				148.2657750,-9.0061580,818.45
+				148.2657116,-9.0060894,820.63
+				148.2655882,-9.0059719,823.96
+				148.2655000,-9.0059130,824.85
+				148.2654065,-9.0059181,821.46
+				148.2653157,-9.0059587,817.28
+				148.2652331,-9.0059199,814.52
+				148.2651593,-9.0058625,816.01
+				148.2651005,-9.0057891,816.72
+				148.2650267,-9.0057264,817.52
+				148.2649098,-9.0056432,820.81
+				148.2647560,-9.0056030,822.57
+				148.2646979,-9.0055146,826.36
+				148.2646637,-9.0054288,808.54
+				148.2645869,-9.0053746,807.37
+				148.2644629,-9.0052907,817.24
+				148.2643684,-9.0052686,817.42
+				148.2642824,-9.0052200,817.57
+				148.2641892,-9.0052475,818.41
+				148.2640860,-9.0053062,817.59
+				148.2639604,-9.0052759,816.22
+				148.2638642,-9.0052835,816.52
+				148.2637631,-9.0052922,814.73
+				148.2636654,-9.0052694,815.95
+				148.2635737,-9.0053130,816.00
+				148.2634652,-9.0054001,811.45
+				148.2633728,-9.0053859,811.64
+				148.2632808,-9.0053929,810.16
+				148.2631849,-9.0054534,799.76
+				148.2631761,-9.0054599,815.21
+				148.2629355,-9.0055408,810.42
+				148.2628423,-9.0055482,808.68
+				148.2627013,-9.0055745,806.24
+				148.2626088,-9.0056337,809.08
+				148.2625183,-9.0057949,813.11
+				148.2624957,-9.0058913,810.43
+				148.2624891,-9.0060102,808.39
+				148.2624330,-9.0060938,809.95
+				148.2623908,-9.0062093,810.78
+				148.2623318,-9.0062909,807.38
+				148.2622453,-9.0063929,806.90
+				148.2621789,-9.0064703,804.90
+				148.2620898,-9.0065539,808.45
+				148.2619851,-9.0065943,806.79
+				148.2618935,-9.0066767,802.55
+				148.2618316,-9.0067470,800.18
+				148.2617942,-9.0068375,801.52
+				148.2616992,-9.0068384,802.26
+				148.2616009,-9.0068152,800.06
+				148.2614919,-9.0067867,798.20
+				148.2613737,-9.0067355,800.32
+				148.2613298,-9.0066363,803.02
+				148.2612292,-9.0065844,803.49
+				148.2611490,-9.0065101,801.39
+				148.2610853,-9.0064117,796.84
+				148.2610094,-9.0063595,793.70
+				148.2609082,-9.0062963,794.00
+				148.2608154,-9.0062313,798.01
+				148.2607661,-9.0061543,799.55
+				148.2607317,-9.0060565,799.62
+				148.2606722,-9.0059379,793.42
+				148.2605743,-9.0058620,791.77
+				148.2605159,-9.0057878,791.35
+				148.2605141,-9.0056805,791.79
+				148.2604522,-9.0055821,791.66
+				148.2603771,-9.0054716,796.71
+				148.2603150,-9.0053400,807.03
+				148.2603194,-9.0052228,807.93
+				148.2602911,-9.0051360,805.01
+				148.2602113,-9.0050863,801.92
+				148.2601449,-9.0050141,798.18
+				148.2601235,-9.0049169,798.26
+				148.2600940,-9.0048266,800.04
+				148.2600547,-9.0047410,797.51
+				148.2599724,-9.0046485,795.43
+				148.2599590,-9.0045368,794.07
+				148.2599272,-9.0044473,792.11
+				148.2598652,-9.0043767,792.47
+				148.2597843,-9.0043025,792.92
+				148.2597295,-9.0042217,795.66
+				148.2596412,-9.0041746,795.83
+				148.2595437,-9.0041161,795.89
+				148.2594568,-9.0040785,795.64
+				148.2594042,-9.0040629,796.46
+				148.2593300,-9.0040077,794.12
+				148.2592793,-9.0039253,793.86
+				148.2592862,-9.0038263,791.73
+				148.2592499,-9.0037413,789.37
+				148.2592544,-9.0036506,788.05
+				148.2591563,-9.0035676,791.26
+				148.2590640,-9.0035271,790.85
+				148.2589610,-9.0035295,791.00
+				148.2588714,-9.0035554,792.49
+				148.2587817,-9.0035033,793.04
+				148.2586528,-9.0034563,792.82
+				148.2585303,-9.0034319,792.13
+				148.2584372,-9.0033864,791.25
+				148.2583597,-9.0033318,795.02
+				148.2581752,-9.0032713,800.98
+				148.2580825,-9.0032205,800.55
+				148.2579629,-9.0031848,798.53
+				148.2578308,-9.0031494,795.37
+				148.2577143,-9.0031287,793.84
+				148.2575845,-9.0031024,798.10
+				148.2574567,-9.0030983,797.96
+				148.2573217,-9.0031170,798.08
+				148.2572205,-9.0031300,795.98
+				148.2570774,-9.0031403,797.61
+				148.2569399,-9.0031213,796.07
+				148.2568363,-9.0031177,793.41
+				148.2567545,-9.0030554,794.33
+				148.2565932,-9.0030572,796.07
+				148.2564853,-9.0030867,795.96
+				148.2563628,-9.0030971,797.94
+				148.2562178,-9.0031061,798.85
+				148.2561263,-9.0031252,802.35
+				148.2559853,-9.0031854,795.75
+				148.2558737,-9.0031676,790.12
+				148.2557596,-9.0031133,790.48
+				148.2556296,-9.0031164,800.54
+				148.2555542,-9.0031789,800.04
+				148.2553986,-9.0032181,797.46
+				148.2552894,-9.0032534,794.35
+				148.2551868,-9.0033062,790.56
+				148.2550424,-9.0033284,787.52
+				148.2549317,-9.0033533,784.22
+				148.2548576,-9.0034423,781.01
+				148.2547374,-9.0034964,779.76
+				148.2546608,-9.0035636,779.64
+				148.2545359,-9.0035860,781.94
+				148.2544281,-9.0036780,784.19
+				148.2543402,-9.0037734,785.47
+				148.2542081,-9.0038648,783.46
+				148.2541309,-9.0039373,785.09
+				148.2540107,-9.0039849,787.32
+				148.2538788,-9.0040010,785.53
+				148.2537797,-9.0040629,781.37
+				148.2536098,-9.0041222,778.25
+				148.2535282,-9.0041629,774.42
+				148.2534400,-9.0041928,777.70
+				148.2533490,-9.0041542,778.87
+				148.2531973,-9.0041303,780.64
+				148.2530720,-9.0041478,778.89
+				148.2529559,-9.0041724,775.10
+				148.2528304,-9.0041780,773.42
+				148.2527141,-9.0041777,772.27
+				148.2526060,-9.0042096,773.98
+				148.2524825,-9.0042252,777.07
+				148.2523627,-9.0042336,779.92
+				148.2522080,-9.0042501,779.05
+				148.2521141,-9.0042857,781.67
+				148.2519791,-9.0043170,777.80
+				148.2518227,-9.0043501,775.04
+				148.2516949,-9.0044159,773.74
+				148.2516162,-9.0044660,779.07
+				148.2514725,-9.0045480,779.03
+				148.2513835,-9.0045925,777.28
+				148.2512545,-9.0046084,778.59
+				148.2511528,-9.0046567,781.61
+				148.2510140,-9.0047140,778.11
+				148.2508826,-9.0047956,776.02
+				148.2507679,-9.0048657,771.67
+				148.2506533,-9.0049025,771.33
+				148.2505344,-9.0049511,771.69
+				148.2504452,-9.0050019,773.17
+				148.2503421,-9.0050066,774.37
+				148.2502242,-9.0050833,773.95
+				148.2500958,-9.0051380,771.72
+				148.2500228,-9.0052042,769.41
+				148.2499159,-9.0052728,769.99
+				148.2498090,-9.0053297,772.36
+				148.2497037,-9.0053345,773.86
+				148.2495933,-9.0053692,772.63
+				148.2494745,-9.0053599,773.65
+				148.2493587,-9.0053583,771.77
+				148.2491980,-9.0053429,773.47
+				148.2490825,-9.0053185,775.26
+				148.2489584,-9.0052896,773.17
+				148.2488183,-9.0052825,769.85
+				148.2486836,-9.0052730,766.51
+				148.2485681,-9.0052700,766.54
+				148.2484452,-9.0053051,764.68
+				148.2483361,-9.0052846,766.55
+				148.2482204,-9.0052906,767.00
+				148.2481275,-9.0052907,766.97
+				148.2479915,-9.0052803,765.16
+				148.2478924,-9.0052889,765.87
+				148.2477264,-9.0053178,766.54
+				148.2475890,-9.0052965,768.01
+				148.2474905,-9.0053182,764.55
+				148.2473061,-9.0052655,764.48
+				148.2472013,-9.0052638,766.05
+				148.2470430,-9.0052183,764.55
+				148.2469428,-9.0051983,764.94
+				148.2468189,-9.0051620,768.18
+				148.2467129,-9.0051415,769.84
+				148.2465902,-9.0051392,766.69
+				148.2464927,-9.0051095,763.72
+				148.2463879,-9.0050862,765.25
+				148.2462597,-9.0050766,764.31
+				148.2461281,-9.0050494,765.11
+				148.2460339,-9.0050532,763.83
+				148.2459044,-9.0050086,764.63
+				148.2458130,-9.0049780,767.59
+				148.2456611,-9.0049367,767.57
+				148.2455680,-9.0049169,766.78
+				148.2454240,-9.0048509,765.13
+				148.2453161,-9.0047946,764.28
+				148.2452109,-9.0047163,762.15
+				148.2451266,-9.0046798,760.68
+				148.2450087,-9.0046226,760.27
+				148.2449313,-9.0045694,760.96
+				148.2448518,-9.0045134,762.33
+				148.2447811,-9.0044535,760.12
+				148.2447200,-9.0043805,760.45
+				148.2446224,-9.0043348,758.58
+				148.2445511,-9.0042732,756.78
+				148.2444889,-9.0042064,756.77
+				148.2444264,-9.0041215,759.93
+				148.2443868,-9.0040367,761.13
+				148.2443435,-9.0039518,761.79
+				148.2442951,-9.0038669,759.94
+				148.2442531,-9.0037845,759.05
+				148.2442127,-9.0037016,756.86
+				148.2441661,-9.0036187,758.91
+				148.2441178,-9.0035402,758.70
+				148.2440918,-9.0034260,758.72
+				148.2440582,-9.0033344,758.95
+				148.2439804,-9.0032485,758.94
+				148.2438967,-9.0031842,758.65
+				148.2438139,-9.0031046,757.69
+				148.2437244,-9.0030442,757.95
+				148.2436283,-9.0029747,759.70
+				148.2435360,-9.0029076,759.15
+				148.2434559,-9.0028474,756.59
+				148.2433793,-9.0027579,756.95
+				148.2433128,-9.0026739,756.71
+				148.2432204,-9.0026193,756.25
+				148.2431392,-9.0025376,755.80
+				148.2430511,-9.0024727,755.84
+				148.2429782,-9.0023952,756.41
+				148.2429085,-9.0023224,756.88
+				148.2428087,-9.0022592,756.36
+				148.2427084,-9.0021950,754.63
+				148.2426291,-9.0021299,756.36
+				148.2425473,-9.0020784,758.44
+				148.2424536,-9.0020287,756.60
+				148.2423490,-9.0020004,754.63
+				148.2422572,-9.0020203,756.73
+				148.2421564,-9.0020394,754.12
+				148.2420602,-9.0020734,754.68
+				148.2419633,-9.0021246,754.18
+				148.2418612,-9.0021762,754.11
+				148.2417560,-9.0022297,755.03
+				148.2416538,-9.0022693,754.84
+				148.2415428,-9.0022969,755.20
+				148.2414378,-9.0023320,754.99
+				148.2413442,-9.0023892,757.15
+				148.2412683,-9.0024534,753.97
+				148.2411770,-9.0025022,753.31
+				148.2411052,-9.0025649,752.51
+				148.2410102,-9.0026035,750.19
+				148.2409173,-9.0026098,751.48
+				148.2408113,-9.0026201,751.44
+				148.2407182,-9.0026418,757.53
+				148.2405975,-9.0026462,755.68
+				148.2404892,-9.0026854,756.80
+				148.2403891,-9.0027038,755.77
+				148.2402800,-9.0027346,754.73
+				148.2401720,-9.0027651,753.59
+				148.2400550,-9.0027870,753.62
+				148.2399617,-9.0027542,752.76
+				148.2399000,-9.0028278,751.85
+				148.2398104,-9.0027963,749.58
+				148.2397431,-9.0027318,751.14
+				148.2396403,-9.0027052,750.89
+				148.2395498,-9.0026719,752.21
+				148.2394469,-9.0026339,753.62
+				148.2393560,-9.0026180,754.59
+				148.2392723,-9.0025720,752.95
+				148.2392014,-9.0024911,750.16
+				148.2391307,-9.0024210,748.59
+				148.2390686,-9.0023250,749.31
+				148.2390185,-9.0022347,749.78
+				148.2389522,-9.0021504,748.19
+				148.2388817,-9.0020741,749.96
+				148.2388220,-9.0019930,748.23
+				148.2387431,-9.0018982,747.99
+				148.2386452,-9.0018732,747.93
+				148.2385499,-9.0018671,749.04
+				148.2384258,-9.0018591,748.65
+				148.2383195,-9.0018521,749.75
+				148.2381884,-9.0018324,751.28
+				148.2380888,-9.0018355,750.31
+				148.2379839,-9.0018216,750.68
+				148.2378606,-9.0018245,751.43
+				148.2377453,-9.0018111,749.36
+				148.2376269,-9.0018156,750.60
+				148.2375119,-9.0018167,751.63
+				148.2373915,-9.0018133,749.65
+				148.2372922,-9.0018165,747.82
+				148.2371785,-9.0018032,747.02
+				148.2370586,-9.0017922,746.28
+				148.2369297,-9.0017917,749.20
+				148.2368165,-9.0017843,746.15
+				148.2367072,-9.0017833,745.48
+				148.2366049,-9.0017814,746.49
+				148.2364993,-9.0017771,746.76
+				148.2363966,-9.0017675,746.88
+				148.2362676,-9.0017646,747.40
+				148.2361449,-9.0017654,746.76
+				148.2360533,-9.0017440,746.89
+				148.2359283,-9.0017361,749.78
+				148.2358165,-9.0017314,749.82
+				148.2356979,-9.0017162,749.08
+				148.2355900,-9.0017061,748.53
+				148.2354984,-9.0016921,746.52
+				148.2353861,-9.0016987,748.27
+				148.2353154,-9.0016358,747.04
+				148.2352885,-9.0015405,749.15
+				148.2352673,-9.0014505,749.50
+				148.2352569,-9.0013579,749.22
+				148.2352450,-9.0012508,748.22
+				148.2352438,-9.0011544,752.88
+				148.2352344,-9.0010412,752.09
+				148.2352272,-9.0009460,750.74
+				148.2352400,-9.0008434,749.09
+				148.2352299,-9.0007516,747.94
+				148.2352480,-9.0006432,751.74
+				148.2352838,-9.0005554,752.52
+			</coordinates>
+		</LineString>
+	</MultiGeometry>
+</Placemark>
+<Placemark>
+	<name>Gora to Gorobuna Track Record 2026-11-26 13:00</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Activity</b></small></td><td align="center" valign="center">Walking</td></tr>
+<tr><td align="left" valign="center"><small><b>Distance</b></small></td><td align="center" valign="center">12.8 km</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 13:00:21</td></tr>
+<tr><td align="left" valign="center"><small><b>Max. speed</b></small></td><td align="center" valign="center">14.9 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Pace</b></small></td><td align="center" valign="center">22:09 min/km</td></tr>
+<tr><td align="left" valign="center"><small><b>Energy</b></small></td><td align="center" valign="center">7585 KJ</td></tr>
+<tr><td align="left" valign="center"><small><b>Points</b></small></td><td align="center" valign="center">993</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b></b></small></td><td align="center" valign="center">All</td><td align="center" valign="center">Speed > 0</td></tr>
+<tr><td align="left" valign="center"><small><b>Avg. speed</b></small></td><td align="center" valign="center">2.7 km/h</td><td align="center" valign="center">3.9 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Track time</b></small></td><td align="center" valign="center">4:42:41</td><td align="center" valign="center">3:09:50</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Min. altitude</b></small></td><td align="center" valign="center">517 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Max. altitude</b></small></td><td align="center" valign="center">746 m</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b></b></small></td><td align="center" valign="center">Elevation</td><td align="center" valign="center">Distance</td></tr>
+<tr><td align="left" valign="center"><small><b>Uphill</b></small></td><td align="center" valign="center">803 m</td><td align="center" valign="center">5104 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Downhill</b></small></td><td align="center" valign="center">-1009 m</td><td align="center" valign="center">6738 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Flat</b></small></td><td align="center" valign="center">0 m</td><td align="center" valign="center">922 m</td></tr>
+</table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#track002</styleUrl>
+	<MultiGeometry>
+		<LineString>
+			<coordinates>
+				148.2352135,-9.0010245,746.06
+				148.2351298,-9.0011282,744.23
+				148.2350405,-9.0011964,739.80
+				148.2349344,-9.0012636,740.67
+				148.2348554,-9.0013292,740.12
+				148.2347667,-9.0013732,738.75
+				148.2346496,-9.0014227,740.91
+				148.2345386,-9.0015040,739.46
+				148.2344378,-9.0015721,740.31
+				148.2343387,-9.0016382,740.16
+				148.2342463,-9.0017138,741.94
+				148.2341149,-9.0018059,741.10
+				148.2340332,-9.0018716,745.03
+				148.2339263,-9.0019059,741.37
+				148.2338333,-9.0019340,737.61
+				148.2338004,-9.0020253,737.54
+				148.2337325,-9.0021351,738.49
+				148.2336586,-9.0022130,738.20
+				148.2336250,-9.0023034,737.92
+				148.2336030,-9.0024289,742.38
+				148.2335610,-9.0025584,739.28
+				148.2335445,-9.0026518,737.68
+				148.2334658,-9.0027770,737.55
+				148.2334399,-9.0028846,737.39
+				148.2333549,-9.0029681,740.81
+				148.2332550,-9.0030699,738.14
+				148.2331929,-9.0031404,739.82
+				148.2330948,-9.0031115,738.41
+				148.2329966,-9.0031008,737.35
+				148.2328834,-9.0030736,734.96
+				148.2327546,-9.0031025,736.65
+				148.2326464,-9.0031188,736.55
+				148.2325010,-9.0031733,735.78
+				148.2323857,-9.0032095,738.50
+				148.2322817,-9.0032674,736.75
+				148.2322197,-9.0033985,735.56
+				148.2321579,-9.0034699,735.09
+				148.2320618,-9.0035765,734.18
+				148.2319988,-9.0037085,730.99
+				148.2319777,-9.0038146,730.87
+				148.2319094,-9.0039327,732.20
+				148.2318196,-9.0040030,732.38
+				148.2316931,-9.0040395,734.66
+				148.2315515,-9.0040636,733.72
+				148.2314455,-9.0041379,736.26
+				148.2313229,-9.0042101,738.48
+				148.2311973,-9.0042951,738.71
+				148.2311058,-9.0043802,733.77
+				148.2310173,-9.0044085,727.84
+				148.2309025,-9.0044589,724.63
+				148.2308416,-9.0045372,722.11
+				148.2307665,-9.0046126,721.28
+				148.2306915,-9.0047042,720.62
+				148.2305964,-9.0048353,722.58
+				148.2304931,-9.0049186,722.06
+				148.2304344,-9.0050640,722.91
+				148.2304465,-9.0051656,723.99
+				148.2303857,-9.0052918,728.98
+				148.2303430,-9.0053753,729.21
+				148.2302823,-9.0055005,727.41
+				148.2302800,-9.0056049,728.35
+				148.2302592,-9.0057267,724.65
+				148.2302102,-9.0058703,726.51
+				148.2301595,-9.0060285,728.06
+				148.2301029,-9.0061208,725.82
+				148.2299991,-9.0061920,722.04
+				148.2299375,-9.0063145,719.01
+				148.2298424,-9.0064317,719.97
+				148.2297941,-9.0065553,719.17
+				148.2297687,-9.0066870,717.27
+				148.2297443,-9.0068051,714.96
+				148.2297165,-9.0069431,715.63
+				148.2296559,-9.0070600,716.88
+				148.2296221,-9.0071812,716.42
+				148.2295879,-9.0072967,716.47
+				148.2294613,-9.0073847,716.45
+				148.2293542,-9.0074497,714.72
+				148.2292895,-9.0075494,715.99
+				148.2292166,-9.0076550,713.11
+				148.2291512,-9.0077563,713.32
+				148.2290495,-9.0078419,715.84
+				148.2289081,-9.0079308,714.23
+				148.2288484,-9.0080162,713.23
+				148.2287323,-9.0081154,713.01
+				148.2286697,-9.0082315,712.56
+				148.2286109,-9.0083209,714.31
+				148.2285130,-9.0083870,712.37
+				148.2284218,-9.0084607,712.31
+				148.2283306,-9.0085334,711.77
+				148.2282150,-9.0086380,715.56
+				148.2280993,-9.0087048,714.26
+				148.2280096,-9.0088077,710.32
+				148.2279526,-9.0088819,711.53
+				148.2278850,-9.0089648,712.75
+				148.2277660,-9.0091016,711.02
+				148.2277075,-9.0092266,709.78
+				148.2276723,-9.0093547,707.15
+				148.2276319,-9.0094967,702.96
+				148.2275602,-9.0096053,703.00
+				148.2274847,-9.0096862,703.10
+				148.2274051,-9.0097617,705.82
+				148.2272809,-9.0098400,705.37
+				148.2271770,-9.0098522,704.05
+				148.2270552,-9.0098719,703.76
+				148.2269598,-9.0098964,702.60
+				148.2268636,-9.0099546,705.31
+				148.2267089,-9.0099519,703.44
+				148.2265711,-9.0100002,705.61
+				148.2264967,-9.0100811,704.78
+				148.2264065,-9.0101114,703.49
+				148.2263359,-9.0101837,702.62
+				148.2262585,-9.0102380,706.47
+				148.2261725,-9.0102831,707.51
+				148.2260923,-9.0103566,710.83
+				148.2259783,-9.0104327,709.74
+				148.2258966,-9.0104794,707.49
+				148.2258368,-9.0105642,705.28
+				148.2257646,-9.0106265,708.73
+				148.2256920,-9.0107021,711.47
+				148.2255954,-9.0107417,714.49
+				148.2254173,-9.0108002,715.40
+				148.2253230,-9.0108896,715.22
+				148.2251900,-9.0109354,715.54
+				148.2250648,-9.0109271,715.79
+				148.2249873,-9.0109819,716.37
+				148.2248878,-9.0109728,718.02
+				148.2247964,-9.0109998,717.53
+				148.2247023,-9.0110163,721.77
+				148.2245498,-9.0110299,727.96
+				148.2244437,-9.0110878,729.00
+				148.2243106,-9.0110907,727.99
+				148.2242065,-9.0110617,724.26
+				148.2241076,-9.0110742,720.13
+				148.2238949,-9.0110837,715.12
+				148.2237883,-9.0111294,712.97
+				148.2236485,-9.0111325,711.75
+				148.2235248,-9.0110668,707.43
+				148.2234028,-9.0110212,705.20
+				148.2232619,-9.0109661,703.96
+				148.2231200,-9.0109227,702.98
+				148.2230227,-9.0108634,703.10
+				148.2228908,-9.0108872,703.71
+				148.2228110,-9.0109569,704.51
+				148.2226976,-9.0109858,705.24
+				148.2226084,-9.0109401,703.37
+				148.2224493,-9.0109761,698.39
+				148.2223496,-9.0109948,697.73
+				148.2222522,-9.0111495,696.64
+				148.2222009,-9.0112724,693.63
+				148.2221285,-9.0113468,691.70
+				148.2220404,-9.0114164,686.85
+				148.2220140,-9.0115445,682.97
+				148.2220008,-9.0116606,682.14
+				148.2219698,-9.0117935,682.43
+				148.2219573,-9.0118980,681.06
+				148.2219196,-9.0120200,679.37
+				148.2218788,-9.0121554,680.50
+				148.2218518,-9.0122442,685.06
+				148.2218278,-9.0123315,685.94
+				148.2217902,-9.0124218,686.46
+				148.2217393,-9.0125074,689.89
+				148.2216391,-9.0125962,690.43
+				148.2215361,-9.0126700,693.63
+				148.2214353,-9.0126526,692.99
+				148.2213245,-9.0126890,692.29
+				148.2212107,-9.0127238,692.15
+				148.2210829,-9.0127171,686.68
+				148.2209963,-9.0127630,686.10
+				148.2208575,-9.0128021,687.25
+				148.2207401,-9.0128098,688.70
+				148.2206496,-9.0128374,692.57
+				148.2205592,-9.0128021,694.36
+				148.2204482,-9.0127887,694.48
+				148.2203497,-9.0127476,691.56
+				148.2202471,-9.0126862,690.41
+				148.2201627,-9.0127378,692.84
+				148.2200037,-9.0127102,688.52
+				148.2198640,-9.0127577,688.31
+				148.2197642,-9.0128493,683.15
+				148.2196388,-9.0129128,686.48
+				148.2195702,-9.0129801,684.74
+				148.2194680,-9.0129580,687.85
+				148.2193380,-9.0129686,689.71
+				148.2191599,-9.0130151,688.01
+				148.2190556,-9.0130308,691.99
+				148.2189295,-9.0130516,689.44
+				148.2188072,-9.0130450,687.62
+				148.2186866,-9.0130312,687.44
+				148.2185975,-9.0130530,684.98
+				148.2184343,-9.0131043,683.18
+				148.2182810,-9.0132274,679.90
+				148.2182249,-9.0133014,679.28
+				148.2181582,-9.0133846,677.50
+				148.2181120,-9.0135159,676.29
+				148.2180262,-9.0136038,679.16
+				148.2179630,-9.0136939,677.76
+				148.2179366,-9.0137864,677.31
+				148.2178596,-9.0139167,682.19
+				148.2178028,-9.0139883,681.67
+				148.2177183,-9.0140258,676.19
+				148.2176348,-9.0140743,677.38
+				148.2175461,-9.0141567,677.46
+				148.2174528,-9.0141761,678.60
+				148.2173582,-9.0141794,679.87
+				148.2172602,-9.0141811,681.73
+				148.2171548,-9.0142050,681.72
+				148.2170187,-9.0142074,679.64
+				148.2169252,-9.0142674,681.29
+				148.2168346,-9.0143369,679.96
+				148.2167339,-9.0143438,678.42
+				148.2166148,-9.0143522,677.79
+				148.2164540,-9.0143403,678.46
+				148.2163497,-9.0143742,678.24
+				148.2162538,-9.0143589,678.87
+				148.2161621,-9.0143497,679.37
+				148.2160174,-9.0143278,676.05
+				148.2159179,-9.0143090,676.08
+				148.2158248,-9.0143107,678.05
+				148.2157161,-9.0142919,677.93
+				148.2155518,-9.0142619,677.32
+				148.2154553,-9.0142403,676.83
+				148.2153572,-9.0142226,675.68
+				148.2152702,-9.0141834,675.48
+				148.2151287,-9.0141413,675.13
+				148.2150116,-9.0140988,674.14
+				148.2149160,-9.0140976,675.22
+				148.2147772,-9.0140865,675.70
+				148.2146831,-9.0141100,676.46
+				148.2145891,-9.0141486,676.57
+				148.2144783,-9.0141427,676.62
+				148.2143883,-9.0140867,675.18
+				148.2143061,-9.0140389,673.74
+				148.2141711,-9.0140135,668.17
+				148.2140763,-9.0140165,666.45
+				148.2139484,-9.0140870,668.47
+				148.2138534,-9.0140980,668.25
+				148.2137483,-9.0141509,670.08
+				148.2136492,-9.0141641,667.79
+				148.2135561,-9.0142263,654.75
+				148.2135113,-9.0143271,660.38
+				148.2134339,-9.0143760,668.14
+				148.2133122,-9.0143964,669.15
+				148.2132168,-9.0144408,668.12
+				148.2131191,-9.0144923,664.73
+				148.2130287,-9.0145405,662.24
+				148.2129383,-9.0145775,661.14
+				148.2128500,-9.0146024,659.04
+				148.2127428,-9.0146598,654.62
+				148.2126596,-9.0147186,654.16
+				148.2125816,-9.0147777,656.47
+				148.2124942,-9.0148096,657.69
+				148.2122254,-9.0146565,658.03
+				148.2121788,-9.0147721,659.98
+				148.2118973,-9.0149937,668.12
+				148.2117722,-9.0150059,668.10
+				148.2116967,-9.0150599,669.82
+				148.2116100,-9.0151398,668.08
+				148.2115001,-9.0151843,665.66
+				148.2114074,-9.0152512,660.53
+				148.2112732,-9.0153640,659.04
+				148.2111754,-9.0153951,653.49
+				148.2110193,-9.0154738,654.10
+				148.2109200,-9.0155074,654.98
+				148.2108545,-9.0155657,662.53
+				148.2107583,-9.0155457,681.51
+				148.2106650,-9.0154677,649.46
+				148.2105515,-9.0155105,645.85
+				148.2104784,-9.0155861,639.22
+				148.2103140,-9.0156709,638.72
+				148.2102214,-9.0156889,642.43
+				148.2101179,-9.0157293,669.32
+				148.2099873,-9.0156731,669.26
+				148.2098845,-9.0157453,669.02
+				148.2098073,-9.0157963,672.69
+				148.2097196,-9.0157428,681.16
+				148.2096747,-9.0158515,681.35
+				148.2095838,-9.0160381,679.77
+				148.2094685,-9.0161326,677.99
+				148.2092017,-9.0160917,661.63
+				148.2092022,-9.0162062,649.97
+				148.2091426,-9.0163076,641.09
+				148.2090512,-9.0163531,646.61
+				148.2089571,-9.0163465,642.31
+				148.2088676,-9.0163900,640.28
+				148.2086587,-9.0163803,639.94
+				148.2084949,-9.0163541,645.27
+				148.2083552,-9.0163929,651.50
+				148.2082519,-9.0164027,652.71
+				148.2081554,-9.0164329,649.78
+				148.2080700,-9.0164696,645.59
+				148.2080241,-9.0164220,675.11
+				148.2079053,-9.0163981,676.61
+				148.2077749,-9.0163759,665.10
+				148.2076718,-9.0163398,660.22
+				148.2075759,-9.0164191,659.19
+				148.2074488,-9.0164064,660.57
+				148.2072840,-9.0164158,654.54
+				148.2071887,-9.0164402,650.92
+				148.2071734,-9.0165316,650.89
+				148.2070534,-9.0166012,657.66
+				148.2069956,-9.0166817,660.07
+				148.2069024,-9.0167408,658.99
+				148.2068226,-9.0168012,658.51
+				148.2067374,-9.0168936,657.53
+				148.2066450,-9.0169641,663.33
+				148.2065555,-9.0170121,665.27
+				148.2064563,-9.0169721,663.93
+				148.2063031,-9.0170088,666.61
+				148.2060679,-9.0171172,662.15
+				148.2059852,-9.0171764,662.21
+				148.2059095,-9.0172497,662.28
+				148.2058346,-9.0173572,662.65
+				148.2056993,-9.0174515,667.11
+				148.2055678,-9.0173992,660.74
+				148.2054759,-9.0174259,659.94
+				148.2054018,-9.0174858,659.45
+				148.2052169,-9.0175301,661.74
+				148.2050492,-9.0175860,666.47
+				148.2050251,-9.0177824,661.44
+				148.2049397,-9.0178212,657.80
+				148.2048885,-9.0179034,652.62
+				148.2046933,-9.0180664,650.55
+				148.2045366,-9.0181637,649.97
+				148.2044537,-9.0182016,651.72
+				148.2043607,-9.0182418,653.96
+				148.2043258,-9.0183540,655.90
+				148.2042325,-9.0183794,658.74
+				148.2041423,-9.0184440,660.14
+				148.2040391,-9.0184902,661.12
+				148.2038245,-9.0185363,659.19
+				148.2038175,-9.0186436,657.77
+				148.2036682,-9.0186947,652.42
+				148.2034797,-9.0186874,653.99
+				148.2034105,-9.0187478,655.58
+				148.2033618,-9.0188700,656.08
+				148.2032796,-9.0189232,656.44
+				148.2031958,-9.0189755,655.08
+				148.2030685,-9.0190198,654.85
+				148.2029863,-9.0191555,657.58
+				148.2028895,-9.0192136,655.62
+				148.2027755,-9.0192922,657.65
+				148.2024544,-9.0192852,653.95
+				148.2024232,-9.0193909,653.17
+				148.2022228,-9.0195116,648.40
+				148.2022067,-9.0196044,644.63
+				148.2021247,-9.0196458,641.86
+				148.2019929,-9.0197154,646.77
+				148.2017437,-9.0196799,642.52
+				148.2016722,-9.0197439,647.58
+				148.2014477,-9.0197771,626.49
+				148.2013643,-9.0198142,627.00
+				148.2012820,-9.0198684,633.67
+				148.2012127,-9.0199491,636.84
+				148.2010510,-9.0199732,636.41
+				148.2008457,-9.0199191,632.94
+				148.2007603,-9.0200101,635.75
+				148.2006629,-9.0201232,633.42
+				148.2005729,-9.0201410,633.55
+				148.2004834,-9.0201137,632.90
+				148.2003606,-9.0201258,634.24
+				148.2002688,-9.0201726,637.50
+				148.2000351,-9.0201394,630.86
+				148.1999429,-9.0201365,625.86
+				148.1999037,-9.0202218,625.42
+				148.1999069,-9.0203430,627.44
+				148.1998218,-9.0203879,628.07
+				148.1997183,-9.0204067,627.67
+				148.1996247,-9.0203796,630.59
+				148.1994656,-9.0203613,640.17
+				148.1993822,-9.0204590,635.49
+				148.1993012,-9.0206022,636.93
+				148.1991070,-9.0205523,634.47
+				148.1989781,-9.0204892,633.27
+				148.1988670,-9.0205371,637.01
+				148.1987577,-9.0204713,637.90
+				148.1986535,-9.0205247,637.86
+				148.1984947,-9.0206180,641.51
+				148.1984262,-9.0206834,652.67
+				148.1983233,-9.0207205,654.68
+				148.1982488,-9.0206425,651.67
+				148.1981564,-9.0206947,645.91
+				148.1980700,-9.0207455,641.12
+				148.1979310,-9.0208466,639.76
+				148.1976264,-9.0207245,637.65
+				148.1975439,-9.0206660,638.57
+				148.1974452,-9.0206531,632.26
+				148.1973748,-9.0207155,631.77
+				148.1972986,-9.0208062,628.20
+				148.1972070,-9.0207963,626.28
+				148.1971167,-9.0207678,626.78
+				148.1970249,-9.0207814,627.30
+				148.1969321,-9.0208215,624.59
+				148.1967876,-9.0208467,623.93
+				148.1966832,-9.0208367,622.81
+				148.1965515,-9.0207573,624.61
+				148.1964714,-9.0208188,625.42
+				148.1963149,-9.0208509,626.32
+				148.1962209,-9.0209116,628.24
+				148.1961299,-9.0209451,636.49
+				148.1959922,-9.0210139,632.65
+				148.1959191,-9.0211160,636.83
+				148.1958465,-9.0211862,649.56
+				148.1958307,-9.0212916,649.56
+				148.1957301,-9.0213049,648.87
+				148.1956297,-9.0212621,649.94
+				148.1955357,-9.0213228,650.80
+				148.1955118,-9.0214889,647.27
+				148.1953197,-9.0214904,627.29
+				148.1952274,-9.0214936,630.89
+				148.1951476,-9.0215428,633.96
+				148.1950355,-9.0215805,636.04
+				148.1949125,-9.0216130,639.97
+				148.1948113,-9.0216510,647.83
+				148.1947611,-9.0217340,647.67
+				148.1946646,-9.0217581,651.82
+				148.1944804,-9.0217937,652.18
+				148.1944214,-9.0218782,649.57
+				148.1943329,-9.0219302,644.53
+				148.1942660,-9.0219931,645.25
+				148.1941031,-9.0220457,637.76
+				148.1939644,-9.0221042,631.91
+				148.1938014,-9.0221469,618.68
+				148.1936176,-9.0221866,615.20
+				148.1935069,-9.0221670,612.98
+				148.1934133,-9.0221530,611.94
+				148.1933386,-9.0220739,609.73
+				148.1932688,-9.0220149,608.52
+				148.1931835,-9.0220484,623.53
+				148.1929821,-9.0220110,627.50
+				148.1928774,-9.0220493,609.36
+				148.1927830,-9.0220331,606.28
+				148.1926909,-9.0220348,607.68
+				148.1926020,-9.0219970,605.35
+				148.1924809,-9.0220432,609.80
+				148.1923997,-9.0220002,606.87
+				148.1922530,-9.0219093,614.79
+				148.1921774,-9.0218554,612.16
+				148.1920756,-9.0218043,609.34
+				148.1919604,-9.0217628,611.66
+				148.1919239,-9.0216744,625.70
+				148.1917398,-9.0216453,617.56
+				148.1916142,-9.0216816,614.70
+				148.1914769,-9.0217078,607.68
+				148.1913610,-9.0216666,605.58
+				148.1912756,-9.0216147,595.13
+				148.1911117,-9.0216525,594.30
+				148.1909733,-9.0216493,612.45
+				148.1908622,-9.0216775,619.06
+				148.1907593,-9.0216399,611.21
+				148.1906065,-9.0216950,598.86
+				148.1905144,-9.0217188,608.12
+				148.1904078,-9.0217621,608.40
+				148.1903103,-9.0217692,613.35
+				148.1902057,-9.0217255,611.91
+				148.1899838,-9.0217069,597.48
+				148.1898818,-9.0216690,597.59
+				148.1897876,-9.0216637,593.95
+				148.1897280,-9.0215862,596.85
+				148.1895803,-9.0215232,595.52
+				148.1894707,-9.0215012,592.94
+				148.1893827,-9.0213963,588.13
+				148.1892691,-9.0214131,579.69
+				148.1890902,-9.0213640,573.34
+				148.1889664,-9.0213210,568.39
+				148.1888655,-9.0212618,563.79
+				148.1888475,-9.0212106,620.75
+				148.1887514,-9.0212088,622.09
+				148.1886426,-9.0212285,622.63
+				148.1885585,-9.0211863,619.62
+				148.1884820,-9.0211617,623.93
+				148.1883885,-9.0211974,608.78
+				148.1882718,-9.0212017,607.33
+				148.1881807,-9.0211913,613.21
+				148.1880974,-9.0211109,612.77
+				148.1880218,-9.0210556,609.27
+				148.1879327,-9.0211219,606.02
+				148.1877955,-9.0210778,587.19
+				148.1876581,-9.0210717,584.41
+				148.1873893,-9.0210525,599.55
+				148.1873239,-9.0209877,601.06
+				148.1872211,-9.0209880,602.75
+				148.1871287,-9.0209907,602.34
+				148.1869750,-9.0209548,604.42
+				148.1868679,-9.0209160,605.94
+				148.1867988,-9.0209754,608.13
+				148.1867215,-9.0209159,602.21
+				148.1866406,-9.0208473,598.52
+				148.1865599,-9.0209051,598.91
+				148.1864698,-9.0208174,601.64
+				148.1863988,-9.0207319,597.70
+				148.1863178,-9.0206711,599.50
+				148.1863109,-9.0205789,601.06
+				148.1862170,-9.0205929,583.41
+				148.1861316,-9.0205491,582.61
+				148.1861089,-9.0204298,590.59
+				148.1860767,-9.0203394,593.63
+				148.1860498,-9.0202488,597.71
+				148.1860235,-9.0201485,602.94
+				148.1859915,-9.0200522,603.51
+				148.1860800,-9.0199340,603.77
+				148.1860628,-9.0198095,600.36
+				148.1860660,-9.0197126,596.01
+				148.1860466,-9.0196216,587.95
+				148.1861192,-9.0195575,587.66
+				148.1860078,-9.0194436,588.05
+				148.1859408,-9.0193533,585.56
+				148.1859094,-9.0192357,580.10
+				148.1859699,-9.0191237,574.97
+				148.1858925,-9.0190132,572.21
+				148.1858632,-9.0188849,576.14
+				148.1857886,-9.0187938,572.51
+				148.1856911,-9.0187252,568.50
+				148.1856630,-9.0185754,569.85
+				148.1856300,-9.0184832,569.09
+				148.1856364,-9.0183854,568.61
+				148.1855369,-9.0183518,569.59
+				148.1854170,-9.0182853,569.05
+				148.1852833,-9.0182791,570.13
+				148.1852005,-9.0182398,568.60
+				148.1851654,-9.0183382,565.00
+				148.1851588,-9.0184468,566.48
+				148.1851001,-9.0185243,564.93
+				148.1850367,-9.0186004,563.66
+				148.1850143,-9.0186888,562.78
+				148.1849142,-9.0187496,564.05
+				148.1848489,-9.0188267,555.55
+				148.1847491,-9.0188973,554.76
+				148.1846625,-9.0189250,567.31
+				148.1845452,-9.0189874,567.61
+				148.1844811,-9.0190576,566.56
+				148.1844328,-9.0191379,566.43
+				148.1844220,-9.0192392,565.96
+				148.1843721,-9.0193227,565.72
+				148.1843383,-9.0194365,564.38
+				148.1842340,-9.0195090,562.89
+				148.1841144,-9.0195874,555.59
+				148.1839997,-9.0196563,553.79
+				148.1839077,-9.0197083,557.36
+				148.1838129,-9.0197153,558.07
+				148.1837341,-9.0197716,556.60
+				148.1836016,-9.0198015,562.25
+				148.1835234,-9.0198569,565.33
+				148.1834687,-9.0199301,567.33
+				148.1833787,-9.0197370,574.26
+				148.1832536,-9.0196799,572.27
+				148.1831417,-9.0197695,574.58
+				148.1829998,-9.0198401,567.26
+				148.1829054,-9.0197798,567.78
+				148.1828159,-9.0197517,567.57
+				148.1827248,-9.0197891,569.34
+				148.1826326,-9.0198149,570.79
+				148.1825050,-9.0197529,572.09
+				148.1823953,-9.0197658,573.87
+				148.1822598,-9.0197697,580.83
+				148.1821762,-9.0198230,582.28
+				148.1820622,-9.0199138,583.87
+				148.1819486,-9.0199944,571.39
+				148.1817754,-9.0200444,561.26
+				148.1817319,-9.0201279,564.88
+				148.1817025,-9.0202211,578.66
+				148.1816615,-9.0203242,577.31
+				148.1815637,-9.0204012,574.13
+				148.1814819,-9.0204886,576.21
+				148.1814743,-9.0206314,577.75
+				148.1814570,-9.0207650,579.52
+				148.1814564,-9.0208904,583.71
+				148.1814473,-9.0210315,582.58
+				148.1814976,-9.0211182,575.89
+				148.1814998,-9.0212147,569.26
+				148.1815731,-9.0212752,567.88
+				148.1816065,-9.0213654,558.48
+				148.1816229,-9.0214581,560.01
+				148.1816442,-9.0215484,563.52
+				148.1816181,-9.0216370,563.61
+				148.1816548,-9.0217225,567.21
+				148.1816949,-9.0218349,567.59
+				148.1817402,-9.0219244,566.50
+				148.1817492,-9.0220229,567.51
+				148.1817087,-9.0221370,567.35
+				148.1817571,-9.0222243,568.00
+				148.1817558,-9.0223715,568.05
+				148.1817007,-9.0224544,572.12
+				148.1816090,-9.0225417,573.71
+				148.1816332,-9.0226490,573.71
+				148.1816112,-9.0227688,565.18
+				148.1816266,-9.0228746,564.82
+				148.1815354,-9.0229453,560.35
+				148.1815058,-9.0230416,559.66
+				148.1814915,-9.0231635,566.42
+				148.1814628,-9.0232778,565.64
+				148.1814793,-9.0233793,566.74
+				148.1814641,-9.0234890,570.55
+				148.1814212,-9.0235914,572.49
+				148.1814142,-9.0237127,573.96
+				148.1812872,-9.0237949,572.35
+				148.1811744,-9.0238843,571.52
+				148.1811463,-9.0239744,572.48
+				148.1810616,-9.0240947,570.80
+				148.1810101,-9.0241867,568.19
+				148.1809498,-9.0242675,570.09
+				148.1808637,-9.0243982,567.20
+				148.1807939,-9.0245297,561.63
+				148.1805355,-9.0245187,556.27
+				148.1805590,-9.0246220,552.73
+				148.1807314,-9.0249599,561.70
+				148.1806385,-9.0249792,559.35
+				148.1805435,-9.0250054,560.17
+				148.1804958,-9.0250858,559.08
+				148.1804094,-9.0251267,553.98
+				148.1802882,-9.0250839,552.30
+				148.1802078,-9.0251332,552.96
+				148.1801143,-9.0251659,559.32
+				148.1800092,-9.0251924,561.01
+				148.1799226,-9.0252402,561.27
+				148.1798255,-9.0252661,559.00
+				148.1797455,-9.0253214,556.93
+				148.1796618,-9.0253704,559.81
+				148.1796154,-9.0254532,566.60
+				148.1796323,-9.0255489,569.42
+				148.1795595,-9.0256068,570.44
+				148.1795060,-9.0256775,565.13
+				148.1794250,-9.0257269,563.03
+				148.1794460,-9.0258224,562.04
+				148.1795030,-9.0259412,561.83
+				148.1794140,-9.0260683,561.11
+				148.1793076,-9.0261076,561.46
+				148.1791998,-9.0261535,559.46
+				148.1791125,-9.0262808,557.26
+				148.1790018,-9.0263433,559.93
+				148.1788947,-9.0264479,558.39
+				148.1787697,-9.0264653,557.47
+				148.1786945,-9.0265168,559.83
+				148.1786329,-9.0265945,561.24
+				148.1785344,-9.0266185,561.00
+				148.1784056,-9.0266375,560.44
+				148.1783274,-9.0266869,557.83
+				148.1782411,-9.0267246,561.39
+				148.1781891,-9.0266418,570.66
+				148.1780940,-9.0266240,582.17
+				148.1780561,-9.0265253,585.38
+				148.1779868,-9.0264614,590.61
+				148.1779058,-9.0264202,589.74
+				148.1778276,-9.0263494,592.43
+				148.1778690,-9.0261922,592.40
+				148.1776380,-9.0261278,597.31
+				148.1775523,-9.0261720,600.53
+				148.1774476,-9.0261888,602.45
+				148.1773638,-9.0262306,600.16
+				148.1772450,-9.0261522,587.08
+				148.1771642,-9.0261106,584.67
+				148.1770999,-9.0260455,582.31
+				148.1770162,-9.0260095,581.95
+				148.1769215,-9.0259555,580.60
+				148.1768281,-9.0259400,580.06
+				148.1767379,-9.0258888,577.23
+				148.1766323,-9.0258708,575.60
+				148.1765685,-9.0259517,579.41
+				148.1765070,-9.0260187,586.56
+				148.1764046,-9.0260819,574.77
+				148.1763697,-9.0261733,560.32
+				148.1763658,-9.0262475,555.76
+				148.1764960,-9.0262918,555.93
+				148.1764480,-9.0263251,563.51
+				148.1763571,-9.0263368,563.58
+				148.1762630,-9.0263391,563.19
+				148.1762327,-9.0264316,560.46
+				148.1761960,-9.0265147,557.91
+				148.1762331,-9.0266132,557.76
+				148.1762786,-9.0266963,557.87
+				148.1763151,-9.0267833,557.77
+				148.1762686,-9.0268623,556.68
+				148.1762043,-9.0269306,556.96
+				148.1762280,-9.0270216,556.82
+				148.1762493,-9.0271136,556.58
+				148.1763106,-9.0272159,556.60
+				148.1762929,-9.0273142,556.18
+				148.1762674,-9.0274190,555.04
+				148.1762514,-9.0275231,552.84
+				148.1762848,-9.0276086,551.59
+				148.1763390,-9.0276968,547.52
+				148.1763759,-9.0278050,555.82
+				148.1763851,-9.0279207,558.01
+				148.1763470,-9.0280170,560.49
+				148.1762687,-9.0281318,561.89
+				148.1761741,-9.0282155,563.07
+				148.1761630,-9.0283118,560.26
+				148.1761799,-9.0284180,561.49
+				148.1760894,-9.0284855,560.79
+				148.1760016,-9.0285599,560.48
+				148.1759565,-9.0286582,560.93
+				148.1758693,-9.0287254,560.99
+				148.1757987,-9.0288062,560.81
+				148.1757389,-9.0288974,560.39
+				148.1756998,-9.0289872,561.51
+				148.1755801,-9.0289647,547.17
+				148.1754902,-9.0289211,546.49
+				148.1753939,-9.0289060,545.26
+				148.1752975,-9.0289204,543.04
+				148.1752111,-9.0289578,543.04
+				148.1751106,-9.0289684,545.60
+				148.1749869,-9.0290170,545.80
+				148.1748858,-9.0290349,546.04
+				148.1747768,-9.0290456,548.23
+				148.1746876,-9.0290762,547.64
+				148.1745952,-9.0290611,545.15
+				148.1745099,-9.0290049,543.54
+				148.1744054,-9.0289765,547.21
+				148.1743236,-9.0289296,548.77
+				148.1742371,-9.0288731,549.45
+				148.1741512,-9.0289046,552.71
+				148.1740852,-9.0289702,548.92
+				148.1740018,-9.0290081,549.25
+				148.1739084,-9.0290014,548.72
+				148.1738314,-9.0289427,549.64
+				148.1737244,-9.0288991,548.95
+				148.1736284,-9.0289299,546.52
+				148.1735321,-9.0289437,546.54
+				148.1734367,-9.0289496,546.84
+				148.1733321,-9.0289426,547.72
+				148.1732334,-9.0289227,546.86
+				148.1731350,-9.0289288,547.39
+				148.1730306,-9.0289137,548.90
+				148.1729446,-9.0288836,549.01
+				148.1728517,-9.0289058,553.17
+				148.1727700,-9.0288593,553.32
+				148.1726442,-9.0288370,552.26
+				148.1725436,-9.0288021,553.00
+				148.1724222,-9.0288054,553.86
+				148.1723283,-9.0288228,554.79
+				148.1722311,-9.0288404,555.96
+				148.1721359,-9.0288226,556.70
+				148.1720481,-9.0287989,552.57
+				148.1719437,-9.0288218,549.98
+				148.1718486,-9.0288343,547.43
+				148.1717550,-9.0288479,545.48
+				148.1716656,-9.0288798,546.19
+				148.1715714,-9.0289002,546.14
+				148.1714848,-9.0289470,547.90
+				148.1713984,-9.0289865,548.20
+				148.1712994,-9.0290165,551.62
+				148.1712043,-9.0290095,553.77
+				148.1711234,-9.0290612,551.71
+				148.1710318,-9.0290920,548.77
+				148.1709458,-9.0291418,548.68
+				148.1708803,-9.0292062,547.73
+				148.1707930,-9.0292526,547.59
+				148.1707017,-9.0292783,545.12
+				148.1706065,-9.0293077,544.94
+				148.1705180,-9.0293495,545.92
+				148.1704432,-9.0294043,544.90
+				148.1703634,-9.0294632,544.86
+				148.1702594,-9.0294842,544.83
+				148.1701634,-9.0295304,544.09
+				148.1700906,-9.0295978,543.39
+				148.1699924,-9.0296433,543.63
+				148.1699192,-9.0297176,545.73
+				148.1698332,-9.0297829,546.39
+				148.1697543,-9.0298616,547.21
+				148.1696701,-9.0299579,547.42
+				148.1696387,-9.0300568,547.70
+				148.1695752,-9.0301263,547.82
+				148.1695225,-9.0302048,546.01
+				148.1694337,-9.0302417,544.69
+				148.1693530,-9.0303040,543.13
+				148.1692771,-9.0303638,543.34
+				148.1691652,-9.0303834,541.31
+				148.1690626,-9.0304061,540.68
+				148.1689460,-9.0304024,545.24
+				148.1688065,-9.0304288,544.16
+				148.1687187,-9.0304602,543.08
+				148.1686187,-9.0304561,540.69
+				148.1685280,-9.0304835,542.50
+				148.1684124,-9.0305133,549.50
+				148.1683427,-9.0305799,549.96
+				148.1682344,-9.0306247,549.24
+				148.1681985,-9.0307164,549.01
+				148.1680830,-9.0307935,547.42
+				148.1680542,-9.0308795,540.05
+				148.1680157,-9.0309820,537.34
+				148.1679467,-9.0310439,531.95
+				148.1678716,-9.0311036,530.11
+				148.1678199,-9.0312105,529.91
+				148.1677395,-9.0312948,529.88
+				148.1676458,-9.0313847,530.62
+				148.1675487,-9.0314143,531.11
+				148.1674219,-9.0314515,534.66
+				148.1673353,-9.0315179,538.85
+				148.1672555,-9.0315680,534.07
+				148.1671601,-9.0315799,528.26
+				148.1670643,-9.0315431,528.26
+				148.1669994,-9.0316181,528.14
+				148.1669141,-9.0316566,528.54
+				148.1668572,-9.0317301,533.97
+				148.1667631,-9.0317467,534.22
+				148.1666736,-9.0318166,532.38
+				148.1666207,-9.0319409,532.62
+				148.1665692,-9.0320160,533.89
+				148.1664872,-9.0320896,534.70
+				148.1664001,-9.0321260,533.17
+				148.1662721,-9.0321324,532.39
+				148.1661812,-9.0321201,531.69
+				148.1660839,-9.0320752,532.70
+				148.1659963,-9.0320366,530.04
+				148.1659068,-9.0320536,528.51
+				148.1658181,-9.0320818,532.84
+				148.1657416,-9.0321314,532.47
+				148.1656462,-9.0321067,532.19
+				148.1655526,-9.0320801,529.17
+				148.1654741,-9.0320231,529.67
+				148.1653784,-9.0319941,531.07
+				148.1653007,-9.0319282,530.05
+				148.1651831,-9.0318997,529.60
+				148.1650626,-9.0318412,529.39
+				148.1649739,-9.0317937,529.02
+				148.1648784,-9.0317242,528.40
+				148.1647864,-9.0316967,529.07
+				148.1646854,-9.0316729,528.34
+				148.1645562,-9.0316305,528.39
+				148.1644535,-9.0315929,528.74
+				148.1643487,-9.0315177,530.80
+				148.1642517,-9.0314996,530.03
+				148.1641554,-9.0314832,531.85
+				148.1640547,-9.0314290,532.56
+				148.1639529,-9.0313974,533.70
+				148.1638514,-9.0313351,531.94
+				148.1637493,-9.0312914,531.52
+				148.1636485,-9.0312662,532.39
+				148.1635408,-9.0312418,532.07
+				148.1634642,-9.0312973,531.32
+				148.1633230,-9.0313187,531.12
+				148.1632181,-9.0313186,532.21
+				148.1631167,-9.0313179,530.09
+				148.1630116,-9.0312808,530.36
+				148.1629125,-9.0312553,528.65
+				148.1627911,-9.0312267,529.81
+				148.1626832,-9.0311947,529.48
+				148.1625602,-9.0311173,535.30
+				148.1624685,-9.0311251,536.31
+				148.1623594,-9.0311395,532.20
+				148.1622670,-9.0311617,533.22
+				148.1621538,-9.0312109,536.46
+				148.1620242,-9.0312470,539.38
+				148.1619580,-9.0313131,536.74
+				148.1618530,-9.0313560,536.63
+				148.1617879,-9.0314217,534.71
+				148.1617139,-9.0314931,532.82
+				148.1616330,-9.0315529,532.99
+				148.1615478,-9.0316011,531.61
+				148.1614695,-9.0316590,527.56
+				148.1613779,-9.0316967,527.58
+				148.1613062,-9.0317617,529.46
+				148.1612402,-9.0318244,525.38
+				148.1611678,-9.0318838,526.61
+				148.1611651,-9.0320036,526.98
+				148.1611188,-9.0320846,526.45
+				148.1610445,-9.0321629,525.60
+				148.1610131,-9.0322877,521.53
+				148.1609409,-9.0323586,522.40
+				148.1608607,-9.0324327,524.63
+				148.1607766,-9.0325300,528.25
+				148.1607071,-9.0326233,528.23
+				148.1606234,-9.0326960,531.51
+				148.1605402,-9.0327752,530.92
+				148.1604479,-9.0328275,531.67
+				148.1603773,-9.0328967,531.65
+				148.1602845,-9.0329411,530.25
+				148.1601630,-9.0329447,529.59
+				148.1600682,-9.0329499,527.25
+				148.1599742,-9.0329284,524.66
+				148.1598660,-9.0328900,524.26
+				148.1597706,-9.0328766,522.66
+				148.1596783,-9.0328128,524.89
+				148.1595636,-9.0328089,524.98
+				148.1594739,-9.0327751,522.49
+				148.1593862,-9.0327370,521.86
+				148.1592864,-9.0327159,520.70
+				148.1591956,-9.0327225,521.97
+				148.1591028,-9.0327354,522.14
+				148.1589825,-9.0327321,521.81
+				148.1588879,-9.0327051,519.87
+				148.1587812,-9.0327247,520.56
+				148.1586844,-9.0327302,523.86
+				148.1585745,-9.0327166,525.30
+				148.1584606,-9.0327177,524.94
+				148.1582531,-9.0327106,534.31
+				148.1581426,-9.0326734,533.37
+				148.1580402,-9.0326622,527.14
+				148.1579375,-9.0326432,522.08
+				148.1578506,-9.0325964,521.05
+				148.1577413,-9.0325970,525.19
+				148.1576452,-9.0325890,524.95
+				148.1575545,-9.0325655,522.53
+				148.1574656,-9.0325874,519.46
+				148.1573669,-9.0325879,522.03
+				148.1572587,-9.0325611,526.57
+				148.1571601,-9.0325176,528.60
+				148.1570690,-9.0324782,528.66
+				148.1569851,-9.0324380,533.15
+				148.1568567,-9.0324263,535.07
+				148.1567705,-9.0323780,538.55
+				148.1566840,-9.0323447,540.38
+				148.1565986,-9.0322743,541.02
+				148.1565316,-9.0322055,540.88
+				148.1564493,-9.0321221,541.90
+				148.1563867,-9.0320268,541.09
+				148.1563019,-9.0319776,540.27
+				148.1561982,-9.0319146,538.32
+				148.1560922,-9.0318810,539.33
+				148.1559859,-9.0318387,538.17
+				148.1558807,-9.0317932,539.78
+				148.1557768,-9.0317619,538.54
+				148.1556798,-9.0317436,536.36
+				148.1556074,-9.0316855,534.27
+				148.1555386,-9.0316071,526.44
+				148.1554315,-9.0315778,535.80
+				148.1553273,-9.0315719,533.65
+				148.1552341,-9.0315828,523.19
+				148.1551254,-9.0315958,523.41
+				148.1550257,-9.0316118,522.54
+				148.1548925,-9.0316507,519.15
+				148.1547885,-9.0316744,522.44
+				148.1546581,-9.0316531,525.03
+				148.1545426,-9.0316227,523.65
+				148.1544237,-9.0315779,523.60
+				148.1542936,-9.0315690,523.27
+				148.1541463,-9.0315813,522.33
+				148.1540319,-9.0316108,519.84
+				148.1539096,-9.0316033,520.06
+				148.1537900,-9.0315774,522.27
+				148.1536713,-9.0315885,522.72
+				148.1535785,-9.0316234,519.99
+				148.1535010,-9.0316801,517.69
+				148.1534063,-9.0316980,516.61
+				148.1532920,-9.0317252,520.49
+				148.1531665,-9.0317564,521.66
+				148.1530650,-9.0317653,522.31
+				148.1529312,-9.0317935,523.07
+				148.1528058,-9.0318255,523.75
+				148.1526860,-9.0318148,525.14
+				148.1525655,-9.0318233,523.09
+				148.1524480,-9.0318316,526.41
+				148.1523204,-9.0318549,525.18
+				148.1521989,-9.0318787,523.25
+				148.1521106,-9.0319748,522.59
+				148.1521138,-9.0320893,524.80
+				148.1521047,-9.0321821,525.14
+				148.1521122,-9.0322808,526.62
+				148.1520909,-9.0323695,528.94
+				148.1520440,-9.0324491,534.98
+				148.1520499,-9.0325455,539.58
+				148.1520612,-9.0326446,539.06
+				148.1520920,-9.0327300,535.96
+				148.1521365,-9.0328097,534.48
+				148.1521769,-9.0329170,535.30
+				148.1520987,-9.0329659,543.23
+				148.1520052,-9.0329585,548.64
+				148.1519100,-9.0329653,548.00
+				148.1518539,-9.0330446,546.60
+				148.1518030,-9.0331212,544.30
+				148.1517250,-9.0331687,540.27
+				148.1516635,-9.0332579,543.15
+				148.1516176,-9.0333416,541.38
+				148.1516081,-9.0334361,541.93
+				148.1515848,-9.0335243,542.62
+				148.1515581,-9.0336229,542.74
+				148.1515175,-9.0337077,544.10
+				148.1514472,-9.0337764,545.73
+				148.1513772,-9.0338399,544.87
+				148.1513067,-9.0338971,544.57
+				148.1513054,-9.0339912,545.00
+				148.1513346,-9.0340797,545.57
+				148.1512916,-9.0341722,543.53
+				148.1512455,-9.0342757,543.85
+				148.1512258,-9.0343794,547.60
+				148.1511679,-9.0344637,548.80
+				148.1510750,-9.0344460,547.63
+				148.1509884,-9.0344141,545.19
+				148.1508865,-9.0344417,542.54
+				148.1507856,-9.0344638,543.11
+				148.1506893,-9.0344489,538.03
+				148.1505957,-9.0345225,536.86
+				148.1505035,-9.0344864,533.49
+				148.1504280,-9.0345436,530.08
+				148.1503310,-9.0345468,532.18
+				148.1502447,-9.0345946,535.30
+				148.1501548,-9.0346167,537.43
+				148.1500569,-9.0346601,540.54
+				148.1499625,-9.0346979,540.43
+				148.1498635,-9.0347186,542.01
+				148.1497720,-9.0347585,543.68
+				148.1496872,-9.0347184,540.99
+				148.1496108,-9.0346652,542.24
+				148.1495194,-9.0346646,539.90
+			</coordinates>
+		</LineString>
+	</MultiGeometry>
+</Placemark>
+<Placemark>
+	<name>Gorobuna to Rojebe Track Record 2026-11-26 18:00</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Activity</b></small></td><td align="center" valign="center">Walking</td></tr>
+<tr><td align="left" valign="center"><small><b>Distance</b></small></td><td align="center" valign="center">3.3 km</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-26 18:00:22</td></tr>
+<tr><td align="left" valign="center"><small><b>Max. speed</b></small></td><td align="center" valign="center">6.7 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Pace</b></small></td><td align="center" valign="center">22:04 min/km</td></tr>
+<tr><td align="left" valign="center"><small><b>Energy</b></small></td><td align="center" valign="center">2097 KJ</td></tr>
+<tr><td align="left" valign="center"><small><b>Points</b></small></td><td align="center" valign="center">298</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b></b></small></td><td align="center" valign="center">All</td><td align="center" valign="center">Speed > 0</td></tr>
+<tr><td align="left" valign="center"><small><b>Avg. speed</b></small></td><td align="center" valign="center">2.7 km/h</td><td align="center" valign="center">3.0 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Track time</b></small></td><td align="center" valign="center">1:12:31</td><td align="center" valign="center">1:04:21</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Min. altitude</b></small></td><td align="center" valign="center">538 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Max. altitude</b></small></td><td align="center" valign="center">811 m</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b></b></small></td><td align="center" valign="center">Elevation</td><td align="center" valign="center">Distance</td></tr>
+<tr><td align="left" valign="center"><small><b>Uphill</b></small></td><td align="center" valign="center">328 m</td><td align="center" valign="center">2162 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Downhill</b></small></td><td align="center" valign="center">-54 m</td><td align="center" valign="center">813 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Flat</b></small></td><td align="center" valign="center">0 m</td><td align="center" valign="center">312 m</td></tr>
+</table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#track003</styleUrl>
+	<MultiGeometry>
+		<LineString>
+			<coordinates>
+				148.1512214,-9.0344050,538.13
+				148.1513342,-9.0343200,543.19
+				148.1514019,-9.0342530,545.17
+				148.1514954,-9.0342278,549.72
+				148.1515865,-9.0342187,550.34
+				148.1516729,-9.0342733,552.30
+				148.1517518,-9.0343199,557.13
+				148.1518104,-9.0343926,558.63
+				148.1518973,-9.0344258,561.66
+				148.1519768,-9.0344954,565.72
+				148.1520674,-9.0345168,571.47
+				148.1521583,-9.0345517,574.04
+				148.1522520,-9.0345586,572.85
+				148.1523375,-9.0345959,575.83
+				148.1524312,-9.0345762,577.49
+				148.1525270,-9.0345945,579.77
+				148.1526179,-9.0346049,580.24
+				148.1527514,-9.0345990,578.93
+				148.1528400,-9.0346221,580.42
+				148.1529293,-9.0346036,583.79
+				148.1530152,-9.0345683,587.85
+				148.1531174,-9.0345546,591.47
+				148.1531910,-9.0344972,596.20
+				148.1532691,-9.0345549,602.07
+				148.1533615,-9.0345388,611.64
+				148.1536550,-9.0346986,637.85
+				148.1537789,-9.0347211,642.93
+				148.1538671,-9.0347514,649.40
+				148.1539421,-9.0348138,658.20
+				148.1540017,-9.0349132,659.71
+				148.1540551,-9.0349974,660.30
+				148.1541187,-9.0350670,659.11
+				148.1542037,-9.0351872,665.56
+				148.1542405,-9.0352827,667.74
+				148.1543525,-9.0353036,674.34
+				148.1544018,-9.0353875,674.08
+				148.1544546,-9.0354643,684.26
+				148.1545424,-9.0355468,687.63
+				148.1546125,-9.0356157,688.66
+				148.1546876,-9.0356674,693.33
+				148.1547632,-9.0357307,696.30
+				148.1548555,-9.0357547,700.27
+				148.1549788,-9.0357738,702.86
+				148.1550654,-9.0358063,708.16
+				148.1551492,-9.0358487,714.06
+				148.1552543,-9.0358984,719.01
+				148.1553643,-9.0358437,724.38
+				148.1554607,-9.0358097,725.83
+				148.1555420,-9.0357652,728.45
+				148.1556238,-9.0357242,729.19
+				148.1557454,-9.0357337,729.65
+				148.1558666,-9.0357362,731.15
+				148.1559534,-9.0357032,734.61
+				148.1560487,-9.0356873,732.65
+				148.1561402,-9.0356778,730.23
+				148.1562659,-9.0356273,729.87
+				148.1563608,-9.0356504,730.90
+				148.1564536,-9.0356647,733.34
+				148.1565523,-9.0356852,735.03
+				148.1566461,-9.0357458,731.16
+				148.1567483,-9.0357551,729.86
+				148.1568411,-9.0357480,732.45
+				148.1569226,-9.0358016,730.03
+				148.1569579,-9.0358876,730.78
+				148.1569920,-9.0359748,731.93
+				148.1570600,-9.0360474,730.23
+				148.1571314,-9.0361103,730.73
+				148.1572434,-9.0361164,731.26
+				148.1573275,-9.0361536,732.65
+				148.1574275,-9.0362241,731.93
+				148.1575323,-9.0362768,730.65
+				148.1576239,-9.0363006,729.83
+				148.1576889,-9.0363775,729.40
+				148.1577476,-9.0364496,729.23
+				148.1578344,-9.0364998,729.69
+				148.1579230,-9.0365702,728.44
+				148.1579904,-9.0366402,728.10
+				148.1580624,-9.0367253,728.26
+				148.1581401,-9.0367949,730.16
+				148.1581994,-9.0368695,732.76
+				148.1582826,-9.0369159,736.31
+				148.1583647,-9.0369839,736.33
+				148.1584435,-9.0370520,736.45
+				148.1585211,-9.0371036,736.69
+				148.1586075,-9.0371411,737.42
+				148.1586920,-9.0371753,740.70
+				148.1587757,-9.0372335,741.69
+				148.1588484,-9.0372882,741.65
+				148.1589181,-9.0373475,740.53
+				148.1590001,-9.0373901,739.99
+				148.1590945,-9.0374233,740.36
+				148.1591839,-9.0374531,741.76
+				148.1592575,-9.0375172,743.83
+				148.1593332,-9.0375773,742.94
+				148.1594170,-9.0376149,746.17
+				148.1594980,-9.0376706,747.88
+				148.1595702,-9.0377392,751.40
+				148.1596253,-9.0378197,752.07
+				148.1596716,-9.0378998,752.69
+				148.1597567,-9.0379401,755.46
+				148.1598397,-9.0379801,757.86
+				148.1599364,-9.0379963,758.90
+				148.1600332,-9.0379854,761.04
+				148.1601189,-9.0380375,760.83
+				148.1602021,-9.0380815,759.70
+				148.1602938,-9.0381078,758.55
+				148.1603863,-9.0381097,758.36
+				148.1604841,-9.0380960,757.16
+				148.1605769,-9.0380853,757.33
+				148.1606665,-9.0380694,758.67
+				148.1607826,-9.0380031,758.25
+				148.1608847,-9.0379830,757.26
+				148.1609977,-9.0379917,759.74
+				148.1611334,-9.0379880,759.97
+				148.1612638,-9.0379956,760.22
+				148.1613648,-9.0380001,761.14
+				148.1614571,-9.0379835,761.23
+				148.1615660,-9.0379929,762.94
+				148.1616614,-9.0380144,759.91
+				148.1617309,-9.0380760,758.86
+				148.1617982,-9.0381437,759.65
+				148.1618736,-9.0382048,758.77
+				148.1619608,-9.0382364,758.63
+				148.1620453,-9.0382805,757.78
+				148.1621363,-9.0382763,761.84
+				148.1622034,-9.0383397,761.63
+				148.1622757,-9.0384049,761.81
+				148.1623643,-9.0384484,763.76
+				148.1624434,-9.0385080,763.57
+				148.1625258,-9.0385656,764.35
+				148.1626058,-9.0386216,766.75
+				148.1626976,-9.0386343,768.81
+				148.1628124,-9.0386587,768.80
+				148.1629168,-9.0387042,766.98
+				148.1630197,-9.0387156,767.24
+				148.1631137,-9.0387236,767.62
+				148.1632073,-9.0387225,768.03
+				148.1632795,-9.0387840,768.38
+				148.1633709,-9.0388012,768.64
+				148.1634518,-9.0388448,768.04
+				148.1635479,-9.0388416,764.16
+				148.1636334,-9.0388802,765.07
+				148.1636945,-9.0389481,763.99
+				148.1637308,-9.0390328,763.73
+				148.1638449,-9.0390525,763.31
+				148.1639442,-9.0390725,759.39
+				148.1640387,-9.0390840,759.46
+				148.1641331,-9.0390586,760.48
+				148.1642296,-9.0390689,760.78
+				148.1643119,-9.0390265,759.40
+				148.1644006,-9.0389945,760.18
+				148.1644937,-9.0389849,761.01
+				148.1645791,-9.0389436,759.85
+				148.1646541,-9.0388859,757.58
+				148.1647485,-9.0388827,761.29
+				148.1648462,-9.0389042,762.18
+				148.1649484,-9.0389173,761.58
+				148.1650372,-9.0389553,763.71
+				148.1651182,-9.0390026,762.03
+				148.1652116,-9.0390320,761.46
+				148.1652887,-9.0390803,762.20
+				148.1653579,-9.0391408,762.68
+				148.1654061,-9.0392212,762.81
+				148.1654696,-9.0392888,762.25
+				148.1655452,-9.0393587,761.79
+				148.1656287,-9.0393991,759.77
+				148.1656579,-9.0394871,758.15
+				148.1657377,-9.0395380,759.82
+				148.1658248,-9.0395827,759.93
+				148.1659022,-9.0396335,756.39
+				148.1659839,-9.0396816,755.54
+				148.1660703,-9.0397141,752.86
+				148.1661631,-9.0397523,753.88
+				148.1662216,-9.0398265,752.76
+				148.1662828,-9.0399087,750.97
+				148.1663126,-9.0400004,748.41
+				148.1663599,-9.0400831,748.04
+				148.1664215,-9.0401513,747.91
+				148.1664835,-9.0402246,746.45
+				148.1665333,-9.0403036,745.50
+				148.1665895,-9.0403847,745.83
+				148.1666552,-9.0404510,747.19
+				148.1667165,-9.0405271,746.22
+				148.1667865,-9.0405945,746.36
+				148.1668339,-9.0406721,747.72
+				148.1669126,-9.0407218,751.12
+				148.1669857,-9.0408011,754.77
+				148.1670833,-9.0408070,756.44
+				148.1671703,-9.0408376,756.93
+				148.1672499,-9.0408821,756.87
+				148.1673394,-9.0408648,758.01
+				148.1674372,-9.0408685,761.26
+				148.1675322,-9.0408566,763.92
+				148.1676221,-9.0408214,765.98
+				148.1677145,-9.0407929,766.90
+				148.1678154,-9.0407636,766.24
+				148.1679091,-9.0407686,768.09
+				148.1679898,-9.0408177,767.50
+				148.1680760,-9.0408530,770.30
+				148.1681623,-9.0408820,771.59
+				148.1682588,-9.0408991,773.39
+				148.1683454,-9.0409415,778.35
+				148.1684114,-9.0410062,782.31
+				148.1685137,-9.0410467,783.32
+				148.1685956,-9.0410917,783.70
+				148.1686726,-9.0411464,785.88
+				148.1687468,-9.0412028,787.45
+				148.1688340,-9.0412753,788.52
+				148.1689346,-9.0413249,788.25
+				148.1689901,-9.0414128,786.32
+				148.1690755,-9.0414721,783.66
+				148.1691650,-9.0415303,785.02
+				148.1692593,-9.0415502,785.47
+				148.1693448,-9.0415846,786.18
+				148.1694372,-9.0415966,786.86
+				148.1695497,-9.0416267,784.29
+				148.1696437,-9.0416549,781.00
+				148.1697710,-9.0416820,779.75
+				148.1698440,-9.0417359,778.56
+				148.1699380,-9.0417716,776.64
+				148.1700033,-9.0418353,775.36
+				148.1700751,-9.0419057,779.39
+				148.1701634,-9.0419391,779.70
+				148.1702677,-9.0419857,781.64
+				148.1703607,-9.0420226,782.11
+				148.1704438,-9.0420683,782.61
+				148.1705401,-9.0421229,783.68
+				148.1706304,-9.0421483,784.02
+				148.1707254,-9.0421624,785.24
+				148.1708226,-9.0421669,786.86
+				148.1709172,-9.0421657,789.01
+				148.1710043,-9.0421972,792.28
+				148.1711026,-9.0422215,790.61
+				148.1711989,-9.0422431,791.88
+				148.1712824,-9.0422905,789.12
+				148.1713510,-9.0423514,788.06
+				148.1714365,-9.0424223,787.45
+				148.1715087,-9.0424950,787.21
+				148.1715770,-9.0425576,786.28
+				148.1716671,-9.0426166,787.51
+				148.1717175,-9.0427014,787.50
+				148.1717843,-9.0427770,786.80
+				148.1718941,-9.0428316,788.67
+				148.1719850,-9.0428817,788.16
+				148.1720545,-9.0429442,788.19
+				148.1721320,-9.0430134,787.98
+				148.1722187,-9.0430713,785.94
+				148.1722976,-9.0431376,784.74
+				148.1723791,-9.0431952,787.20
+				148.1724416,-9.0432747,788.04
+				148.1725506,-9.0433137,786.55
+				148.1726424,-9.0433800,786.43
+				148.1727280,-9.0434212,787.69
+				148.1728142,-9.0434547,790.88
+				148.1729036,-9.0435291,793.23
+				148.1729815,-9.0435968,793.46
+				148.1730696,-9.0436447,797.09
+				148.1731775,-9.0436926,799.98
+				148.1732657,-9.0437403,798.64
+				148.1733662,-9.0437331,797.66
+				148.1734345,-9.0437979,794.33
+				148.1735286,-9.0438087,792.04
+				148.1736218,-9.0438228,788.15
+				148.1737155,-9.0438051,788.92
+				148.1738141,-9.0438021,785.52
+				148.1739301,-9.0437741,785.41
+				148.1740159,-9.0438105,786.17
+				148.1741094,-9.0438002,786.90
+				148.1742033,-9.0438179,786.41
+				148.1742981,-9.0438351,786.49
+				148.1743854,-9.0437946,786.92
+				148.1744828,-9.0438094,791.94
+				148.1745744,-9.0437998,793.22
+				148.1746664,-9.0438169,795.34
+				148.1747558,-9.0437873,793.32
+				148.1748507,-9.0437378,791.20
+				148.1749406,-9.0436897,789.70
+				148.1750187,-9.0436394,788.31
+				148.1751050,-9.0435941,790.91
+				148.1751696,-9.0435184,790.08
+				148.1752600,-9.0434884,789.44
+				148.1753783,-9.0434698,790.62
+				148.1754869,-9.0434847,791.47
+				148.1755763,-9.0435056,794.80
+				148.1756590,-9.0435530,799.68
+				148.1757412,-9.0436105,804.79
+				148.1758526,-9.0436511,807.39
+				148.1759383,-9.0436937,806.73
+				148.1760229,-9.0437297,804.24
+				148.1761150,-9.0437307,807.71
+				148.1762002,-9.0436986,808.70
+				148.1762996,-9.0436588,808.99
+				148.1763731,-9.0436004,807.43
+				148.1764353,-9.0435300,807.19
+				148.1765052,-9.0434526,808.23
+				148.1765501,-9.0433661,810.66
+				148.1766102,-9.0432924,809.68
+				148.1766516,-9.0432085,811.24
+			</coordinates>
+		</LineString>
+	</MultiGeometry>
+</Placemark>
+<Placemark>
+	<name>Budo mountain to Kumusi river Track Record 2026-11-27 10:14</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Activity</b></small></td><td align="center" valign="center">Walking</td></tr>
+<tr><td align="left" valign="center"><small><b>Distance</b></small></td><td align="center" valign="center">1.2 km</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 10:14:49</td></tr>
+<tr><td align="left" valign="center"><small><b>Max. speed</b></small></td><td align="center" valign="center">9.2 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Pace</b></small></td><td align="center" valign="center">34:02 min/km</td></tr>
+<tr><td align="left" valign="center"><small><b>Energy</b></small></td><td align="center" valign="center">601 KJ</td></tr>
+<tr><td align="left" valign="center"><small><b>Points</b></small></td><td align="center" valign="center">99</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b></b></small></td><td align="center" valign="center">All</td><td align="center" valign="center">Speed > 0</td></tr>
+<tr><td align="left" valign="center"><small><b>Avg. speed</b></small></td><td align="center" valign="center">1.8 km/h</td><td align="center" valign="center">2.8 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Track time</b></small></td><td align="center" valign="center">0:39:10</td><td align="center" valign="center">0:22:58</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Min. altitude</b></small></td><td align="center" valign="center">518 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Max. altitude</b></small></td><td align="center" valign="center">770 m</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b></b></small></td><td align="center" valign="center">Elevation</td><td align="center" valign="center">Distance</td></tr>
+<tr><td align="left" valign="center"><small><b>Uphill</b></small></td><td align="center" valign="center">44 m</td><td align="center" valign="center">247 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Downhill</b></small></td><td align="center" valign="center">-296 m</td><td align="center" valign="center">904 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Flat</b></small></td><td align="center" valign="center">0 m</td><td align="center" valign="center">0 m</td></tr>
+</table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#track004</styleUrl>
+	<MultiGeometry>
+		<LineString>
+			<coordinates>
+				148.1652494,-9.0390466,769.72
+				148.1652582,-9.0389368,767.35
+				148.1653167,-9.0388395,766.60
+				148.1653797,-9.0387734,769.42
+				148.1653499,-9.0386521,768.69
+				148.1653399,-9.0385371,766.23
+				148.1653646,-9.0384491,759.87
+				148.1654347,-9.0383741,754.10
+				148.1654669,-9.0382828,751.08
+				148.1654971,-9.0381893,747.53
+				148.1655188,-9.0380943,742.30
+				148.1655455,-9.0379778,739.11
+				148.1655823,-9.0378840,730.77
+				148.1656534,-9.0378237,723.23
+				148.1656654,-9.0377214,719.61
+				148.1656347,-9.0376189,715.47
+				148.1656265,-9.0375271,712.06
+				148.1656535,-9.0374375,710.56
+				148.1656313,-9.0373484,707.38
+				148.1656889,-9.0372723,702.24
+				148.1657882,-9.0372684,683.42
+				148.1658687,-9.0372150,679.81
+				148.1658680,-9.0371212,669.80
+				148.1658869,-9.0370306,668.38
+				148.1659151,-9.0369404,668.59
+				148.1659791,-9.0368761,660.70
+				148.1660281,-9.0367992,655.50
+				148.1660834,-9.0367255,649.94
+				148.1660922,-9.0366351,644.77
+				148.1660517,-9.0365505,640.04
+				148.1661158,-9.0364819,617.15
+				148.1661549,-9.0363963,608.13
+				148.1661363,-9.0362197,573.66
+				148.1660914,-9.0361201,571.43
+				148.1659997,-9.0360935,566.13
+				148.1659498,-9.0360137,562.72
+				148.1660185,-9.0359434,557.80
+				148.1660450,-9.0358519,556.26
+				148.1660875,-9.0357705,559.49
+				148.1660487,-9.0356815,560.25
+				148.1659948,-9.0355863,561.63
+				148.1659680,-9.0354957,560.84
+				148.1659455,-9.0354067,557.69
+				148.1659743,-9.0352770,558.65
+				148.1659132,-9.0351989,561.16
+				148.1659538,-9.0350887,560.31
+				148.1658951,-9.0349681,553.58
+				148.1658099,-9.0348639,538.83
+				148.1657926,-9.0347474,546.76
+				148.1657002,-9.0347147,545.20
+				148.1655961,-9.0346144,532.57
+				148.1654885,-9.0345688,541.02
+				148.1653829,-9.0345807,541.55
+				148.1653113,-9.0345168,537.30
+				148.1652371,-9.0344562,529.44
+				148.1651659,-9.0343968,525.60
+				148.1650677,-9.0343687,525.01
+				148.1650027,-9.0342967,526.42
+				148.1649245,-9.0342435,524.27
+				148.1648361,-9.0342094,522.04
+				148.1647489,-9.0341777,523.70
+				148.1647054,-9.0340976,525.92
+				148.1646276,-9.0340434,525.15
+				148.1645864,-9.0339549,527.08
+				148.1644793,-9.0339383,534.54
+				148.1644201,-9.0338483,536.87
+				148.1643747,-9.0337550,539.04
+				148.1642846,-9.0337676,538.74
+				148.1641925,-9.0337499,540.12
+				148.1641546,-9.0336606,538.22
+				148.1639755,-9.0337010,541.15
+				148.1638856,-9.0336553,540.89
+				148.1638206,-9.0335912,535.87
+				148.1638253,-9.0334158,532.41
+				148.1638115,-9.0332991,534.03
+				148.1638573,-9.0332172,534.74
+				148.1638951,-9.0331289,536.01
+				148.1638894,-9.0330253,538.93
+				148.1639804,-9.0330068,540.20
+				148.1641266,-9.0329590,540.52
+				148.1642116,-9.0328837,541.82
+				148.1643294,-9.0327947,542.74
+				148.1644388,-9.0328173,544.21
+				148.1645447,-9.0328169,543.87
+				148.1646469,-9.0328460,542.54
+				148.1647444,-9.0328673,541.91
+				148.1648577,-9.0328088,540.73
+				148.1649416,-9.0327144,538.45
+				148.1650118,-9.0326566,534.93
+				148.1650734,-9.0325650,532.24
+				148.1651625,-9.0324630,531.20
+				148.1652695,-9.0324037,534.12
+				148.1653640,-9.0323131,536.55
+				148.1654823,-9.0322445,535.85
+				148.1655547,-9.0323035,532.95
+				148.1656478,-9.0322760,530.63
+				148.1657266,-9.0321937,529.74
+				148.1658090,-9.0321515,520.46
+				148.1658428,-9.0320665,518.21
+			</coordinates>
+		</LineString>
+	</MultiGeometry>
+</Placemark>
+<Placemark>
+	<name>Alternate Track Record to Kinado village 2026-11-27 13:11</name>
+	<description><![CDATA[<!-- desc_gen:start -->
+<font color="black"><table width="100%"><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Activity</b></small></td><td align="center" valign="center">Walking</td></tr>
+<tr><td align="left" valign="center"><small><b>Distance</b></small></td><td align="center" valign="center">2.8 km</td></tr>
+<tr><td align="left" valign="center"><small><b>Created</b></small></td><td align="center" valign="center">2026-11-27 13:11:24</td></tr>
+<tr><td align="left" valign="center"><small><b>Max. speed</b></small></td><td align="center" valign="center">8.3 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Pace</b></small></td><td align="center" valign="center">28:26 min/km</td></tr>
+<tr><td align="left" valign="center"><small><b>Energy</b></small></td><td align="center" valign="center">1292 KJ</td></tr>
+<tr><td align="left" valign="center"><small><b>Points</b></small></td><td align="center" valign="center">225</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b></b></small></td><td align="center" valign="center">All</td><td align="center" valign="center">Speed > 0</td></tr>
+<tr><td align="left" valign="center"><small><b>Avg. speed</b></small></td><td align="center" valign="center">2.1 km/h</td><td align="center" valign="center">4.1 km/h</td></tr>
+<tr><td align="left" valign="center"><small><b>Track time</b></small></td><td align="center" valign="center">1:19:25</td><td align="center" valign="center">0:39:28</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b>Min. altitude</b></small></td><td align="center" valign="center">659 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Max. altitude</b></small></td><td align="center" valign="center">749 m</td></tr>
+</table></td></tr><tr><td colspan="1"><hr></td></tr><tr><td><table width="100%"><tr><td align="left" valign="center"><small><b></b></small></td><td align="center" valign="center">Elevation</td><td align="center" valign="center">Distance</td></tr>
+<tr><td align="left" valign="center"><small><b>Uphill</b></small></td><td align="center" valign="center">145 m</td><td align="center" valign="center">1607 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Downhill</b></small></td><td align="center" valign="center">-147 m</td><td align="center" valign="center">826 m</td></tr>
+<tr><td align="left" valign="center"><small><b>Flat</b></small></td><td align="center" valign="center">0 m</td><td align="center" valign="center">360 m</td></tr>
+</table></td></tr></table></font>
+<!-- desc_gen:end -->]]></description>
+	<styleUrl>#track005</styleUrl>
+	<MultiGeometry>
+		<LineString>
+			<coordinates>
+				148.2141860,-9.0139994,749.10
+				148.2142834,-9.0138134,659.30
+				148.2143591,-9.0137603,668.57
+				148.2144056,-9.0136787,675.97
+				148.2144246,-9.0135878,677.91
+				148.2144288,-9.0134969,674.60
+				148.2144798,-9.0134145,676.48
+				148.2145108,-9.0133117,676.64
+				148.2144736,-9.0132118,675.05
+				148.2145216,-9.0131307,674.68
+				148.2145511,-9.0130402,676.01
+				148.2145855,-9.0128898,676.92
+				148.2146333,-9.0127895,679.01
+				148.2146477,-9.0126796,678.94
+				148.2146812,-9.0125920,676.50
+				148.2147629,-9.0124930,678.95
+				148.2148428,-9.0124260,682.38
+				148.2148773,-9.0123387,681.11
+				148.2149043,-9.0122451,680.56
+				148.2150023,-9.0120793,680.63
+				148.2151012,-9.0120090,678.25
+				148.2151566,-9.0119190,673.97
+				148.2152504,-9.0118092,677.65
+				148.2152863,-9.0117204,675.52
+				148.2153047,-9.0116270,674.26
+				148.2153540,-9.0115470,678.38
+				148.2154121,-9.0114342,681.74
+				148.2154632,-9.0113538,679.43
+				148.2154740,-9.0111949,678.81
+				148.2155273,-9.0110998,682.38
+				148.2155700,-9.0110051,684.06
+				148.2156080,-9.0108619,681.11
+				148.2157157,-9.0107931,680.18
+				148.2157805,-9.0107029,679.22
+				148.2158929,-9.0106129,677.47
+				148.2159955,-9.0105768,677.41
+				148.2161098,-9.0105561,676.97
+				148.2162159,-9.0105182,676.71
+				148.2163261,-9.0104947,676.18
+				148.2164537,-9.0104729,678.78
+				148.2165494,-9.0104749,676.45
+				148.2166892,-9.0104534,675.44
+				148.2168275,-9.0104706,677.42
+				148.2169901,-9.0105099,676.01
+				148.2170721,-9.0104531,677.28
+				148.2171747,-9.0104150,674.91
+				148.2173081,-9.0104016,675.85
+				148.2173996,-9.0103725,678.51
+				148.2174976,-9.0103051,678.83
+				148.2176131,-9.0102613,679.02
+				148.2177093,-9.0102470,679.67
+				148.2177936,-9.0101856,676.80
+				148.2178882,-9.0101463,677.42
+				148.2179874,-9.0101188,681.38
+				148.2180855,-9.0100930,684.84
+				148.2181628,-9.0100360,687.71
+				148.2182539,-9.0100290,689.84
+				148.2183476,-9.0100199,693.31
+				148.2184456,-9.0100103,690.22
+				148.2185777,-9.0099686,686.57
+				148.2186748,-9.0099634,687.37
+				148.2187736,-9.0099540,688.67
+				148.2188796,-9.0099115,690.09
+				148.2189873,-9.0098585,691.12
+				148.2191086,-9.0098559,690.63
+				148.2192165,-9.0098482,689.57
+				148.2193225,-9.0098763,689.05
+				148.2194113,-9.0099204,691.63
+				148.2195024,-9.0099431,695.56
+				148.2196132,-9.0099409,694.37
+				148.2197092,-9.0099100,693.64
+				148.2198479,-9.0098617,691.27
+				148.2199290,-9.0098126,689.04
+				148.2200259,-9.0097767,693.79
+				148.2201189,-9.0097348,695.18
+				148.2202741,-9.0096729,695.05
+				148.2203703,-9.0096497,696.64
+				148.2204658,-9.0096187,699.81
+				148.2206496,-9.0095642,702.81
+				148.2207202,-9.0094931,705.00
+				148.2208401,-9.0093902,708.94
+				148.2208935,-9.0092995,706.78
+				148.2209409,-9.0091987,702.33
+				148.2209930,-9.0091226,698.31
+				148.2210814,-9.0090192,697.35
+				148.2211770,-9.0089349,701.70
+				148.2212244,-9.0088332,700.34
+				148.2212540,-9.0087126,699.48
+				148.2212984,-9.0086197,699.13
+				148.2213557,-9.0085444,698.58
+				148.2214440,-9.0084627,699.22
+				148.2215191,-9.0083999,698.02
+				148.2216163,-9.0083749,698.42
+				148.2217397,-9.0083745,699.79
+				148.2218619,-9.0083684,698.91
+				148.2219634,-9.0083207,700.97
+				148.2220538,-9.0082813,697.78
+				148.2222250,-9.0082429,694.77
+				148.2223374,-9.0082074,695.53
+				148.2224318,-9.0081793,695.85
+				148.2225318,-9.0081604,695.23
+				148.2226265,-9.0081721,699.21
+				148.2227241,-9.0081547,700.01
+				148.2228563,-9.0081613,703.84
+				148.2229660,-9.0081814,705.38
+				148.2230735,-9.0081500,702.76
+				148.2231605,-9.0081055,702.81
+				148.2232383,-9.0080341,704.77
+				148.2233329,-9.0079686,707.44
+				148.2233986,-9.0078873,707.67
+				148.2234992,-9.0078233,708.18
+				148.2235909,-9.0077897,711.36
+				148.2236808,-9.0077440,710.77
+				148.2238028,-9.0077096,710.70
+				148.2239089,-9.0076412,711.32
+				148.2239772,-9.0075463,712.38
+				148.2240305,-9.0074504,710.62
+				148.2241117,-9.0073640,707.57
+				148.2242136,-9.0073065,707.27
+				148.2242972,-9.0072197,706.14
+				148.2243235,-9.0071236,705.39
+				148.2244427,-9.0070015,707.07
+				148.2245089,-9.0069362,708.52
+				148.2246228,-9.0068697,708.95
+				148.2247463,-9.0067999,708.51
+				148.2248306,-9.0067540,709.58
+				148.2249643,-9.0066900,711.72
+				148.2250600,-9.0066444,714.32
+				148.2251583,-9.0065823,713.34
+				148.2252766,-9.0065510,711.66
+				148.2253797,-9.0065289,711.35
+				148.2254652,-9.0064908,711.96
+				148.2255605,-9.0064558,713.60
+				148.2256497,-9.0064206,714.91
+				148.2257433,-9.0063979,715.13
+				148.2258574,-9.0064018,714.25
+				148.2259447,-9.0063691,710.65
+				148.2260455,-9.0062886,707.96
+				148.2261633,-9.0062261,710.11
+				148.2262092,-9.0061444,710.95
+				148.2263132,-9.0060637,711.79
+				148.2264086,-9.0060030,714.51
+				148.2264866,-9.0059434,716.02
+				148.2265525,-9.0058770,715.54
+				148.2266291,-9.0058239,714.88
+				148.2266974,-9.0057555,715.38
+				148.2267983,-9.0057381,717.12
+				148.2269381,-9.0056790,718.00
+				148.2270313,-9.0056299,715.61
+				148.2271140,-9.0055406,717.58
+				148.2271854,-9.0054806,719.26
+				148.2272673,-9.0054090,722.64
+				148.2273677,-9.0053909,724.28
+				148.2274389,-9.0053324,725.53
+				148.2275446,-9.0052897,723.46
+				148.2276394,-9.0052357,721.76
+				148.2277565,-9.0052041,721.67
+				148.2278485,-9.0051800,721.27
+				148.2279441,-9.0051329,721.56
+				148.2280342,-9.0050600,722.88
+				148.2281223,-9.0049996,726.78
+				148.2282137,-9.0049558,730.95
+				148.2283187,-9.0049032,732.77
+				148.2284494,-9.0048384,732.47
+				148.2285449,-9.0048087,733.55
+				148.2286251,-9.0047497,736.57
+				148.2287087,-9.0047005,742.52
+				148.2288284,-9.0046565,743.94
+				148.2289032,-9.0046011,745.52
+				148.2290046,-9.0045027,745.04
+				148.2291053,-9.0044324,744.88
+				148.2291918,-9.0043672,744.98
+				148.2292177,-9.0042715,743.26
+				148.2293073,-9.0041935,740.01
+				148.2294159,-9.0041330,737.10
+				148.2294534,-9.0040470,736.85
+				148.2295725,-9.0039518,736.86
+				148.2296101,-9.0038630,734.90
+				148.2296512,-9.0037624,733.52
+				148.2296766,-9.0036690,731.89
+				148.2297584,-9.0035676,732.81
+				148.2298039,-9.0034876,733.04
+				148.2298721,-9.0034215,731.59
+				148.2299729,-9.0033321,729.41
+				148.2300192,-9.0032475,730.05
+				148.2301516,-9.0031637,736.20
+				148.2302284,-9.0030622,738.90
+				148.2302348,-9.0029668,745.36
+				148.2302760,-9.0028566,744.28
+				148.2303979,-9.0027884,746.41
+				148.2304733,-9.0027042,746.14
+				148.2305617,-9.0026398,745.19
+				148.2306683,-9.0025897,741.43
+				148.2307746,-9.0025253,738.04
+				148.2309062,-9.0024520,737.72
+				148.2309792,-9.0023870,737.43
+				148.2310693,-9.0023401,739.15
+				148.2311788,-9.0022835,741.69
+				148.2312633,-9.0022165,740.89
+				148.2313460,-9.0021681,738.39
+				148.2314546,-9.0021535,737.58
+				148.2315414,-9.0021222,735.85
+				148.2316636,-9.0020964,735.53
+				148.2317549,-9.0020727,741.89
+				148.2318742,-9.0020700,741.98
+				148.2319587,-9.0020147,742.43
+				148.2321837,-9.0019817,739.95
+				148.2322680,-9.0020166,739.61
+				148.2323822,-9.0020476,737.37
+				148.2324728,-9.0020613,738.29
+				148.2325956,-9.0020750,737.41
+				148.2327113,-9.0020927,736.93
+				148.2328023,-9.0020889,735.42
+				148.2328975,-9.0021051,733.97
+				148.2329676,-9.0021733,736.24
+				148.2330307,-9.0022389,734.63
+				148.2331218,-9.0022188,736.01
+				148.2331577,-9.0023052,736.31
+				148.2331377,-9.0024043,738.64
+				148.2331430,-9.0025121,741.29
+				148.2331518,-9.0026047,741.42
+				148.2331370,-9.0026983,741.59
+				148.2331626,-9.0028138,741.63
+				148.2332206,-9.0028943,744.42
+				148.2332881,-9.0029866,746.92
+			</coordinates>
+		</LineString>
+	</MultiGeometry>
+</Placemark>
+</Document>
+</kml>

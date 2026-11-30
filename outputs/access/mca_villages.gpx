@@ -29,6 +29,7 @@
   <wpt lat="-9.178010" lon="148.267910"><name>Buangfu</name><desc>position: field evidence</desc></wpt>
   <wpt lat="-9.130246" lon="148.423946"><name>Bubire</name><desc>position: GPS-inferred</desc></wpt>
   <wpt lat="-9.146296" lon="148.407130"><name>Bubire, Hamlet of Afore Village</name><desc>position: waypoint file</desc></wpt>
+  <wpt lat="-9.039047" lon="148.165249"><name>Budo</name><desc>position: GPS-inferred</desc></wpt>
   <wpt lat="-9.066163" lon="148.357363"><name>Bumara</name><desc>position: waypoint file</desc></wpt>
   <wpt lat="-9.123379" lon="148.454110"><name>Dakanatam</name><desc>position: GPS-inferred</desc></wpt>
   <wpt lat="-9.130250" lon="148.440060"><name>Damara</name><desc>position: field evidence</desc></wpt>
@@ -43,7 +44,7 @@
   <wpt lat="-9.215910" lon="148.500694"><name>Gana</name><desc>position: GPS-inferred</desc></wpt>
   <wpt lat="-9.220578" lon="148.499250"><name>Gewoya</name><desc>337 people; 61 households (ward profile); 188 households (HHS); ward 15 Toma; zone 9; road not practically reachable (&gt; 10 km); position: gazetteer</desc></wpt>
   <wpt lat="-8.807415" lon="148.308865"><name>Girua</name><desc>position: GPS-inferred</desc></wpt>
-  <wpt lat="-9.002177" lon="148.242645"><name>Gora</name><desc>position: GPS-inferred</desc></wpt>
+  <wpt lat="-9.001483" lon="148.238947"><name>Gora</name><desc>position: GPS-inferred</desc></wpt>
   <wpt lat="-9.066230" lon="148.189480"><name>Gorobuna</name><desc>91 people; 23 households (ward profile); ward 18 Gorobuna; zone Outside MCA; position: placed by the team</desc></wpt>
   <wpt lat="-9.071410" lon="148.306670"><name>Haraja</name><desc>position: placed by the team</desc></wpt>
   <wpt lat="-9.045292" lon="148.359235"><name>Heniah</name><desc>position: waypoint file</desc></wpt>
@@ -63,12 +64,14 @@
   <wpt lat="-9.100980" lon="148.392740"><name>Kawowoki</name><desc>737 people; 121 households (ward profile); 277 households (HHS); ward 03 Kawowoki; zone 7a; road-served (walk to road &lt;= 2.5 km); position: placed by the team</desc></wpt>
   <wpt lat="-9.003253" lon="148.234050"><name>Kero</name><desc>292 people; 45 households (ward profile); 89 households (HHS); ward 10 Gora; zone 10; road not practically reachable (&gt; 10 km); position: gazetteer</desc></wpt>
   <wpt lat="-9.095910" lon="148.288200"><name>Kiara</name><desc>482 people; 86 households (ward profile); ward 09 Natanga; zone 3; position: field evidence</desc></wpt>
+  <wpt lat="-9.013999" lon="148.214186"><name>Kinado</name><desc>182 people; 29 households (ward profile); ward 10 Gora; zone 10; position: GPS-inferred</desc></wpt>
   <wpt lat="-9.001206" lon="148.235170"><name>Kinando</name><desc>49 households (HHS); ward 10; zone 10; road not practically reachable (&gt; 10 km); position: gazetteer</desc></wpt>
   <wpt lat="-9.053532" lon="148.354530"><name>Koeno</name><desc>1,144 people; 162 households (ward profile); ward 06 Koeno; zone 6; position: field evidence</desc></wpt>
   <wpt lat="-9.166710" lon="148.271500"><name>Kokoro</name><desc>178 people; 30 households (ward profile); ward 13 Kokoro; zone 2; position: placed by the team</desc></wpt>
   <wpt lat="-9.109897" lon="148.312150"><name>Koruwo</name><desc>545 people; 110 households (ward profile); 13 households (HHS); ward 11 Tahama; zone 3; road-served (walk to road &lt;= 2.5 km); position: gazetteer</desc></wpt>
   <wpt lat="-8.962906" lon="148.422226"><name>Kuhara</name><desc>position: GPS-inferred</desc></wpt>
   <wpt lat="-9.135940" lon="148.456390"><name>Kuheani</name><desc>36 households (HHS); ward 1; zone 8; road-served (walk to road &lt;= 2.5 km); position: gazetteer</desc></wpt>
+  <wpt lat="-9.032066" lon="148.165843"><name>Kumusi</name><desc>position: GPS-inferred</desc></wpt>
   <wpt lat="-9.100462" lon="148.290393"><name>Kuwaj, hamlet of Kiara</name><desc>position: waypoint file</desc></wpt>
   <wpt lat="-9.195015" lon="148.260890"><name>Kwae</name><desc>250 people; 36 households (ward profile); 119 households (HHS); ward 13 Kokoro; zone 1; road-served (walk to road &lt;= 2.5 km); position: gazetteer</desc></wpt>
   <wpt lat="-9.818470" lon="147.659680"><name>Kwikila</name><desc>position: field evidence</desc></wpt>
@@ -109,6 +112,7 @@
   <wpt lat="-9.132160" lon="148.397220"><name>Road 1</name><desc>position: placed by the team</desc></wpt>
   <wpt lat="-9.128750" lon="148.405940"><name>Road 2</name><desc>position: placed by the team</desc></wpt>
   <wpt lat="-9.126100" lon="148.416590"><name>Road 3</name><desc>position: placed by the team</desc></wpt>
+  <wpt lat="-9.043208" lon="148.176652"><name>Rojebe</name><desc>position: GPS-inferred</desc></wpt>
   <wpt lat="-9.595000" lon="148.639000"><name>Safia</name><desc>position: field evidence</desc></wpt>
   <wpt lat="-8.921300" lon="148.043960"><name>Sairope</name><desc>position: field evidence</desc></wpt>
   <wpt lat="-9.065843" lon="148.369870"><name>Sakarina</name><desc>168 people; 27 households (ward profile); ward 06 Koeno; zone 6; position: gazetteer</desc></wpt>
