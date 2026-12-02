@@ -62,6 +62,16 @@ run python3 scripts/make_village_polygons.py      # one polygon set per village
 run python3 scripts/make_clean_network.py        # roads+tracks, deduped, classed
 run python3 scripts/make_site_maps.py            # village footprints on S2
 
+# A map for every ward, all 18, built here rather than by hand. They were
+# on-demand and went stale: the Gora and Gorobuna maps did not exist at all
+# until Will asked for them, and the two that did predated the footprints.
+for ward in "01 Yoivi" "02 Niniuri" "03 Kawowoki" "04 Kaura" "05 Siurani" \
+            "06 Koeno" "07 Dea" "08 Siribu" "09 Natanga" "10 Gora" \
+            "11 Tahama" "12 Umbuwara" "13 Kokoro" "14 Ufia" "15 Toma" \
+            "16 Aiari" "17 Jaure" "18 Gorobuna"; do
+    run python3 scripts/make_ward_map.py "$ward"
+done
+
 # Audits. They raise suggestions rather than change anything, and they exist
 # because both faults cost real time: a fourth spelling of Koeno put a school
 # at the wrong village, and two files named backwards made one village look
