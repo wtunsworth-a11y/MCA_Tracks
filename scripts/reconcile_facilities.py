@@ -262,6 +262,23 @@ def main():
         mine = place_words(f)
         pos = where(f["village"]) if toks else None
 
+        # The ward table leaves the village blank on some rows - it writes
+        # "not named" - and tokens() strips that to nothing. Those rows then
+        # had no name to match on and no position to measure from, so they
+        # could never be collected however thoroughly the ground was walked.
+        # Gora's four came back LIKELY after Russell had recorded all four,
+        # and the job lists would have sent him back to re-walk them.
+        # The ward is named for its principal village, so fall back to the
+        # ward's own name with its number stripped: "10 Gora" -> "Gora".
+        if not toks:
+            ward_name = re.sub(r"^\s*\d+\s*", "", f["ward"]).strip()
+            toks = tokens(ward_name)
+            if toks:
+                for t in toks:
+                    if len(t) >= 3 and t not in KIND_WORDS:
+                        mine |= spellings(t)
+                pos = where(ward_name)
+
         by_name, by_place = [], []
         for w in wp:
             if want and not (want & w["kinds"]):

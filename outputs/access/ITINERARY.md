@@ -53,11 +53,11 @@ what is missing after this gets collated into a second round.
 
 ---
 
-**31 stops**, 9 of them with something to collect, 18 points in all.
+**31 stops**, 8 of them with something to collect, 14 points in all.
 
 **All 30 legs between stops get recorded.** They all count the same. Do not try to work out which ones are worth more.
 
-45 points that were on the earlier version of this list have been taken off: recorded between 17 and 26 October, or with nothing to put a coordinate on, or already in hand. They are not forgotten - every one is named in `facilities_reconciled.csv`. Do not go back for them.
+49 points that were on the earlier version of this list have been taken off: recorded between 17 and 26 October, or with nothing to put a coordinate on, or already in hand. They are not forgotten - every one is named in `facilities_reconciled.csv`. Do not go back for them.
 
 The whole round is about **247 km** of travel measured in straight lines between stops, so the real walking is more. It is not one trip; take it in whatever pieces suit, in this order.
 
@@ -127,16 +127,8 @@ The whole round is about **247 km** of travel measured in straight lines between
 
 `-9.0015, 148.2389`  (GPS-inferred)
 
-> **Gora is one village with three hamlets, sometimes called villages, all close together - write down which hamlet each one is in.**
-
-- **COLLECT** Elementary School, 4-in-1 + 2 single classrooms, 4 teacher houses
-  - ward 10 Gora, reported *In use*
-- **COLLECT** Primary School
-  - ward 10 Gora, reported *In use*
-- **COLLECT** Aid Post + CHW house
-  - ward 10 Gora, reported *CHW house 2024*
-- **COLLECT** Airstrip
-  - ward 10 Gora, reported *Closed 1988, to re-open*
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
 
 **WALK TO SAIROPE AND RECORD IT.** About 23.2 km.
 
