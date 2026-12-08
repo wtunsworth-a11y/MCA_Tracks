@@ -153,7 +153,7 @@ def main():
     for pr, lon, lat in unnamed_places:
         n += 1
         ward = f"{pr['ward_no']:02d} {pr['ward']}"
-        here = {"name": "THIS PLACE", "lon": lon, "lat": lat}
+        here = {"name": "unnamed", "lon": lon, "lat": lat}
         # MEASURED POSITIONS ONLY on this page. The ward's other villages -
         # Duha, Muro and Araibo - have no position at all; what the dataset
         # holds for them are pins Will dragged on 23 Oct 2026, of which he
@@ -169,13 +169,13 @@ def main():
             a_key = anchor.lower()
             if a_key in mapped and not any(v == anchor for v, _p, _a in pts):
                 pts.append((anchor, mapped[a_key], False))
-        pts.append(("THIS PLACE", here, False))
+        pts.append(("unnamed", here, False))
         lines += ["---", "", f"## {ward} — a place with no name", ""]
         fig = FIG_DIR / f"fig_q_unnamed_{pr['ward_no']:02d}.png"
         draw(fig, ward, pts, roads, foot, to_utm)
         lines += [f"![{ward}]({fig.name})", "",
                   f"**{n}. There are houses here and we do not know what it "
-                  f"is called. It is marked THIS PLACE on the map, about "
+                  f"is called. It is marked unnamed on the map, about "
                   f"{pr['area_ha']} hectares, on the track from Gorobuna "
                   f"towards Singata. What is the name of this place?**", "",
                   "Name: ______________________________", "",
@@ -221,14 +221,14 @@ def draw(path, ward, pts, roads, foot, to_utm):
     fig.canvas.draw()
     renderer = fig.canvas.get_renderer()
     boxes = []
-    # THIS PLACE goes down first so it gets first pick of the free space.
+    # unnamed goes down first so it gets first pick of the free space.
     # It is the whole point of its page; alphabetical order put it last and
     # its label was silently dropped for colliding with Muro's, leaving the
     # question pointing at an unmarked dot.
-    for village, p, approx in sorted(pts, key=lambda t: (t[0] != "THIS PLACE",
+    for village, p, approx in sorted(pts, key=lambda t: (t[0] != "unnamed",
                                                          t[0])):
         x, y = to_utm.transform(p["lon"], p["lat"])
-        ask = village == "THIS PLACE"
+        ask = village == "unnamed"
         ax.plot(x, y, "o", ms=15 if ask else 9,
                 mfc="#C0392B" if ask else VILLAGE,
                 mec="#FFFFFF", mew=2.0 if ask else 1.2, zorder=10 if ask else 8)

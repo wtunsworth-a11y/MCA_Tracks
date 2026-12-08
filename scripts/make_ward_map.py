@@ -293,6 +293,42 @@ def draw(ward, vills, pts, disputed=()):
         ax.plot(x, y, marker=m, ms=ms, mfc=c, mec="#FFFFFF", mew=0.8,
                 ls="none", zorder=8)
 
+    # Outlines of places that are visibly there and have no name. Will,
+    # 8 Dec 2026: "If something is visible but unnamed then label it
+    # unnamed." Ward 18 was drawing three dragged pins - Duha, Muro and
+    # Araibo - and omitting the one outline anybody has actually seen,
+    # which is backwards.
+    import json as _json
+    fp_path = ROOT / "data" / "reference" / "village_footprints.geojson"
+    n_unnamed = 0
+    if fp_path.exists():
+        for feat in _json.loads(fp_path.read_text())["features"]:
+            pr = feat.get("properties", {})
+            if pr.get("name_status") != "unnamed":
+                continue
+            if f"{pr.get('ward_no', 0):02d} {pr.get('ward', '')}" != ward:
+                continue
+            rings = feat["geometry"]["coordinates"]
+            if feat["geometry"]["type"] == "MultiPolygon":
+                rings = [r for poly in rings for r in poly[:1]]
+            else:
+                rings = rings[:1]
+            for ring in rings:
+                xs_r, ys_r = zip(*[to_utm.transform(c[0], c[1]) for c in ring])
+                ax.plot(xs_r, ys_r, lw=2.0, color="#7D3C98", zorder=9)
+                ax.fill(xs_r, ys_r, color="#7D3C98", alpha=0.18, zorder=8)
+            cx_ = sum(c[0] for c in rings[0]) / len(rings[0])
+            cy_ = sum(c[1] for c in rings[0]) / len(rings[0])
+            lx, ly = to_utm.transform(cx_, cy_)
+            ax.annotate(f"unnamed\n{pr.get('area_ha', '?')} ha", (lx, ly),
+                        xytext=(0, 16), textcoords="offset points",
+                        ha="center", fontsize=9, fontweight="bold",
+                        color="#7D3C98", zorder=12,
+                        path_effects=[pe.withStroke(linewidth=3.0,
+                                                    foreground="#FFFFFF")])
+            used["Visible on imagery, name not known"] = ("s", "#7D3C98", 8.0)
+            n_unnamed += 1
+
     # Points named for one of this ward's villages but standing more than
     # 3 km from where that village is recorded. Drawn hollow and in red,
     # because the map must not claim them for the ward and must not pretend

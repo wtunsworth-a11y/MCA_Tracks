@@ -80,7 +80,7 @@ said, not what is there now.
 | Aiari | 16 Aiari | 3 | Aiari Elementary School, EP and E1/E2 + teacher house (*Running, bush material*); Aid Post (*Closed 1985*); Airstrip (*Closed 1988*) |
 | Suari | 17 Jaure | 2 | Suari Elementary School, 2-in-1 + 1 teacher house (*In use*); Primary School (*In use, bush material*) |
 | Yaure → Jaure | 17 Jaure | 2 | Yaure Aid Post (*Incomplete since 1984, no structure*); Yaure Airstrip (*Closed 2002*) |
-| not named → Gorobuna (outside the conservation area, but Will kept it in scope - do it) | 18 Gorobuna | 2 | Elementary School (*Rundown and closed, no teacher, closed 2025, bush material*); Airstrip (*Unused since built, 2021*) |
+| not named → Gorobuna (the ward list calls this zone "Outside MCA" and that is wrong - Gorobuna village measures 1.0 km INSIDE the conservation area) | 18 Gorobuna | 2 | Elementary School (*Rundown and closed, no teacher, closed 2025, bush material*); Airstrip (*Unused since built, 2021*) |
 
 ## 3. Short links worth walking first
 

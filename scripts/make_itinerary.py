@@ -79,7 +79,8 @@ ASK_AT = {
         "all close together - write down which hamlet each one is in"),
     ("not named", "18 Gorobuna"): (
         "Gorobuna",
-        "outside the conservation area, but Will kept it in scope - do it"),
+        "the ward list calls this zone \"Outside MCA\" and that is wrong - "
+        "Gorobuna village measures 1.0 km INSIDE the conservation area"),
 }
 
 # A word at a stop where the place is not one place. These are field facts

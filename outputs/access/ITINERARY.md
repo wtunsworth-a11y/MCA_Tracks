@@ -305,7 +305,7 @@ The whole round is about **229 km** of travel measured in straight lines between
 
 `-9.0331, 148.1518`  (placed by the team)
 
-> **Outside the conservation area, but Will kept it in scope - do it.**
+> **The ward list calls this zone "Outside MCA" and that is wrong - Gorobuna village measures 1.0 km INSIDE the conservation area.**
 
 - **COLLECT** Airstrip
   - ward 18 Gorobuna, reported *Unused since built, 2021*

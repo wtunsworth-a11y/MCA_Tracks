@@ -20,7 +20,7 @@ Village: ______________________________
 
 ![18 Gorobuna](fig_q_unnamed_18.png)
 
-**2. There are houses here and we do not know what it is called. It is marked THIS PLACE on the map, about 2.79 hectares, on the track from Gorobuna towards Singata. What is the name of this place?**
+**2. There are houses here and we do not know what it is called. It is marked unnamed on the map, about 2.79 hectares, on the track from Gorobuna towards Singata. What is the name of this place?**
 
 Name: ______________________________
 
