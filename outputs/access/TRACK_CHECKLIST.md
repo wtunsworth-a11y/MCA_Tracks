@@ -16,14 +16,14 @@ recordings in hand carry no route name at all.
 | `[ ]` | not recorded | walk it |
 | `[?]` | place not located | tell us roughly where it is, then walk it |
 
-- [x] **67** of 110 legs recorded
+- [x] **68** of 110 legs recorded
 - [~] **32** of 110 legs partial
-- [ ] **4** of 110 legs missing
+- [ ] **3** of 110 legs missing
 - [?] **7** of 110 legs unlocated
 
 ## Foot tracks
 
-### Not recorded - these are the gap (3)
+### Not recorded - these are the gap (2)
 
 - [ ] **Afore-Toma-Biriri-Babarobo-Safia**  `F25` — **57 km end to end: a multi-day walk**
   - [x] Afore → Toma: routes in 10.9 km vs 7.6 km straight — a recording is named for it: *Afore Station to Toma village Track Record (seg 1)*
@@ -33,9 +33,6 @@ recordings in hand carry no route name at all.
 - [ ] **Gora-Asafa-Sairope**  `F42`
   - [~] Gora → Asafa: Gora end is on the network, Asafa is 7.9 km off it
   - [ ] Asafa → Sairope: neither end on the network (7.9 km and 17.1 km off)
-- [ ] **Singata-Gorobuna-Asafa**  `F59`
-  - [~] Singata → Gorobuna: Singata end is on the network, Gorobuna is 2.9 km off it
-  - [ ] Gorobuna → Asafa: neither end on the network (2.9 km and 7.9 km off)
 
 ### Cannot be checked until the place is located (4)
 
@@ -96,16 +93,17 @@ recordings in hand carry no route name at all.
   - [x] Suari → Jaure: routes in 13.5 km vs 10.4 km straight — a recording is named for it: *Jaure to Suari Track Record*
 - [~] **Kawowoki – avaru**  `F41`
   - [~] Kawowoki → Avaru: both ends on the network but only linked the long way round (25.4 km for 3.1 km straight) - the direct track is not recorded
-- [~] **Gora-Gorobuna**  `F43`
-  - [~] Gora → Gorobuna: Gora end is on the network, Gorobuna is 2.9 km off it — a recording is named for it: *Gora to Gorobuna Track Record (seg 40)*
 - [~] **Highway-Bioi**  `F53`
   - [~] Highway → Bioi: both ends on the network but only linked the long way round (10.2 km for 1.5 km straight) - the direct track is not recorded
+- [~] **Singata-Gorobuna-Asafa**  `F59`
+  - [~] Singata → Gorobuna: both ends on the network but only linked the long way round (39.5 km for 15.7 km straight) - the direct track is not recorded
+  - [~] Gorobuna → Asafa: Gorobuna end is on the network, Asafa is 7.9 km off it
 - [~] **Anatua-Tetebedi**  `F60`
   - [~] Anatua → Tetebedi: Anatua end is on the network, Tedebedi is 15.6 km off it
 - [~] **Singata-Gora**  `F62`
   - [~] Singata → Gora: both ends on the network but only linked the long way round (26.6 km for 14.1 km straight) - the direct track is not recorded
 
-### Recorded (34)
+### Recorded (35)
 
 - [x] **Koruwo-Umbuara-Anatua1-Anatua2**  `F01`
   - [x] Koruwo → Umbuara: routes in 6.6 km vs 4.5 km straight
@@ -139,6 +137,7 @@ recordings in hand carry no route name at all.
   - [x] Korowo → Basabe junction: routes in 12.7 km vs 8.6 km straight
   - [x] Basabe junction → Semahara: routes in 1.9 km vs 1.6 km straight
 - [x] **Simion's place- Niniri Village (Main)**  `F40`
+- [x] **Gora-Gorobuna**  `F43`
 - [x] **Kuhene-Umbara**  `F45`
 - [x] **Yoivi-Marasi**  `F46`
 - [x] **Damara-Bua**  `F47`

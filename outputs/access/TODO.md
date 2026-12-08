@@ -5,7 +5,7 @@ and `data/reference/facilities.csv`. `TRACK_CHECKLIST.md` lists the walking
 route by route; this lists everything job by job, because one missing
 coordinate blocks a whole route and one short link closes several.
 
-**Two things outstanding.** The walking: of 110 legs on the team's list, **67 recorded**, **32 partly**, **4 not walked**, **7 cannot be checked** until a place is located. The points: **63 facility positions** still to collect, none of which has a coordinate yet.
+**Two things outstanding.** The walking: of 110 legs on the team's list, **68 recorded**, **32 partly**, **3 not walked**, **7 cannot be checked** until a place is located. The points: **63 facility positions** still to collect, none of which has a coordinate yet.
 
 ## 1. Places on the track list that need a coordinate
 
@@ -97,7 +97,7 @@ which closes a hole in the network.
 
 ## 4. Longer links, same problem
 
-**16 legs.** Both ends recorded, the direct track not.
+**17 legs.** Both ends recorded, the direct track not.
 
 - [ ] **Kawowoki → Avaru** — 3.1 km direct, against 25.4 km the long way round  `F41`
 - [ ] **Umbuara → Kiara** — 3.3 km direct, against 9.7 km the long way round  `F34`
@@ -114,11 +114,12 @@ which closes a hole in the network.
 - [ ] **Tahama → Toma** — 12.7 km direct, against 27.3 km the long way round  `F02`
 - [ ] **Singata → Gora** — 14.1 km direct, against 26.6 km the long way round  `F62`
 - [ ] **Toma → Itokama** — 14.8 km direct, against 35.9 km the long way round  `F13`
+- [ ] **Singata → Gorobuna** — 15.7 km direct, against 39.5 km the long way round  `F59`
 - [ ] **Gora → Popondetta** — 25.8 km direct, against 129.0 km the long way round  `F09`
 
 ## 5. Places no recording has ever reached
 
-**11 places**, furthest first. The number is how far the
+**10 places**, furthest first. The number is how far the
 place sits from the nearest recorded line - that is the walk needed to
 tie it in, not the length of any particular track.
 
@@ -130,7 +131,6 @@ tie it in, not the length of any particular track.
 | Babarobo | 14.0 | F25 | OSM village, and it sits almost exactly on the Biriri-Safia line, which is the leg the list puts it in |
 | Asafa | 7.9 | F42, F59 | OSM village 15 km WNW of Gora. (An Asafa 406 km away in Eastern Highlands was rejected) |
 | Peroroda | 6.1 | H02 | OSM village. 20 km from where the route implied, but that anchor is the weak Bareji cluster, so the distance proves little either way - worth a check |
-| Gorobuna | 2.9 | F43, F59 |  |
 | Warisota | 1.6 | F17 | OSM village beside Embi. AMBIGUOUS: GeoNames has another Warisota 13 km north and OSM a New Warisota 45 km west - this is the one the route fits |
 | Old Cardamom factory | 1.0 | R04 |  |
 | Emo | 0.9 | F03 | OSM village east of Sigara; GeoNames agrees within 1 km. NOT the Emo River / Emo Station near Kokoda, 45 km west - the name is used twice in Oro |
@@ -138,15 +138,13 @@ tie it in, not the length of any particular track.
 
 ## 6. Legs with neither end recorded
 
-**4 legs.** Nothing nearby has been recorded at
+**3 legs.** Nothing nearby has been recorded at
 either end, so these are whole journeys rather than gaps to close.
 
 - **Afore-Toma-Biriri-Babarobo-Safia**  `F25`
   - [ ] Babarobo → Safia — 29.3 km straight  **multi-day walk, not a day trip**
 - **Gora-Asafa-Sairope**  `F42`
   - [ ] Asafa → Sairope — 9.2 km straight
-- **Singata-Gorobuna-Asafa**  `F59`
-  - [ ] Gorobuna → Asafa — 13.4 km straight
 - **Road 2-Old Cadamon factory**  `R04`
   - [ ] Old Cardamom factory → (the road itself) — no recorded motorable road within 1.0 km of Old Cardamom factory - the road itself is not recorded
 

@@ -53,13 +53,13 @@ what is missing after this gets collated into a second round.
 
 ---
 
-**31 stops**, 8 of them with something to collect, 14 points in all.
+**31 stops**, 8 of them with something to collect, 13 points in all.
 
 **All 30 legs between stops get recorded.** They all count the same. Do not try to work out which ones are worth more.
 
-49 points that were on the earlier version of this list have been taken off: recorded between 17 and 26 October, or with nothing to put a coordinate on, or already in hand. They are not forgotten - every one is named in `facilities_reconciled.csv`. Do not go back for them.
+50 points that were on the earlier version of this list have been taken off: recorded between 17 and 26 October, or with nothing to put a coordinate on, or already in hand. They are not forgotten - every one is named in `facilities_reconciled.csv`. Do not go back for them.
 
-The whole round is about **247 km** of travel measured in straight lines between stops, so the real walking is more. It is not one trip; take it in whatever pieces suit, in this order.
+The whole round is about **229 km** of travel measured in straight lines between stops, so the real walking is more. It is not one trip; take it in whatever pieces suit, in this order.
 
 ## 1. Afore
 
@@ -70,158 +70,10 @@ The whole round is about **247 km** of travel measured in straight lines between
 - **COLLECT** Afore Health Centre, clinic + 3 CHW houses
   - ward 02 Niniuri, reported *Functioning*
 
-**WALK TO SIRIBU AND RECORD IT.** About 9.6 km.
+**WALK TO MANUSI AND RECORD IT.** About 4.0 km.
 
 
-## 2. Siribu
-
-`-9.0911, 148.3212`  (gazetteer)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO KORUWO AND RECORD IT.** About 2.3 km.
-
-
-## 3. Koruwo
-
-`-9.1099, 148.3122`  (gazetteer)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO KIARA AND RECORD IT.** About 3.1 km.
-
-
-## 4. Kiara
-
-`-9.0959, 148.2882`  (field evidence)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO UMBUARA AND RECORD IT.** About 3.3 km.
-
-
-## 5. Umbuara
-
-`-9.1215, 148.2731`  (gazetteer)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO SINGATA AND RECORD IT.** About 1.8 km.
-
-
-## 6. Singata
-
-`-9.1279, 148.2584`  (placed by the team)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO GORA AND RECORD IT.** About 14.1 km.
-
-
-## 7. Gora
-
-`-9.0015, 148.2389`  (GPS-inferred)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO SAIROPE AND RECORD IT.** About 23.2 km.
-
-
-## 8. Sairope
-
-`-8.9213, 148.0440`  (field evidence)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO ASAFA AND RECORD IT.** About 9.2 km.
-
-
-## 9. Asafa
-
-`-8.9768, 148.1070`  (field evidence)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO GOROBUNA AND RECORD IT.** About 13.4 km.
-
-
-## 10. Gorobuna
-
-`-9.0662, 148.1895`  (placed by the team)
-
-> **Outside the conservation area, but Will kept it in scope - do it.**
-
-- **COLLECT** Elementary School
-  - ward 18 Gorobuna, reported *Rundown and closed, no teacher, closed 2025, bush material*
-- **COLLECT** Airstrip
-  - ward 18 Gorobuna, reported *Unused since built, 2021*
-
-**WALK TO NATANGA AND RECORD IT.** About 11.2 km.
-
-
-## 11. Natanga
-
-`-9.0702, 148.2911`  (gazetteer)
-
-- **COLLECT** Natanga Elementary School
-  - ward 09 Natanga, reported *Semi-permanent*
-- **COLLECT** Natanga Aid Post
-  - ward 09 Natanga, reported *Non-operational, no CHW*
-
-**WALK TO DEA AND RECORD IT.** About 4.3 km.
-
-
-## 12. Dea
-
-`-9.0672, 148.3297`  (gazetteer)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO AWARU AND RECORD IT.** About 6.6 km.
-
-
-## 13. Awaru
-
-`-9.0738, 148.3898`  (field evidence)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO KAWOWOKI AND RECORD IT.** About 3.1 km.
-
-
-## 14. Kawowoki
-
-`-9.1010, 148.3927`  (placed by the team)
-
-- **COLLECT** Kawowoki Elementary School, 2-in-1
-  - ward 03 Kawowoki, reported *Functioning*
-- **COLLECT** Kawowoki Aid Post
-  - ward 03 Kawowoki, reported *Closed*
-
-**WALK TO NINIURI AND RECORD IT.** About 3.9 km.
-
-
-## 15. Niniuri
-
-`-9.1285, 148.4143`  (placed by the team)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO MANUSI AND RECORD IT.** About 1.3 km.
-
-
-## 16. Manusi
+## 2. Manusi
 
 `-9.1309, 148.4258`  (gazetteer)
 
@@ -231,7 +83,7 @@ The whole round is about **247 km** of travel measured in straight lines between
 **WALK TO MARASI AND RECORD IT.** About 0.4 km.
 
 
-## 17. Marasi
+## 3. Marasi
 
 `-9.1307, 148.4298`  (gazetteer)
 
@@ -241,79 +93,17 @@ The whole round is about **247 km** of travel measured in straight lines between
 **WALK TO BIRIRI AND RECORD IT.** About 9.1 km.
 
 
-## 18. Biriri
+## 4. Biriri
 
 `-9.2121, 148.4398`  (gazetteer)
 
 - Nothing to collect here - this stop is on the way, or is one end
   of a walk that needs recording.
 
-**WALK TO TOMA AND RECORD IT.** About 4.3 km.
+**WALK TO GEWOYA AND RECORD IT.** About 6.6 km.
 
 
-## 19. Toma
-
-`-9.2109, 148.4005`  (gazetteer)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO TAHAMA AND RECORD IT.** About 12.7 km.
-
-
-## 20. Tahama
-
-`-9.1608, 148.2962`  (field evidence)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO ITOKAMA AND RECORD IT.** About 5.5 km.
-
-
-## 21. Itokama
-
-`-9.1999, 148.2660`  (gazetteer)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO UMUATE AND RECORD IT.** About 7.7 km.
-
-
-## 22. Umuate
-
-`-9.2637, 148.2370`  (field evidence)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO AIARI AND RECORD IT.** About 9.8 km.
-
-
-## 23. Aiari
-
-`-9.3497, 148.2172`  (gazetteer)
-
-- Nothing to collect here - this stop is on the way, or is one end
-  of a walk that needs recording.
-
-**WALK TO SUARI AND RECORD IT.** About 5.2 km.
-
-
-## 24. Suari
-
-`-9.3664, 148.1733`  (placed by the team)
-
-- **COLLECT** Suari Elementary School, 2-in-1 + 1 teacher house
-  - ward 17 Jaure, reported *In use*
-- **COLLECT** Primary School
-  - ward 17 Jaure, reported *In use, bush material*
-
-**WALK TO GEWOYA AND RECORD IT.** About 39.3 km.
-
-
-## 25. Gewoya
+## 5. Gewoya
 
 `-9.2206, 148.4992`  (gazetteer)
 
@@ -327,7 +117,7 @@ The whole round is about **247 km** of travel measured in straight lines between
 **WALK TO WAYEI AND RECORD IT.** About 13.4 km.
 
 
-## 26. Wayei
+## 6. Wayei
 
 `-9.1143, 148.5582`  (placed by the team)
 
@@ -337,7 +127,7 @@ The whole round is about **247 km** of travel measured in straight lines between
 **WALK TO OMBARA AND RECORD IT.** About 10.2 km.
 
 
-## 27. Ombara
+## 7. Ombara
 
 `-9.1151, 148.4682`  (GPS-inferred)
 
@@ -347,7 +137,7 @@ The whole round is about **247 km** of travel measured in straight lines between
 **WALK TO BIOI AND RECORD IT.** About 2.8 km.
 
 
-## 28. Bioi
+## 8. Bioi
 
 `-9.1066, 148.4446`  (GPS-inferred)
 
@@ -357,17 +147,49 @@ The whole round is about **247 km** of travel measured in straight lines between
 **WALK TO DAREKI AND RECORD IT.** About 1.5 km.
 
 
-## 29. Dareki
+## 9. Dareki
 
 `-9.1002, 148.4323`  (gazetteer)
 
 - Nothing to collect here - this stop is on the way, or is one end
   of a walk that needs recording.
 
-**WALK TO SIGARA AND RECORD IT.** About 6.6 km.
+**WALK TO NINIURI AND RECORD IT.** About 3.7 km.
 
 
-## 30. Sigara
+## 10. Niniuri
+
+`-9.1285, 148.4143`  (placed by the team)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO KAWOWOKI AND RECORD IT.** About 3.9 km.
+
+
+## 11. Kawowoki
+
+`-9.1010, 148.3927`  (placed by the team)
+
+- **COLLECT** Kawowoki Elementary School, 2-in-1
+  - ward 03 Kawowoki, reported *Functioning*
+- **COLLECT** Kawowoki Aid Post
+  - ward 03 Kawowoki, reported *Closed*
+
+**WALK TO AWARU AND RECORD IT.** About 3.1 km.
+
+
+## 12. Awaru
+
+`-9.0738, 148.3898`  (field evidence)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO SIGARA AND RECORD IT.** About 6.0 km.
+
+
+## 13. Sigara
 
 `-9.0411, 148.4374`  (field evidence)
 
@@ -377,12 +199,188 @@ The whole round is about **247 km** of travel measured in straight lines between
 **WALK TO BANDERI AND RECORD IT.** About 8.8 km.
 
 
-## 31. Banderi
+## 14. Banderi
 
 `-8.9633, 148.4551`  (placed by the team)
 
 - Nothing to collect here - this stop is on the way, or is one end
   of a walk that needs recording.
+
+**WALK TO DEA AND RECORD IT.** About 18.0 km.
+
+
+## 15. Dea
+
+`-9.0672, 148.3297`  (gazetteer)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO SIRIBU AND RECORD IT.** About 2.8 km.
+
+
+## 16. Siribu
+
+`-9.0911, 148.3212`  (gazetteer)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO KORUWO AND RECORD IT.** About 2.3 km.
+
+
+## 17. Koruwo
+
+`-9.1099, 148.3122`  (gazetteer)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO UMBUARA AND RECORD IT.** About 4.5 km.
+
+
+## 18. Umbuara
+
+`-9.1215, 148.2731`  (gazetteer)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO KIARA AND RECORD IT.** About 3.3 km.
+
+
+## 19. Kiara
+
+`-9.0959, 148.2882`  (field evidence)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO NATANGA AND RECORD IT.** About 2.9 km.
+
+
+## 20. Natanga
+
+`-9.0702, 148.2911`  (gazetteer)
+
+- **COLLECT** Natanga Elementary School
+  - ward 09 Natanga, reported *Semi-permanent*
+- **COLLECT** Natanga Aid Post
+  - ward 09 Natanga, reported *Non-operational, no CHW*
+
+**WALK TO GORA AND RECORD IT.** About 9.5 km.
+
+
+## 21. Gora
+
+`-9.0015, 148.2389`  (GPS-inferred)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO SAIROPE AND RECORD IT.** About 23.2 km.
+
+
+## 22. Sairope
+
+`-8.9213, 148.0440`  (field evidence)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO ASAFA AND RECORD IT.** About 9.2 km.
+
+
+## 23. Asafa
+
+`-8.9768, 148.1070`  (field evidence)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO GOROBUNA AND RECORD IT.** About 7.9 km.
+
+
+## 24. Gorobuna
+
+`-9.0331, 148.1518`  (placed by the team)
+
+> **Outside the conservation area, but Will kept it in scope - do it.**
+
+- **COLLECT** Airstrip
+  - ward 18 Gorobuna, reported *Unused since built, 2021*
+
+**WALK TO SINGATA AND RECORD IT.** About 15.7 km.
+
+
+## 25. Singata
+
+`-9.1279, 148.2584`  (placed by the team)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO TAHAMA AND RECORD IT.** About 5.5 km.
+
+
+## 26. Tahama
+
+`-9.1608, 148.2962`  (field evidence)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO TOMA AND RECORD IT.** About 12.7 km.
+
+
+## 27. Toma
+
+`-9.2109, 148.4005`  (gazetteer)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO ITOKAMA AND RECORD IT.** About 14.8 km.
+
+
+## 28. Itokama
+
+`-9.1999, 148.2660`  (gazetteer)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO UMUATE AND RECORD IT.** About 7.7 km.
+
+
+## 29. Umuate
+
+`-9.2637, 148.2370`  (field evidence)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO AIARI AND RECORD IT.** About 9.8 km.
+
+
+## 30. Aiari
+
+`-9.3497, 148.2172`  (gazetteer)
+
+- Nothing to collect here - this stop is on the way, or is one end
+  of a walk that needs recording.
+
+**WALK TO SUARI AND RECORD IT.** About 5.2 km.
+
+
+## 31. Suari
+
+`-9.3664, 148.1733`  (placed by the team)
+
+- **COLLECT** Suari Elementary School, 2-in-1 + 1 teacher house
+  - ward 17 Jaure, reported *In use*
+- **COLLECT** Primary School
+  - ward 17 Jaure, reported *In use, bush material*
 
 
 ---
@@ -394,11 +392,11 @@ they are not part of the walk above. **Do not go out of your way for
 them.** If you happen to be going that way anyway, record it; if not,
 leave it for the next round.
 
-- [ ] **Dea → Siribu**, about 2.8 km — you are at stop 2 and stop 12  `F22`
-- [ ] **Dareki → Kawowoki**, about 4.3 km — you are at stop 14 and stop 29  `F06`
-- [ ] **Awaru → Dareki**, about 5.2 km — you are at stop 13 and stop 29  `F07`
-- [ ] **Awaru → Sigara**, about 6.0 km — you are at stop 13 and stop 30  `F03`
-- [ ] **Toma → Itokama**, about 14.8 km — you are at stop 19 and stop 21  `F13`
+- [ ] **Dareki → Kawowoki**, about 4.3 km — you are at stop 9 and stop 11  `F06`
+- [ ] **Awaru → Dareki**, about 5.2 km — you are at stop 9 and stop 12  `F07`
+- [ ] **Dareki → Sigara**, about 6.6 km — you are at stop 9 and stop 13  `F05`
+- [ ] **Afore → Siribu**, about 9.6 km — you are at stop 1 and stop 16  `F19`
+- [ ] **Singata → Gora**, about 14.1 km — you are at stop 21 and stop 25  `F62`
 
 ---
 

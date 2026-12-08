@@ -62,7 +62,7 @@ F40,F40.1,foot,Simion's place- Niniri Village (Main),Simion's place,Niniri,Simio
 F41,F41.1,foot,Kawowoki – avaru,Kawowoki,Avaru,Kawowoki,Awaru,partial,both ends on the network but only linked the long way round (25.4 km for 3.1 km straight) - the direct track is not recorded,3.06,25.43,8.3,3.0,271.0,,,
 F42,F42.1,foot,Gora-Asafa-Sairope,Gora,Asafa,Gora,Asafa,partial,"Gora end is on the network, Asafa is 7.9 km off it",14.76,20.69,1.4,51.0,7866.0,,,
 F42,F42.2,foot,Gora-Asafa-Sairope,Asafa,Sairope,Asafa,Sairope,missing,neither end on the network (7.9 km and 17.1 km off),9.25,24.93,2.69,7866.0,17062.0,,,
-F43,F43.1,foot,Gora-Gorobuna,Gora,Gorobuna,Gora,Gorobuna,partial,"Gora end is on the network, Gorobuna is 2.9 km off it",8.99,19.67,2.19,51.0,2886.0,,,Gora to Gorobuna Track Record (seg 40)
+F43,F43.1,foot,Gora-Gorobuna,Gora,Gorobuna,Gora,Gorobuna,recorded,routes in 13.0 km vs 10.2 km straight,10.2,13.0,1.27,51.0,3.0,,,Gora to Gorobuna Track Record (seg 40)
 F44,F44.1,foot,Jaura-Vovosik-Kwikila,Jaura,Vovosik,Jaure,,unlocated,no position for Vovosik,,,,,,,,
 F44,F44.2,foot,Jaura-Vovosik-Kwikila,Vovosik,Kwikila,,Kwikila,unlocated,no position for Vovosik,,,,,,,,
 F45,F45.1,foot,Kuhene-Umbara,Kuhene,Umbara,Kuheani,Ombara,recorded,routes in 1.4 km vs 1.2 km straight,1.22,1.42,1.16,5.0,2.0,,,2026-06-29_15-34_Kawowoki_-_Kuhene_bush_treck_-_Marase_-_Ombara
@@ -81,8 +81,8 @@ F55,F55.3,foot,Koruo-Bodoimo-Umbuara-Anatua,Umbuara,Anatua,Umbuara,Anatua,record
 F56,F56.1,foot,Anatua-Serepuna,Anatua,Serepuna,Anatua,Serefuna,recorded,routes in 2.3 km vs 1.4 km straight,1.35,2.32,1.72,55.0,1.0,,,
 F57,F57.1,foot,Anatua-Kokoro,Anatua,Kokoro,Anatua,Kokoro,recorded,routes in 3.6 km vs 2.3 km straight,2.26,3.56,1.57,55.0,29.0,,,
 F58,F58.1,foot,Umbuara-Singata,Umbuara,Singata,Umbuara,Singata,recorded,routes in 2.2 km vs 1.8 km straight,1.77,2.17,1.23,1.0,4.0,,,Umbuara to Singata Trail
-F59,F59.1,foot,Singata-Gorobuna-Asafa,Singata,Gorobuna,Singata,Gorobuna,partial,"Singata end is on the network, Gorobuna is 2.9 km off it",10.2,46.12,4.52,4.0,2886.0,,,
-F59,F59.2,foot,Singata-Gorobuna-Asafa,Gorobuna,Asafa,Gorobuna,Asafa,missing,neither end on the network (2.9 km and 7.9 km off),13.42,14.71,1.1,2886.0,7866.0,,,
+F59,F59.1,foot,Singata-Gorobuna-Asafa,Singata,Gorobuna,Singata,Gorobuna,partial,both ends on the network but only linked the long way round (39.5 km for 15.7 km straight) - the direct track is not recorded,15.73,39.46,2.51,4.0,3.0,,,
+F59,F59.2,foot,Singata-Gorobuna-Asafa,Gorobuna,Asafa,Gorobuna,Asafa,partial,"Gorobuna end is on the network, Asafa is 7.9 km off it",7.94,8.05,1.01,3.0,7866.0,,,
 F60,F60.1,foot,Anatua-Tetebedi,Anatua,Tetebedi,Anatua,Tedebedi,partial,"Anatua end is on the network, Tedebedi is 15.6 km off it",21.38,44.49,2.08,55.0,15552.0,,,
 F61,F61.1,foot,Semahara-Tabuane,Semahara,Tabuane,Semahara,Tabuane,recorded,routes in 11.5 km vs 8.3 km straight,8.31,11.52,1.39,6.0,16.0,,,Semahara to Tabuane track (seg 27)
 F62,F62.1,foot,Singata-Gora,Singata,Gora,Singata,Gora,partial,both ends on the network but only linked the long way round (26.6 km for 14.1 km straight) - the direct track is not recorded,14.14,26.56,1.88,4.0,51.0,,,

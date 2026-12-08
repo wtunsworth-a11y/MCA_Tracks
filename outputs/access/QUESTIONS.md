@@ -10,11 +10,7 @@ Where a name says **(approx)** we are not sure exactly where that village is, so
 
 ![18 Gorobuna](fig_q_18_gorobuna.png)
 
-**1. Which village in 18 Gorobuna has the elementary school?**
-
-Village: ______________________________
-
-**2. Which village in 18 Gorobuna has the airstrip?**
+**1. Which village in 18 Gorobuna has the airstrip?**
 
 Village: ______________________________
 
@@ -22,7 +18,7 @@ Village: ______________________________
 
 ## 02 Niniuri — Afore Govt Station
 
-**3. You said Afore station is all collected, and we have 34 points from Afore. But we have the three CHW houses and no Health Centre. Is there a Health Centre building there, separate from the CHW houses?**
+**2. You said Afore station is all collected, and we have 34 points from Afore. But we have the three CHW houses and no Health Centre. Is there a Health Centre building there, separate from the CHW houses?**
 
 Yes / No: ____________    If yes, please record it.
 
