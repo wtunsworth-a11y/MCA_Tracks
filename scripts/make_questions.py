@@ -130,6 +130,59 @@ def main():
                       f"{plain(r['facility'])}?**", "",
                       "Village: ______________________________", ""]
 
+    # Outlines that are a real place with no name. Russell is the only one
+    # who can say what they are called, and the ward profile cannot help:
+    # ward 18's Duha, Muro and Araibo have no position at all, so any of them
+    # might be this. Driven off the flag rather than hardcoded, so the
+    # question disappears by itself the day the name is written down.
+    import json as _json
+    fp = ROOT / "data" / "reference" / "village_footprints.geojson"
+    unnamed_places = []
+    if fp.exists():
+        for feat in _json.loads(fp.read_text())["features"]:
+            pr = feat.get("properties", {})
+            if pr.get("name_status") != "unnamed":
+                continue
+            ring = feat["geometry"]["coordinates"][0]
+            while ring and isinstance(ring[0][0], (list, tuple)):
+                ring = ring[0]
+            lon = sum(c[0] for c in ring) / len(ring)
+            lat = sum(c[1] for c in ring) / len(ring)
+            unnamed_places.append((pr, lon, lat))
+
+    for pr, lon, lat in unnamed_places:
+        n += 1
+        ward = f"{pr['ward_no']:02d} {pr['ward']}"
+        here = {"name": "THIS PLACE", "lon": lon, "lat": lat}
+        # MEASURED POSITIONS ONLY on this page. The ward's other villages -
+        # Duha, Muro and Araibo - have no position at all; what the dataset
+        # holds for them are pins Will dragged on 23 Oct 2026, of which he
+        # said "Soe of these are a guess". His Duha pin is 407 m from this
+        # outline and Muro 576 m. Drawing them here would show Russell our
+        # guess beside the thing we are asking him to name, and he would
+        # confirm it back to us. The point of the page is to learn the name,
+        # not to have a guess agreed with.
+        pts = [(v, *where(v)) for v in sorted(by_ward.get(ward, set()))]
+        pts = [(v, pp, a) for v, pp, a in pts if pp and not a]
+        # Anchors he will recognise, and only ones somebody actually stood on.
+        for anchor in ("Gorobuna", "Rojebe", "Singata"):
+            a_key = anchor.lower()
+            if a_key in mapped and not any(v == anchor for v, _p, _a in pts):
+                pts.append((anchor, mapped[a_key], False))
+        pts.append(("THIS PLACE", here, False))
+        lines += ["---", "", f"## {ward} — a place with no name", ""]
+        fig = FIG_DIR / f"fig_q_unnamed_{pr['ward_no']:02d}.png"
+        draw(fig, ward, pts, roads, foot, to_utm)
+        lines += [f"![{ward}]({fig.name})", "",
+                  f"**{n}. There are houses here and we do not know what it "
+                  f"is called. It is marked THIS PLACE on the map, about "
+                  f"{pr['area_ha']} hectares, on the track from Gorobuna "
+                  f"towards Singata. What is the name of this place?**", "",
+                  "Name: ______________________________", "",
+                  "The ward list has three villages we have never found: "
+                  "Duha, Muro and Araibo. Is this one of them, or somewhere "
+                  "else? _______________________", ""]
+
     for r in partial:
         n += 1
         lines += ["---", "", f"## {r['ward']} — {r['village']}", "",
@@ -168,9 +221,17 @@ def draw(path, ward, pts, roads, foot, to_utm):
     fig.canvas.draw()
     renderer = fig.canvas.get_renderer()
     boxes = []
-    for village, p, approx in sorted(pts, key=lambda t: t[0]):
+    # THIS PLACE goes down first so it gets first pick of the free space.
+    # It is the whole point of its page; alphabetical order put it last and
+    # its label was silently dropped for colliding with Muro's, leaving the
+    # question pointing at an unmarked dot.
+    for village, p, approx in sorted(pts, key=lambda t: (t[0] != "THIS PLACE",
+                                                         t[0])):
         x, y = to_utm.transform(p["lon"], p["lat"])
-        ax.plot(x, y, "o", ms=9, mfc=VILLAGE, mec="#FFFFFF", mew=1.2, zorder=8)
+        ask = village == "THIS PLACE"
+        ax.plot(x, y, "o", ms=15 if ask else 9,
+                mfc="#C0392B" if ask else VILLAGE,
+                mec="#FFFFFF", mew=2.0 if ask else 1.2, zorder=10 if ask else 8)
         label = f"{village} (approx)" if approx else village
         # Write the name towards the middle of the map first, so a village
         # near the right edge is labelled on its left and the text stays on
@@ -182,14 +243,28 @@ def draw(path, ward, pts, roads, foot, to_utm):
             t = ax.annotate(label, (x, y), xytext=(dx, dy),
                             textcoords="offset points",
                             ha="left" if dx > 0 else "right" if dx < 0 else "center",
-                            fontsize=10, fontweight="bold",
-                            color=INK if not approx else INK_SOFT, zorder=9)
+                            fontsize=12 if ask else 10, fontweight="bold",
+                            color="#C0392B" if ask else
+                                  (INK if not approx else INK_SOFT),
+                            zorder=11 if ask else 9)
             t.set_path_effects([pe.withStroke(linewidth=3.0, foreground="#FFFFFF")])
             box = t.get_window_extent(renderer=renderer).expanded(1.06, 1.3)
             if not any(box.overlaps(b) for b in boxes):
                 boxes.append(box)
                 break
             t.remove()
+        else:
+            # Every offset collided. Write it anyway: a dropped label leaves
+            # an unexplained dot, which is worse than two names close together.
+            t = ax.annotate(label, (x, y), xytext=(0, 14),
+                            textcoords="offset points", ha="center",
+                            fontsize=12 if ask else 10, fontweight="bold",
+                            color="#C0392B" if ask else
+                                  (INK if not approx else INK_SOFT),
+                            zorder=11 if ask else 9)
+            t.set_path_effects([pe.withStroke(linewidth=3.0,
+                                              foreground="#FFFFFF")])
+            boxes.append(t.get_window_extent(renderer=renderer))
 
     # scalebar() defaults to 10 km, which is twice the width of some of these
     # maps: the bar ran off the side and savefig's tight box stretched the
